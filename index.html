@@ -2,791 +2,368 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Keyvan Habibi</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Keyvan Habibi, water engineer: physics-guided and explainable AI, digital twins and remote sensing for reservoir water quality.">
-<meta property="og:title" content="Keyvan Habibi">
-<meta property="og:description" content="Physics-guided and explainable AI for reservoir water quality, from the surface down.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E %3Cdefs%3E %3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E %3Cstop offset=%220%22 stop-color=%22%231d6e76%22/%3E %3Cstop offset=%221%22 stop-color=%22%23061a22%22/%3E %3C/linearGradient%3E %3C/defs%3E %3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22url%28%23g%29%22/%3E %3Crect x=%227%22 y=%2246%22 width=%2250%22 height=%226%22 rx=%223%22 fill=%22%23a9cc5a%22/%3E %3Cpath d=%22M15 12v27M15 28L28 12M19.5 23.5L29 39%22 fill=%22none%22 stroke=%22%23e3a85c%22 stroke-width=%225.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E %3Cpath d=%22M37 12v27M50 12v27M37 25.5h13%22 fill=%22none%22 stroke=%22%23eef6f4%22 stroke-width=%225.5%22 stroke-linecap=%22round%22/%3E %3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MWD+audBaeTSr74Jhnp88MHFPXs/sDTcUBMs43jXZnk=' 'sha256-7LzNt4EQfcgZX5JEEJLydNjOw61NEwpev07WJ8UjyF8=' 'sha256-ouI1ZNnw5+5nmiul2lDPq+cGbVDrUegJl1CJI37PLrA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#241B1E">
+<title>Keyvan Habibi · water engineer</title>
+<meta name="description" content="Keyvan Habibi: water engineer studying reservoir water quality below the surface, with profiler casts, drone surveys, satellite images and physics-aware deep learning.">
+<link rel="canonical" href="https://k1habibi.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://k1habibi.github.io/">
+<meta property="og:title" content="Keyvan Habibi · water engineer">
+<meta property="og:description" content="Water engineer. I study what happens below the surface of reservoirs, deeper than drones and satellites can see.">
+<meta property="og:image" content="https://k1habibi.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ink drawing of a drone over a reservoir, with the name Keyvan Habibi">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Keyvan Habibi", "url": "https://k1habibi.github.io/", "jobTitle": "Water engineer and research assistant", "description": "Water engineer. I study what happens below the surface of reservoirs, deeper than drones and satellites can see.", "image": "https://k1habibi.github.io/og-image.png", "worksFor": {"@type": "CollegeOrUniversity", "name": "Sultan Qaboos University"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Shiraz University"}, {"@type": "CollegeOrUniversity", "name": "Persian Gulf University"}], "knowsAbout": ["reservoir water quality", "hydroinformatics", "physics-informed deep learning", "remote sensing", "water quality indices"], "sameAs": ["https://scholar.google.com/citations?user=Z-ZChvcAAAAJ", "https://orcid.org/0000-0002-5925-9194", "https://www.linkedin.com/in/keyvan-habibi", "https://www.researchgate.net/profile/Keyvan-Habibi", "https://github.com/k1habibi"]}</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWQ2ZTc2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA2MWEyMiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz4KICA8cmVjdCB4PSI3IiB5PSI0NiIgd2lkdGg9IjUwIiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjYTljYzVhIi8+CiAgPHBhdGggZD0iTTE1IDEydjI3TTE1IDI4TDI4IDEyTTE5LjUgMjMuNUwyOSAzOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTNhODVjIiBzdHJva2Utd2lkdGg9IjUuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTM3IDEydjI3TTUwIDEydjI3TTM3IDI1LjVoMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2VlZjZmNCIgc3Ryb2tlLXdpZHRoPSI1LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Layout: the page is one water column. You scroll from the surface (who I am) down through the
-   sensed layer, thermocline and chlorophyll maximum to the bed (contact); the ground darkens with depth. */
-:root {
-  /* dark-first: a reservoir at dusk in the Hajar mountains */
-  --bg: #061a22;
-  --bg-deep: #010609;
-  --raised: #0b2631;
-  --line: #1f4250;
-  --ink: #e4efee;
-  --ink-soft: #9db6b5;
-  --teal: #5cc8bc;
-  --chl: #a9cc5a;
-  --sand: #e3a85c;
-  --on-sand: #08202a;
-  --sky-top: #0a1c27;
-  --sky-low: #8a5733;
-  --hills: #0b171b;
-  --water-top: #1d6e76;
-  --water-deep: #03111a;
-  /* canvas labels and project scenes sit on water in both themes, so they keep one set */
-  --cv-text: #eef6f4;
-  --cv-sand: #f2c27b;
-  --cv-chl: #c6e27e;
-  --cv-halo: #020c11;
-  --scene-bg: #061c25;
-  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
-  --radius: 14px;
-  --wrap: 1120px;
-  color-scheme: dark;
-}
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    --bg: #eef4f3; --bg-deep: #c9dcdd; --raised: #ffffff; --line: #c8d9d9;
-    --ink: #0b2a33; --ink-soft: #456470; --teal: #0b6a64; --chl: #486a0b; --sand: #924f12; --on-sand: #ffffff;
-    --sky-top: #cfe5ea; --sky-low: #f1d9b3; --hills: #c99f72; --water-top: #23757c; --water-deep: #0b3d4d;
-    color-scheme: light;
-  }
-}
-:root[data-theme="light"] {
-  --bg: #eef4f3; --bg-deep: #c9dcdd; --raised: #ffffff; --line: #c8d9d9;
-  --ink: #0b2a33; --ink-soft: #456470; --teal: #0b6a64; --chl: #486a0b; --sand: #924f12; --on-sand: #ffffff;
-  --sky-top: #cfe5ea; --sky-low: #f1d9b3; --hills: #c99f72; --water-top: #23757c; --water-deep: #0b3d4d;
-  color-scheme: light;
-}
+:root{--ink:#241B1E;--ink2:#33282B;--ink3:#4a3c3e;--paper:#EFE3CF;--paper2:#E2D2B6;--soft:#B9A894;--mut:#6b574e;--terra:#D2694A;--amber:#E3A857;--olive:#C8C25A;
+--serif:"Instrument Serif",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.62 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.research p,.proj p,.lede,.now,.contact p,.row p,.exp li,.card p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--paper);color:var(--ink);padding:6px 10px}
 
-*, *::before, *::after { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: var(--font-body);
-  font-size: 1.0625rem;
-  line-height: 1.6;
-  overflow-x: hidden;
-}
-body::before {
-  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30;
-  background: var(--bg);
-}
-/* the ground darkens as you go deeper (opacity follows scroll) */
-.abyss {
-  position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background: linear-gradient(180deg, color-mix(in oklab, var(--bg-deep) 60%, transparent) 0%, var(--bg-deep) 55%);
-  opacity: var(--progress, 0);
-}
-img, svg, canvas { max-width: 100%; }
-a { color: var(--teal); text-underline-offset: 3px; }
-a:hover { color: var(--sand); }
-:focus-visible { outline: 2px solid var(--sand); outline-offset: 3px; border-radius: 4px; }
-h1, h2, h3 { font-family: var(--font-display); line-height: 1.05; text-wrap: balance; margin: 0; }
-p { margin: 0; }
-.wrap {
-  max-width: var(--wrap); margin: 0 auto;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-}
-.skip {
-  position: absolute; left: max(16px, env(safe-area-inset-left, 0px)); top: -60px; z-index: 40;
-  padding: 8px 12px; border-radius: 8px; background: var(--sand); color: var(--on-sand);
-  font-family: var(--font-mono); font-size: 0.85rem; text-decoration: none;
-}
-.skip:focus { top: calc(env(safe-area-inset-top, 0px) + 8px); color: var(--on-sand); }
-.eyebrow {
-  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--teal); display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
-}
-.eyebrow::before { content: ""; width: 26px; height: 1px; background: currentColor; }
-.zone {
-  font-size: 0.66rem; letter-spacing: 0.1em; padding: 2px 8px; border-radius: 999px;
-  border: 1px solid currentColor; color: var(--ink-soft);
-}
-.zone.z-sand { color: var(--sand); }
-.zone.z-ink { color: var(--ink); }
-.zone.z-chl { color: var(--chl); }
-.zone.z-teal { color: var(--teal); }
+/* bar */
+.bar{position:fixed;inset:0 0 auto 0;z-index:40;background:rgba(36,27,30,.94);border-bottom:2px solid var(--ink3);backdrop-filter:blur(6px)}
+.bar .in{display:flex;align-items:center;gap:22px;height:56px;max-width:1240px;margin:0 auto;padding:0 24px;white-space:nowrap}
+.brand{font:400 24px/1 var(--serif);text-decoration:none;letter-spacing:.01em;margin-right:auto}
+.bar nav a{font:500 13.5px var(--sans);text-decoration:none;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);padding:4px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.bar nav a:hover,.bar nav a[aria-current="true"]{color:var(--paper);border-color:var(--terra)}
+.bar nav{display:flex;gap:20px}
+.pill{font:500 12.5px var(--mono);color:var(--paper);background:transparent;border:1.5px solid var(--soft);border-radius:20px;padding:5px 12px;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.pill[aria-pressed="true"]{border-color:var(--amber);color:var(--amber)}
+.pill:hover{transform:translateY(-1px);background:rgba(227,168,87,.08)}
+.prog{position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:var(--terra);transform-origin:0 50%;transform:scaleX(var(--p,0))}
 
-/* ---------- header ---------- */
-.top {
-  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
-  background: color-mix(in oklab, var(--bg) 82%, transparent);
-  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid color-mix(in oklab, var(--line) 60%, transparent);
-}
-.top .wrap { display: flex; align-items: center; gap: 18px; padding-block: 12px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); flex: none; }
-.brand-mark {
-  width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
-  font-family: var(--font-display); font-weight: 800; font-size: 0.95rem; color: var(--on-sand);
-  background: linear-gradient(160deg, var(--sand), color-mix(in oklab, var(--sand) 55%, var(--teal)));
-}
-.brand-name { font-family: var(--font-display); font-weight: 700; font-size: 1rem; }
-.nav { display: flex; gap: 4px; margin-left: auto; overflow-x: auto; scrollbar-width: none; min-width: 0; }
-.nav::-webkit-scrollbar { display: none; }
-.nav a {
-  font-family: var(--font-display); font-weight: 500; font-size: 0.92rem; text-decoration: none; color: var(--ink-soft);
-  padding: 7px 10px; border-radius: 8px; white-space: nowrap;
-}
-.nav a:focus-visible { outline-offset: -2px; }
-.nav a:hover, .nav a[aria-current="true"] { color: var(--ink); background: var(--raised); }
-.theme-btn {
-  flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line);
-  background: transparent; color: var(--ink); cursor: pointer; display: grid; place-items: center;
-}
-.theme-btn:hover { border-color: var(--sand); }
-@media (max-width: 640px) {
-  .brand-name { display: none; }
-  .nav { -webkit-mask-image: linear-gradient(90deg, #000 78%, transparent); mask-image: linear-gradient(90deg, #000 78%, transparent); }
-}
+/* bands */
+.band{position:relative;padding:110px 0 120px}
+.paper{background:var(--paper);color:var(--ink)}
+.dark{background:var(--ink);color:var(--paper)}
+.edge{position:absolute;left:0;width:100%;height:34px;bottom:-1px;display:block;z-index:2;pointer-events:none}
+.kick{font:500 12.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px;display:flex;align-items:center;gap:12px}
+.kick::before{content:"";width:34px;height:2px;background:var(--terra)}
+h2{font:400 clamp(48px,7vw,96px)/.92 var(--serif);text-transform:uppercase;letter-spacing:.005em;margin:0 0 30px}
+h2 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+h2 .w>span{display:inline-block;transform:translateY(105%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+h2.in .w>span{transform:none}
+h3{font:400 30px/1.08 var(--serif);margin:0 0 10px}
+.paper .muted{color:var(--mut)}.dark .muted{color:var(--soft)}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
 
-/* ---------- depth gauge (wide screens) ---------- */
-.gauge {
-  position: fixed; left: max(20px, env(safe-area-inset-left, 0px)); top: 50%; transform: translateY(-50%);
-  z-index: 10; display: none; width: 150px;
-}
-@media (min-width: 1440px) { .gauge { display: block; } }
-.gauge ol { list-style: none; margin: 0; padding: 0 0 0 18px; position: relative; display: grid; gap: 26px; }
-.gauge ol::before {
-  content: ""; position: absolute; left: 3px; top: 6px; bottom: 6px; width: 1px;
-  background: linear-gradient(var(--sand), var(--line) 45%, var(--chl) 70%, var(--line));
-}
-.gauge-dot {
-  position: absolute; left: -1px; top: 0; width: 9px; height: 9px; border-radius: 50%;
-  background: var(--sand); box-shadow: 0 0 0 4px color-mix(in oklab, var(--sand) 25%, transparent);
-  transform: translateY(var(--dot-y, 4px)); transition: transform 0.25s ease;
-}
-.gauge a { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-soft); text-decoration: none; display: block; line-height: 1.3; }
-.gauge a span { display: block; color: var(--ink); font-size: 0.78rem; }
-.gauge a[aria-current="true"] span { color: var(--sand); }
+/* hero */
+.hero{min-height:max(660px,94vh);padding:0;overflow:hidden;background:var(--paper)}
+#column{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.intro{position:absolute;left:max(24px,calc(50% - 640px));top:104px;width:min(520px,40vw);background:var(--paper);color:var(--ink);border:2px solid var(--ink);box-shadow:12px 12px 0 var(--ink);padding:30px 32px 26px;z-index:3}
+.intro .kick{color:var(--ink)}
+h1{font:400 clamp(58px,7.6vw,112px)/.86 var(--serif);text-transform:uppercase;margin:4px 0 10px;letter-spacing:-.005em}
+.tag{font:italic 400 27px/1.15 var(--serif);margin:0 0 16px;color:var(--terra)}
+.lede{font-size:18.5px;margin:0 0 10px}
+.now{font-size:15.5px;color:var(--mut);margin:0 0 20px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+.btn{font:600 14.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:12px 20px;border:2px solid var(--ink);transition:transform .15s,box-shadow .15s}
+.btn.fill{background:var(--ink);color:var(--paper)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--terra)}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0;font-size:14.5px}
+.links a{text-decoration:none;border-bottom:1.5px solid var(--terra)}
+.links a:hover{color:var(--terra)}
+.play{font:500 12.5px/1.5 var(--mono);color:var(--mut);margin:16px 0 0;padding-top:12px;border-top:1.5px dashed var(--paper2);transition:opacity .6s}
+.play b{color:var(--terra);font-weight:500}
 
-/* ---------- hero ---------- */
-.hero .wrap {
-  display: grid; gap: clamp(28px, 4vw, 56px); padding-block: clamp(36px, 6vw, 80px) clamp(28px, 4vw, 48px);
-  grid-template-columns: minmax(0, 1fr);
-}
-@media (min-width: 980px) { .hero .wrap { grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); align-items: center; } }
-.hero h1 {
-  font-size: clamp(3.1rem, 8.4vw, 6.4rem); font-weight: 800; letter-spacing: -0.035em; margin-top: 18px;
-  font-variation-settings: "opsz" 96;
-}
-.hero h1 .light { font-weight: 400; color: var(--ink-soft); }
-.lead { font-size: clamp(1.15rem, 1.9vw, 1.35rem); line-height: 1.55; margin-top: 22px; max-width: 34em; }
-.lead em { font-style: normal; color: var(--sand); }
-.avail {
-  display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; font-family: var(--font-display); font-weight: 500;
-  font-size: 0.95rem; color: var(--ink); padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px;
-  background: color-mix(in oklab, var(--raised) 70%, transparent);
-}
-.pulse { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--chl); animation: pulse 2.4s infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--chl) 60%, transparent); } 70% { box-shadow: 0 0 0 10px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.btn {
-  font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-decoration: none;
-  padding: 12px 20px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px;
-  transition: transform 0.15s ease, background 0.15s ease;
-}
-.btn:hover { transform: translateY(-2px); }
-.btn-primary { background: var(--sand); color: var(--on-sand); }
-.btn-primary:hover { color: var(--on-sand); background: color-mix(in oklab, var(--sand) 85%, var(--ink)); }
-.btn-ghost { border: 1px solid var(--line); color: var(--ink); }
-.btn-ghost:hover { border-color: var(--teal); color: var(--ink); }
-.links-row { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 22px; font-family: var(--font-display); font-size: 0.92rem; }
-.links-row a { color: var(--ink-soft); }
-.links-row a:hover { color: var(--sand); }
 
-.column-fig { margin: 0; min-width: 0; }
-.column-frame {
-  position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line);
-  height: clamp(360px, 48vw, 540px);
-  box-shadow: 0 30px 80px -30px color-mix(in oklab, var(--bg-deep) 80%, transparent);
-}
-.column-frame canvas, .card-media canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.column-fig figcaption { font-size: 0.86rem; color: var(--ink-soft); margin-top: 12px; line-height: 1.5; }
-.column-fig figcaption b { color: var(--ink); font-weight: 600; }
-
-/* ---------- stats ---------- */
-.stats .wrap { padding-block: 8px 24px; }
-.stat-row {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: var(--radius);
-  background: color-mix(in oklab, var(--raised) 75%, transparent);
-}
-.stat { padding: 20px 22px; display: grid; gap: 4px; align-content: start; }
-.stat + .stat { border-left: 1px solid var(--line); }
-.stat b { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; line-height: 1; color: var(--sand); font-variant-numeric: tabular-nums; }
-.stat span { font-size: 0.92rem; color: var(--ink-soft); line-height: 1.4; }
-@media (max-width: 760px) {
-  .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .stat:nth-child(3) { border-left: 0; }
-  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
-}
-
-/* ---------- sections ---------- */
-section.band { padding-block: clamp(56px, 8vw, 104px) 0; scroll-margin-top: 70px; }
-.sec-head { display: grid; gap: 14px; margin-bottom: clamp(26px, 4vw, 44px); max-width: 46rem; }
-.sec-head h2 { font-size: clamp(2rem, 4.4vw, 3rem); font-weight: 750; letter-spacing: -0.02em; }
-.sec-head p:not(.eyebrow) { color: var(--ink-soft); font-size: 1.08rem; max-width: 40em; }
-
-/* research themes */
-.themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
-.theme { padding: 26px 26px 28px 0; border-bottom: 1px solid var(--line); display: grid; gap: 10px; align-content: start; }
-.theme:nth-child(odd) { padding-right: 34px; border-right: 1px solid var(--line); }
-.theme:nth-child(even) { padding-left: 34px; }
-.theme h3 { font-size: 1.35rem; font-weight: 700; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
-.theme h3 .mono { font-family: var(--font-mono); font-size: 0.75rem; color: var(--chl); font-weight: 500; letter-spacing: 0.08em; }
-.theme p { color: var(--ink-soft); }
-@media (max-width: 760px) {
-  .themes { grid-template-columns: minmax(0, 1fr); }
-  .theme, .theme:nth-child(odd), .theme:nth-child(even) { padding: 22px 0; border-right: 0; }
-}
+/* research */
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.research p{font-size:18px;margin:0 0 16px;max-width:60ch}
+.research p.small{font-size:15.5px;color:var(--soft)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:30px;border-top:2px solid var(--ink3)}
+.nums div{padding:18px 18px 18px 0;border-bottom:2px solid var(--ink3)}
+.nums div:nth-child(odd){border-right:2px solid var(--ink3)}
+.nums div:nth-child(even){padding-left:22px}
+.nums b{display:block;font:400 46px/1 var(--serif);color:var(--amber)}
+.nums span{font-size:14px;color:var(--soft)}
+.kit{display:grid;grid-template-columns:1fr;gap:28px}
+.kit figure{margin:0;border:2px solid var(--ink3);padding:18px 20px 20px;background:var(--ink2);position:relative}
+.kit canvas{width:100%;height:250px;display:block}
+.kit .ctdbox{display:flex;gap:20px;align-items:flex-start}
+.kit .ctdwrap{position:relative;width:86px;flex:none;height:300px}
+.kit .ctdwrap i{position:absolute;left:50%;top:0;width:1.5px;height:40px;background:var(--soft)}
+.kit .ctdwrap img{position:absolute;left:0;top:36px;width:86px;height:auto;animation:bob 5.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(26px)}}
+.kit figcaption{font-size:15px;color:var(--soft)}
+.kit figcaption b{display:block;font:400 28px/1.1 var(--serif);color:var(--paper);margin-bottom:6px}
 
 /* projects */
-.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-@media (max-width: 860px) { .projects { grid-template-columns: minmax(0, 1fr); } }
-.card {
-  position: relative; display: flex; flex-direction: column; gap: 14px; min-width: 0;
-  padding: 24px; border-radius: var(--radius); border: 1px solid var(--line); overflow: hidden;
-  background: linear-gradient(180deg, var(--raised), color-mix(in oklab, var(--raised) 60%, var(--bg)));
-  transition: border-color 0.2s ease;
-}
-.card:hover { border-color: color-mix(in oklab, var(--teal) 60%, var(--line)); }
-.card-media {
-  position: relative; margin: -24px -24px 6px; height: 210px; background: var(--scene-bg);
-  border-bottom: 1px solid var(--line);
-}
-@media (max-width: 420px) { .card-media { height: 200px; } }
-.card > p { flex: 1 0 auto; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip {
-  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 6px;
-  border: 1px solid var(--line); color: var(--ink-soft); max-width: 100%; overflow-wrap: anywhere;
-}
-.chip.pub { color: var(--chl); border-color: color-mix(in oklab, var(--chl) 45%, var(--line)); }
-.chip.prep { color: var(--sand); border-color: color-mix(in oklab, var(--sand) 45%, var(--line)); }
-.card h3 { font-size: 1.32rem; font-weight: 700; letter-spacing: -0.01em; }
-.card p { color: var(--ink-soft); font-size: 0.98rem; }
-.figure-area { border-top: 1px dashed var(--line); padding-top: 16px; display: grid; align-content: center; }
-.nums { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.num b { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.85rem; color: var(--ink); line-height: 1.05; font-variant-numeric: tabular-nums; }
-.num span { font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-soft); letter-spacing: 0.02em; }
-.chart { width: 100%; height: auto; display: block; overflow: visible; }
-.chart .lbl { font-family: var(--font-mono); font-size: 8.5px; fill: var(--ink-soft); }
-.chart .val { font-family: var(--font-mono); font-size: 9px; fill: var(--ink); font-weight: 500; }
-.chart .in-bar { fill: var(--on-sand); }
-.chart .in-teal { fill: var(--bg); }
-@media (max-width: 560px) { .chart .lbl { font-size: 10.5px; } .chart .val { font-size: 11px; } }
-.chart .track { fill: color-mix(in oklab, var(--line) 55%, transparent); }
-.chart .bar-a { fill: var(--teal); }
-.chart .bar-b { fill: var(--sand); }
-.chart .bar-c { fill: var(--chl); }
-.chart .tick { stroke: var(--line); stroke-width: 1; }
-.card-foot { font-family: var(--font-mono); font-size: 0.8rem; display: flex; justify-content: space-between; gap: 6px 12px; flex-wrap: wrap; color: var(--ink-soft); }
+.proj{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center;margin:0 0 84px}
+.proj:nth-of-type(even){grid-template-columns:.9fr 1.1fr}
+.proj:nth-of-type(even) .media{order:2}
+.media{border:2px solid var(--ink);box-shadow:12px 12px 0 var(--ink);background:#1d1517;aspect-ratio:16/10.5;position:relative;transition:transform .25s,box-shadow .25s}
+.media:hover{transform:translate(-3px,-3px);box-shadow:15px 15px 0 var(--terra)}
+.media canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.where{font:500 12.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--terra);margin:0 0 10px}
+.proj p{margin:0 0 12px}
+.proj a.go{font-weight:600;text-decoration:none;border-bottom:2px solid var(--terra)}
+.shots{position:relative;padding:0 0 18% 0}
+.shots img{width:82%;height:auto;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink);background:#0d0d0f;transition:transform .3s}
+.shots img+img{position:absolute;right:0;bottom:0;width:70%;box-shadow:10px 10px 0 var(--terra)}
+.shots:hover img:first-child{transform:translate(-6px,-6px)}.shots:hover img+img{transform:translate(6px,6px)}
+.card{border:2px solid var(--ink);box-shadow:12px 12px 0 var(--ink);padding:30px 34px;background:var(--paper2);max-width:820px}
 
-/* collaborators */
-.collab {
-  margin-top: 28px; padding: 18px 22px; border-radius: var(--radius); border: 1px dashed var(--line);
-  color: var(--ink-soft); font-size: 1rem;
-}
-.collab b { color: var(--ink); font-weight: 600; }
+/* papers */
+.pubs h3{font:400 34px/1 var(--serif);margin:46px 0 14px;display:flex;align-items:baseline;gap:14px}
+.pubs h3 small{font:500 13px var(--mono);color:var(--soft)}
+.pubs ol{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink3)}
+.pubs li{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--ink3);font-size:16px;transition:background .2s,padding .2s}
+.pubs li:hover{background:var(--ink2);padding-left:10px}
+.pubs .y{font:500 12.5px/1.9 var(--mono);color:var(--amber);text-transform:uppercase;letter-spacing:.06em}
+.pubs .me{color:var(--paper);font-weight:600;border-bottom:1.5px solid var(--terra)}
+.pubs i{color:var(--paper)}
+.pubs a{color:var(--amber);font:500 13px var(--mono);margin-left:6px}
 
-/* publications: the chlorophyll-maximum zone glows faintly, like the hero band */
-#publications { background: linear-gradient(180deg, transparent 0, color-mix(in oklab, var(--chl) 7%, transparent) 160px, transparent 460px); }
-.pub-group + .pub-group { margin-top: 38px; }
-.pub-group h3, .side-block h3 {
-  font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 10px;
-}
-.pub-list { list-style: none; margin: 0; padding: 0; }
-.pub-list li { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-.pub-list .when { font-family: var(--font-mono); font-size: 0.8rem; color: var(--ink-soft); padding-top: 3px; }
-.pub-list .when.chip { justify-self: start; align-self: start; padding: 2px 7px; font-size: 0.7rem; }
-.pub-list .ref { font-size: 0.98rem; line-height: 1.55; min-width: 0; overflow-wrap: anywhere; }
-.pub-list .ref b { font-weight: 600; }
-.badge { font-family: var(--font-mono); font-size: 0.7rem; padding: 2px 7px; border-radius: 5px; margin-left: 6px; white-space: nowrap; background: color-mix(in oklab, var(--chl) 16%, transparent); color: var(--chl); }
-.pub-note { color: var(--ink-soft); font-size: 0.95rem; margin-top: 12px; }
-@media (max-width: 560px) { .pub-list li { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
-
-/* experience timeline */
-.cols { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(28px, 5vw, 64px); }
-@media (max-width: 900px) { .cols { grid-template-columns: minmax(0, 1fr); } }
-.timeline { list-style: none; margin: 0; padding: 0; position: relative; align-self: start; }
-.timeline::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: 8px; width: 1px; background: var(--line); }
-.timeline li { position: relative; padding: 0 0 30px 34px; display: grid; gap: 6px; }
-.timeline li:last-child { padding-bottom: 0; }
-.timeline li::before {
-  content: ""; position: absolute; left: 0; top: 7px; width: 13px; height: 13px; border-radius: 50%;
-  background: var(--bg); border: 2px solid var(--teal);
-}
-.timeline li.now::before { background: var(--sand); border-color: var(--sand); }
-.timeline li.cur::before { border-color: var(--sand); }
-.timeline .when { font-family: var(--font-mono); font-size: 0.78rem; color: var(--sand); letter-spacing: 0.04em; }
-.timeline h3 { font-size: 1.18rem; font-weight: 700; }
-.timeline .org { color: var(--ink-soft); font-size: 0.97rem; }
-.timeline p { font-size: 0.97rem; color: var(--ink-soft); }
-.timeline .note { color: var(--ink); font-style: italic; }
-.side-block + .side-block { margin-top: 34px; }
-.edu { display: grid; gap: 4px; padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
-.edu:last-child { border-bottom: 0; margin-bottom: 0; }
-.edu b { font-family: var(--font-display); font-size: 1.08rem; }
-.edu span { color: var(--ink-soft); font-size: 0.95rem; }
-.edu .when { font-family: var(--font-mono); font-size: 0.78rem; color: var(--sand); }
-.plain-list { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: 0.95rem; display: grid; gap: 6px; }
-
-/* skills */
-.skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
-@media (max-width: 980px) { .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .skills { grid-template-columns: minmax(0, 1fr); } }
-.skill-col h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 12px; }
-.tags { display: flex; flex-wrap: wrap; gap: 7px; }
-.tag { font-family: var(--font-mono); font-size: 0.76rem; padding: 5px 9px; border-radius: 6px; background: var(--raised); border: 1px solid var(--line); color: var(--ink); }
+/* experience */
+.row{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:18px 0;border-bottom:1.5px solid var(--paper2)}
+.row .y{font:500 13px/1.9 var(--mono);color:var(--terra)}
+.row b{font-weight:600}
+.row p{margin:6px 0 0;color:var(--mut);font-size:15.5px}
+.exp h3{font-size:38px;margin:56px 0 8px}
+.exp ul{margin:0;padding-left:20px}.exp li{margin:0 0 8px}
+.exp dl{display:grid;grid-template-columns:230px 1fr;gap:10px 24px;margin:0}
+.exp dt{font-weight:600}.exp dd{margin:0;color:var(--mut)}
 
 /* contact */
-.contact { padding-bottom: clamp(56px, 8vw, 96px); }
-.contact-box {
-  border-radius: 22px; padding: clamp(28px, 5vw, 56px); border: 1px solid var(--line);
-  background:
-    radial-gradient(120% 140% at 100% 0%, color-mix(in oklab, var(--teal) 18%, transparent), transparent 60%),
-    radial-gradient(90% 120% at 0% 100%, color-mix(in oklab, var(--chl) 12%, transparent), transparent 60%),
-    var(--raised);
-  display: grid; gap: 22px;
-}
-.contact-box h2 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; letter-spacing: -0.03em; max-width: 16em; }
-.contact-box p:not(.eyebrow) { color: var(--ink-soft); max-width: 40em; font-size: 1.08rem; }
-.email-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-.email {
-  font-family: var(--font-mono); font-size: clamp(0.95rem, 2.4vw, 1.2rem); padding: 12px 16px; border-radius: 10px;
-  background: var(--bg); border: 1px solid var(--line); color: var(--ink); user-select: all; overflow-wrap: anywhere;
-}
-.copy-btn {
-  font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; padding: 12px 16px; border-radius: 10px;
-  border: 0; background: var(--sand); color: var(--on-sand); cursor: pointer;
-}
-.copy-btn:hover { background: color-mix(in oklab, var(--sand) 85%, var(--ink)); }
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.profile-links { display: flex; flex-wrap: wrap; gap: 10px; }
-.profile-links a {
-  font-family: var(--font-display); font-size: 0.92rem; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--line);
-  color: var(--ink); text-decoration: none;
-}
-.profile-links a:hover { border-color: var(--teal); color: var(--teal); }
-footer { border-top: 1px solid var(--line); }
-footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-soft); }
+.contact{padding-bottom:90px}
+.contact p{font-size:18px;max-width:60ch}
+.mail{font:400 clamp(30px,5vw,64px)/1.1 var(--serif);text-decoration:none;border-bottom:3px solid var(--terra);word-break:break-all}
+.mail:hover{color:var(--amber)}
+#copy{margin-left:14px;vertical-align:middle}
+.contact .links{margin-top:26px;font-size:16px}
+footer{background:var(--ink);color:var(--soft);font-size:13.5px;padding:26px 0 40px;border-top:2px solid var(--ink3)}
 
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .pulse { animation: none; }
-  .btn, .card, .gauge-dot { transition: none; }
-  .btn:hover { transform: none; }
+/* menu, dive cue, back to top */
+.burger{display:none;width:40px;height:36px;border:1.5px solid var(--soft);border-radius:8px;background:transparent;cursor:pointer;padding:8px 9px;flex-direction:column;justify-content:space-between}
+.burger i{display:block;height:2px;background:var(--paper);transition:transform .25s,opacity .2s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+#mot2{display:none}
+.dive{position:absolute;left:max(24px,calc(50% - 640px));bottom:26px;z-index:3;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--paper);text-decoration:none;display:flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border:1.5px solid var(--soft);border-radius:22px;background:rgba(36,27,30,.55)}
+.dive i{font-style:normal;display:inline-block;animation:dv 1.8s ease-in-out infinite;color:var(--amber)}
+.dive:hover{border-color:var(--amber);color:var(--amber)}
+@keyframes dv{50%{transform:translateY(5px)}}
+.top{position:fixed;right:18px;bottom:18px;z-index:36;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);border:2px solid var(--amber);text-decoration:none;font:500 20px var(--sans);opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s;pointer-events:none}
+.top.on{opacity:1;transform:none;pointer-events:auto}
+.top:hover{background:var(--amber);color:var(--ink)}
+.pubs details{margin-top:46px}
+.pubs summary{cursor:pointer;list-style:none;font:400 34px/1 var(--serif);display:flex;align-items:baseline;gap:14px;margin:0 0 14px}
+.pubs summary::-webkit-details-marker{display:none}
+.pubs summary small{font:500 13px var(--mono);color:var(--soft)}
+.pubs summary::after{content:"+";font:500 22px var(--mono);color:var(--amber);margin-left:4px}
+.pubs details[open] summary::after{content:"\2212"}
+.pubs summary:hover{color:var(--amber)}
+
+/* drift + gauge */
+#drift{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+.gauge{position:fixed;right:18px;top:96px;bottom:86px;width:96px;z-index:35;opacity:0;transition:opacity .5s;pointer-events:none;display:none}
+.gauge.on{opacity:1}
+.gauge .cab{position:absolute;left:14px;top:0;width:2px;background:var(--soft);height:0}
+.gauge img{position:absolute;left:4px;width:22px;margin-top:-4px}
+.gauge ol{list-style:none;margin:0;padding:0;position:absolute;inset:0}
+.gauge li{position:absolute;left:34px;font:500 11px var(--mono);color:var(--soft);background:var(--ink);padding:1px 5px;border:1px solid var(--ink3);text-transform:uppercase;letter-spacing:.06em;transition:color .2s,border-color .2s}
+.gauge li.cur{color:var(--amber);border-color:var(--amber)}
+@media (min-width:1360px){.gauge{display:block}}
+
+/* motion off */
+html.still .kit img,html.still .dive i{animation:none}
+html.still .reveal{opacity:1;transform:none;transition:none}
+html.still h2 .w>span{transform:none;transition:none}
+html.still #drift{display:none}
+
+@media (max-width:980px){
+ .burger{display:flex}
+ .bar nav{display:none;position:absolute;top:58px;right:0;left:0;flex-direction:column;gap:0;background:var(--ink);border-bottom:2px solid var(--ink3);padding:6px 24px 16px}
+ .bar nav.open{display:flex}
+ .bar nav a{padding:12px 0;font-size:15px;border-bottom:1px solid var(--ink3)}
+ .bar .in{gap:12px}
+ .two,.proj,.proj:nth-of-type(even){grid-template-columns:1fr;gap:30px}
+ .proj:nth-of-type(even) .media{order:0}
+ .intro{width:auto;right:24px}
+}
+@media (max-width:820px){
+ .hero{min-height:0;display:flex;flex-direction:column}
+ .intro{position:relative;left:auto;right:auto;top:auto;margin:84px 16px 0;width:auto;padding:24px 22px;box-shadow:8px 8px 0 var(--ink)}
+ #column{position:relative;height:72vh;min-height:460px;margin-top:20px;order:2}
+ .band{padding:80px 0 90px}
+ .wrap{padding:0 20px}
+ .pubs li,.row{grid-template-columns:1fr;gap:4px}
+ .exp dl{grid-template-columns:1fr}
+ .nums b{font-size:36px}
+ .media{box-shadow:8px 8px 0 var(--ink)}
+ .dive{display:none}
+}
+@media (max-width:560px){
+ .brand{font-size:21px}
+ .pill{font-size:11.5px;padding:5px 10px}
+ #mot{display:none}
+ #mot2{display:inline-block;align-self:flex-start;margin-top:14px}
 }
 </style>
-<script>try { var t = localStorage.getItem('kh-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
-<a class="skip" href="#top">Skip to content</a>
-<div class="abyss" aria-hidden="true"></div>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Keyvan Habibi, back to top">
-      <span class="brand-mark" aria-hidden="true">KH</span>
-      <span class="brand-name">Keyvan Habibi</span>
-    </a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#publications">Publications</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch theme">
-      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
-    </button>
-  </div>
-</header>
-
-<aside class="gauge" aria-label="Page depth">
-  <ol>
-    <li class="gauge-dot" aria-hidden="true"></li>
-    <li><a href="#top">surface<span>About</span></a></li>
-    <li><a href="#research">sensed layer<span>Research</span></a></li>
-    <li><a href="#projects">thermocline<span>Projects</span></a></li>
-    <li><a href="#publications">chlorophyll max<span>Publications</span></a></li>
-    <li><a href="#experience">hypolimnion<span>Experience</span></a></li>
-    <li><a href="#contact">reservoir bed<span>Contact</span></a></li>
-  </ol>
-</aside>
+<a class="skip" href="#research">Skip to content</a>
+<header class="bar"><div class="in">
+  <a class="brand" href="#top">Keyvan Habibi</a>
+  <nav id="menu" aria-label="Sections"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#papers">Papers</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button class="pill mot" id="mot2" type="button" aria-pressed="true">Motion on</button></nav>
+  <button class="pill" id="snd" type="button" aria-pressed="true">Sound on</button>
+  <button class="pill mot" id="mot" type="button" aria-pressed="true">Motion on</button>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+</div><div class="prog" id="prog"></div></header>
+<canvas id="drift" aria-hidden="true"></canvas>
+<div class="gauge" id="gauge" aria-hidden="true"><div class="cab" id="gcab"></div><img src="ink-ctd-light.png" alt="" id="gctd"><ol id="glist"></ol></div>
 
 <main id="top">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap">
-      <div>
-        <p class="eyebrow">Water engineer (MSc) · Research Assistant, Sultan Qaboos University</p>
-        <h1 id="hero-title">Keyvan <span class="light">Habibi</span></h1>
-        <p class="lead">I build physics-guided and explainable AI for reservoir water quality, from satellite pixels at the surface to <em>CTD profiles at depth</em>. My field data come from the Wadi Dayqah Dam reservoir in Oman.</p>
-        <p class="avail"><span class="pulse" aria-hidden="true"></span>Available to start a full-time PhD in 2027</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#projects">Explore my projects</a>
-          <a class="btn btn-ghost" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" id="cv-link" href="Keyvan_Habibi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-        </div>
-        <div class="links-row">
-          <a href="https://scholar.google.com/citations?user=H_IV0a8AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="https://orcid.org/0000-0002-5925-9194" target="_blank" rel="noopener">ORCID</a>
-          <a href="https://www.linkedin.com/in/keyvan-habibi-5b5789125/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://www.researchgate.net/profile/Keyvan-Habibi" target="_blank" rel="noopener">ResearchGate</a>
-          <a href="https://github.com/k1habibi" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-      <figure class="column-fig">
-        <div class="column-frame">
-          <canvas id="column" role="img" aria-label="Animated cross-section of a stratified reservoir. A drone above the water sees only the top optical depth, while a CTD profiler lowered from a boat measures down to the chlorophyll maximum, a median 3.4 to 3.9 optical depths deep."></canvas>
-        </div>
-        <figcaption><b>Seeing beneath the surface.</b> At Wadi Dayqah the median depth of the chlorophyll maximum was 3.4 to 3.9 optical depths across surveys, far below the layer a drone or satellite can see. Only the sensed layer and the chlorophyll-maximum depths come from data; the thermocline position and the profile trace are illustrative. Move your pointer over the water to steer the drone and the profiler.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="stats" aria-label="At a glance">
-    <div class="wrap">
-      <div class="stat-row">
-        <div class="stat"><b>3</b><span>Q1 journal articles in 2026, two as first author</span></div>
-        <div class="stat"><b>3</b><span>first-author manuscripts in preparation</span></div>
-        <div class="stat"><b>7</b><span>conference papers</span></div>
-        <div class="stat"><b>2 yrs</b><span>operating the water distribution system of a city of 11,000 people</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="research" aria-labelledby="research-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow"><span class="zone z-sand">sensed layer</span>Data-scarce arid reservoirs</p>
-        <h2 id="research-title">What I work on</h2>
-        <p>Reservoirs in arid regions are monitored with few sensors and short records. I build models that make the most of that data, respect the physics of a stratified water column and say how sure they are.</p>
-      </div>
-      <div class="themes">
-        <article class="theme">
-          <h3>Physics-guided causal deep learning <span class="mono">DAG</span></h3>
-          <p>Networks shaped by known cause and effect, so predictions keep physically sensible responses and come with calibrated uncertainty.</p>
-        </article>
-        <article class="theme">
-          <h3>Explainable water quality indices <span class="mono">XAI</span></h3>
-          <p>Indices whose weights and class decisions trace back to the indicators that drive them, using SHAP and LIME.</p>
-        </article>
-        <article class="theme">
-          <h3>Reservoir digital twins <span class="mono">3D + t</span></h3>
-          <p>Time-varying three-dimensional models of a stratified supply reservoir, built from repeated CTD profiling campaigns.</p>
-        </article>
-        <article class="theme">
-          <h3>Remote sensing below the surface <span class="mono">UAV · S2</span></h3>
-          <p>Drone multispectral and thermal imagery, Sentinel-2 and Landsat linked to profiler casts to estimate chlorophyll the sensors cannot see.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="projects" aria-labelledby="projects-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow"><span class="zone z-ink">thermocline</span>Five first-author studies · one co-authored</p>
-        <h2 id="projects-title">Projects</h2>
-        <p>From my research assistantship with the group of Dr Mohammad Reza Nikoo at Sultan Qaboos University. Each animation sketches the idea of a study; the numbers come from the papers and manuscripts.</p>
-      </div>
-      <div class="projects">
-
-        <article class="card">
-          <div class="card-media"><canvas data-scene="joh" role="img" aria-label="Animated sketch of the soft-causal ensemble model."></canvas></div>
-          <div class="chips"><span class="chip pub">Journal of Hydrology · 2026</span><span class="chip">Q1 · first author</span></div>
-          <h3>A soft-causal ensemble for probabilistic water quality</h3>
-          <p>A physics-informed, soft-causal ensemble of deep neural networks that gives robust probabilistic water quality assessments for a reservoir in an arid region.</p>
-          <div class="figure-area">
-            <div class="nums">
-              <div class="num"><b>16,096</b><span>CTD field measurements</span></div>
-              <div class="num"><b>20</b><span>stations, 2023</span></div>
-            </div>
-          </div>
-          <div class="card-foot"><a href="https://doi.org/10.1016/j.jhydrol.2026.136466" target="_blank" rel="noopener">doi.org/10.1016/j.jhydrol.2026.136466</a></div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><canvas data-scene="envdev" role="img" aria-label="Animated sketch of the 3D digital twin and explainable water quality index."></canvas></div>
-          <div class="chips"><span class="chip pub">Environmental Development · 2026</span><span class="chip">Q1 · first author</span></div>
-          <h3>Explainable water quality index and a 3D digital twin</h3>
-          <p>A water quality index built with explainable AI and a time-varying 3D digital twin of the Wadi Dayqah Dam reservoir. It showed that one weighting scheme does not hold across time, depth and location.</p>
-          <div class="figure-area">
-            <div class="nums">
-              <div class="num"><b>31,322</b><span>CTD measurement points</span></div>
-              <div class="num"><b>12</b><span>months of profiling</span></div>
-            </div>
-          </div>
-          <div class="card-foot"><a href="https://doi.org/10.1016/j.envdev.2026.101464" target="_blank" rel="noopener">doi.org/10.1016/j.envdev.2026.101464</a></div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><canvas data-scene="wr" role="img" aria-label="Animated sketch of the transferable chlorophyll-a pipeline."></canvas></div>
-          <div class="chips"><span class="chip prep">Water Research · to be submitted</span><span class="chip">first author</span></div>
-          <h3>A transferable pipeline for chlorophyll-a</h3>
-          <p>A soft-causal, physics-guided deep learning pipeline built on 1,012 Mexican inland-water stations and re-run on an Omani reservoir. Its predictions stayed physically plausible far more often than those of tree ensembles.</p>
-          <div class="figure-area">
-            <svg class="chart" viewBox="0 0 320 84" role="img" aria-label="Share of nowcast bins outside an assumed temperature-response envelope: this pipeline 5.5 percent, tree ensembles 20 to 38 percent.">
-              <text class="lbl" x="0" y="11">nowcast bins outside the envelope, % (0 to 40)</text>
-              <text class="lbl" x="0" y="35">This pipeline</text>
-              <rect class="track" x="104" y="26" width="200" height="12" rx="3"/>
-              <rect class="bar-a" x="104" y="26" width="27.5" height="12" rx="3"/>
-              <text class="val" x="136" y="35.5">5.5%</text>
-              <text class="lbl" x="0" y="63">Tree ensembles</text>
-              <rect class="track" x="104" y="54" width="200" height="12" rx="3"/>
-              <rect class="bar-b" x="204" y="54" width="90" height="12" rx="3"/>
-              <text class="val in-bar" x="249" y="63.5" text-anchor="middle">20–38%</text>
-              <line class="tick" x1="104" y1="74" x2="304" y2="74"/>
-              <text class="lbl" x="104" y="84" text-anchor="middle">0</text>
-              <text class="lbl" x="204" y="84" text-anchor="middle">20</text>
-              <text class="lbl" x="304" y="84" text-anchor="middle">40</text>
-            </svg>
-          </div>
-          <div class="card-foot"><span>4,163 Mexican samples · 8,810 reservoir depth bins from 17 campaigns</span></div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><canvas data-scene="jcp" role="img" aria-label="Animated sketch of indicators being dropped from the CCME index."></canvas></div>
-          <div class="chips"><span class="chip prep">J. Cleaner Production · to be submitted</span><span class="chip">first author</span></div>
-          <h3>Dropping indicators biases the CCME index</h3>
-          <p>A Canadian (CCME) water quality index recomputed from three of seven indicators matched only 57% of the full index's classes. An evidence-anchored reduced index matched 97%, provided light was still measured in each profile.</p>
-          <div class="figure-area">
-            <svg class="chart" viewBox="0 0 320 84" role="img" aria-label="Agreement with the full index classes: three of seven indicators 57 percent, anchored reduced index 97 percent.">
-              <text class="lbl" x="0" y="11">agreement with full-index classes, % (0 to 100)</text>
-              <text class="lbl" x="0" y="35">3 of 7 indicators</text>
-              <rect class="track" x="112" y="26" width="192" height="12" rx="3"/>
-              <rect class="bar-b" x="112" y="26" width="109.4" height="12" rx="3"/>
-              <text class="val" x="226" y="35.5">57%</text>
-              <text class="lbl" x="0" y="63">Anchored index</text>
-              <rect class="track" x="112" y="54" width="192" height="12" rx="3"/>
-              <rect class="bar-a" x="112" y="54" width="186.2" height="12" rx="3"/>
-              <text class="val in-teal" x="292" y="63.5" text-anchor="end">97%</text>
-              <line class="tick" x1="112" y1="74" x2="304" y2="74"/>
-              <text class="lbl" x="112" y="84" text-anchor="middle">0</text>
-              <text class="lbl" x="208" y="84" text-anchor="middle">50</text>
-              <text class="lbl" x="304" y="84" text-anchor="middle">100</text>
-            </svg>
-          </div>
-          <div class="card-foot"><span>684 depth layers · 17 profiler surveys · 127 indicator subsets tested</span></div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><canvas data-scene="rse" role="img" aria-label="Animated sketch of how deep remote sensing can see."></canvas></div>
-          <div class="chips"><span class="chip prep">Remote Sensing of Environment · in preparation</span><span class="chip">first author</span></div>
-          <h3>How deep can remote sensing see?</h3>
-          <p>Five drone multispectral and thermal surveys, Sentinel-2 and Landsat imagery and 501 CTD casts. In this reservoir about 90% of the chlorophyll in the sunlit layer lay below what the sensors see.</p>
-          <div class="figure-area">
-            <svg class="chart" viewBox="0 0 320 70" role="img" aria-label="Chlorophyll in the sunlit layer: about 10 percent within the sensed layer, about 90 percent below it.">
-              <text class="lbl" x="0" y="11">chlorophyll in the sunlit layer, %</text>
-              <rect class="bar-a" x="0" y="22" width="30" height="16" rx="3"/>
-              <rect class="bar-c" x="32" y="22" width="268" height="16" rx="3"/>
-              <text class="val" x="0" y="54">≈10% seen</text>
-              <text class="val" x="300" y="54" text-anchor="end">≈90% below the sensed layer</text>
-              <text class="lbl" x="0" y="68">0</text>
-              <text class="lbl" x="300" y="68" text-anchor="end">100</text>
-            </svg>
-          </div>
-          <div class="card-foot"><span>DJI Matrice 200 V2 · MicaSense Altum · conformal uncertainty</span></div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><canvas data-scene="ecm" role="img" aria-label="Animated sketch of a multi-dam pumped-storage system."></canvas></div>
-          <div class="chips"><span class="chip pub">Energy Conversion and Management · 2026</span><span class="chip">Q1 · co-author</span></div>
-          <h3>Hydro-economic optimisation of multi-dam pumped storage</h3>
-          <p>A novel multi-dam pumped-storage system optimised for energy arbitrage and water-supply reliability in arid regions. I contributed to reviewing and editing the study.</p>
-          <div class="card-foot"><a href="https://doi.org/10.1016/j.enconman.2026.121283" target="_blank" rel="noopener">doi.org/10.1016/j.enconman.2026.121283</a><span>IF 11.8</span></div>
-        </article>
-
-      </div>
-      <p class="collab">My co-authors include <b>R. Kerachian</b>, <b>J. Šimůnek</b>, <b>A.H. Gandomi</b>, <b>A. Mishra</b> and <b>R. Nazari</b>; my research assistantship at Sultan Qaboos University is supervised by <b>Dr M.R. Nikoo</b>.</p>
-    </div>
-  </section>
-
-  <section class="band" id="publications" aria-labelledby="pubs-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow"><span class="zone z-chl">chlorophyll maximum</span>3 Q1 articles in 2026</p>
-        <h2 id="pubs-title">Publications</h2>
-        <p>New papers and citations appear on <a href="https://scholar.google.com/citations?user=H_IV0a8AAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
-      </div>
-
-      <div class="pub-group">
-        <h3>Peer-reviewed journal articles</h3>
-        <ol class="pub-list">
-          <li><span class="when">2026</span><p class="ref"><b>Habibi K</b>, Nikoo MR, Kerachian R, Nazari R, Šimůnek J, Gandomi AH. A physics-informed, soft-causal ensemble deep neural network for robust probabilistic water quality assessment in arid regions. <i>Journal of Hydrology</i> 680, 136466. <a href="https://doi.org/10.1016/j.jhydrol.2026.136466" target="_blank" rel="noopener">DOI</a><span class="badge">Q1 · IF 7.3</span></p></li>
-          <li><span class="when">2026</span><p class="ref"><b>Habibi K</b>, Nikoo MR, Afzali SH, Nazari R, Mishra A, Kerachian R, Šimůnek J, Gandomi AH. Developing a water quality index for reservoirs using explainable AI and a time-varying 3D digital twin: a case study, Wadi Dayqah Dam, Oman. <i>Environmental Development</i> 59, 101464. <a href="https://doi.org/10.1016/j.envdev.2026.101464" target="_blank" rel="noopener">DOI</a><span class="badge">Q1 · IF 5.3</span></p></li>
-          <li><span class="when">2026</span><p class="ref">Karimi A, Nikoo MR, Hoseini Karani MM, Al-Saadi SN, <b>Habibi K</b>. Hydro-economic optimization of a novel multi-dam pumped-storage system for energy arbitrage and water-supply reliability in arid regions. <i>Energy Conversion and Management</i> 356, 121283. <a href="https://doi.org/10.1016/j.enconman.2026.121283" target="_blank" rel="noopener">DOI</a><span class="badge">Q1 · IF 11.8</span></p></li>
-        </ol>
-      </div>
-
-      <div class="pub-group">
-        <h3>Manuscripts in preparation</h3>
-        <ol class="pub-list">
-          <li><span class="when chip prep">to be submitted</span><p class="ref"><b>Habibi K</b>, Nikoo MR, Shahvaran AR, Kerachian R, Nazari R, Šimůnek J. A transferable soft-causal, physics-guided deep learning pipeline for chlorophyll-a prediction: nutrient effects, calibration and physical consistency in Mexican inland waters and an Omani reservoir. <i>Water Research</i>.</p></li>
-          <li><span class="when chip prep">to be submitted</span><p class="ref"><b>Habibi K</b>, Nikoo MR, Afzali SH, Nazari R, Chen M, Shahvaran AR. Dropping indicators biases the CCME water quality index: evidence-anchored reduction for monitoring a stratified supply reservoir. <i>Journal of Cleaner Production</i>.</p></li>
-          <li><span class="when chip prep">in preparation</span><p class="ref"><b>Habibi K</b>, Nikoo MR, Shahvaran AR, Kerachian R. How deep can remote sensing see? Drone, satellite, and AI-agent evidence on hidden chlorophyll. <i>Remote Sensing of Environment</i>.</p></li>
-          <li><span class="when chip prep">in preparation</span><p class="ref">Shahvaran AR, Saravani MJ, Saadatpour M, <b>Habibi K</b>. Half a century of inland water trophic state assessment: a review. <i>Journal of Hydrology</i>.</p></li>
-        </ol>
-      </div>
-
-      <div class="pub-group">
-        <h3>Conference papers</h3>
-        <ol class="pub-list">
-          <li><span class="when">2022</span><p class="ref"><b>Habibi K</b>, Afzali SH. ANFIS against LSTM: precipitation time series forecasting. <i>6th Int. Conf. on Researches in Science &amp; Engineering &amp; 3rd Int. Congress on Civil, Architecture and Urbanism in Asia</i>, Thailand.</p></li>
-          <li><span class="when">2022</span><p class="ref"><b>Habibi K</b>, Afzali SH. Environmental impact assessment using TSK-FRBS and lookup table. <i>6th Int. Conf. on Researches in Science &amp; Engineering &amp; 3rd Int. Congress on Civil, Architecture and Urbanism in Asia</i>, Thailand.</p></li>
-          <li><span class="when">2020</span><p class="ref"><b>Habibi K</b>, Afzali SH. Optimizing fire hydrant layout based on uncertainty analysis. <i>6th Int. Reliability and Safety Engineering Conf.</i>, Iran.</p></li>
-          <li><span class="when">2020</span><p class="ref"><b>Habibi K</b>, Afzali SH. Immunization of water distribution networks against terrorist attacks. <i>6th Int. Reliability and Safety Engineering Conf.</i>, Iran.</p></li>
-        </ol>
-        <p class="pub-note">Seven conference papers in total; the four international papers where I am first author are listed here.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="experience" aria-labelledby="exp-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow"><span class="zone z-teal">hypolimnion</span>Research · water utility · construction</p>
-        <h2 id="exp-title">Experience and education</h2>
-        <p>Research first, plus hands-on utility and construction work. I have run a real distribution network as well as modelled one.</p>
-      </div>
-      <div class="cols">
-        <ol class="timeline">
-          <li class="now">
-            <span class="when">January 2025 – present</span>
-            <h3>Research Assistant (remote)</h3>
-            <span class="org">Sultan Qaboos University, Oman · group of Dr Mohammad Reza Nikoo</span>
-            <p>Physics-guided and causal deep learning, explainable AI, digital twins and remote sensing for reservoir water quality, with field data from the Wadi Dayqah Dam reservoir and transfer tests on 1,012 Mexican stations.</p>
-          </li>
-          <li class="cur">
-            <span class="when">2026 – present</span>
-            <h3>Founder and CEO</h3>
-            <span class="org">Tavan Vira Niroo Sazeh, Iran</span>
-            <p>A contracting company for water supply, canal and utility construction projects.</p>
-            <p class="note">All my company activities will be suspended for the full duration of the PhD.</p>
-          </li>
-          <li>
-            <span class="when">2023 – 2025</span>
-            <h3>Operation Supervisor</h3>
-            <span class="org">Fars Province Water and Wastewater Company (ABFA), Iran</span>
-            <p>Operated and managed the water distribution system of a city of 11,000 people, supervised field crews in daily inspection of water and wastewater facilities, and worked on a machine-vision project for automatic water-meter reading.</p>
-          </li>
-          <li>
-            <span class="when">2020 – 2021</span>
-            <h3>Teaching Assistant</h3>
-            <span class="org">Shiraz University</span>
-            <p>Fluid Mechanics, Hydraulics and Advanced Hydraulics, with Prof. S.H. Afzali.</p>
-          </li>
-          <li>
-            <span class="when">2017 – 2018</span>
-            <h3>Construction Intern</h3>
-            <span class="org">Rad Shahr Aftab Inc. and Mohandesin Tarh Saze Inc., Iran</span>
-          </li>
-        </ol>
-        <div>
-          <div class="side-block">
-            <h3>Education</h3>
-            <div class="edu">
-              <span class="when">2019 – 2022</span>
-              <b>MSc Civil Engineering, Water and Hydraulic Structures</b>
-              <span>Shiraz University. CGPA 15.49/20 (same-year cohort mean in the specialisation: 13.73/20); thesis graded Excellent; degree awarded 10 September 2022.</span>
-              <span>Thesis: environmental impact screening with a GA/PSO-optimised Takagi–Sugeno–Kang neuro-fuzzy network and metaheuristic feature selection (Cohen's kappa up to 0.95). Supervisor: Prof. S.H. Afzali.</span>
-            </div>
-            <div class="edu">
-              <span class="when">2014 – 2019</span>
-              <b>BSc Civil Engineering</b>
-              <span>Persian Gulf University, Bushehr</span>
-            </div>
-          </div>
-          <div class="side-block">
-            <h3>Honours and membership</h3>
-            <ul class="plain-list">
-              <li>Top 6% in the Iranian national MSc entrance examination (2019)</li>
-              <li>Top 5% in the Iranian national BSc entrance examination (2014)</li>
-              <li>Governmental scholarship for the MSc programme, Shiraz University</li>
-              <li>Certificates of Appreciation from the CEO of Fars Province Water and Wastewater Company (2023, 2024)</li>
-              <li>Letter of Appreciation from the Ministry of Energy, Iran</li>
-              <li>Member of the Iranian Construction Engineering Organization</li>
-            </ul>
-          </div>
-          <div class="side-block">
-            <h3>Languages</h3>
-            <ul class="plain-list">
-              <li>English: fluent, the working language of all my research, publications and international collaboration. My TOEFL iBT test, booked for 5 September 2026, was cancelled by the test provider in Iran; a score will be provided as soon as a new test can be taken.</li>
-              <li>Persian: native</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="skills" aria-labelledby="skills-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow"><span class="zone">benthic layer</span>Methods, code and data</p>
-        <h2 id="skills-title">Skills</h2>
-      </div>
-      <div class="skills">
-        <div class="skill-col">
-          <h3>Machine learning</h3>
-          <div class="tags"><span class="tag">physics-informed DL</span><span class="tag">causal DL</span><span class="tag">ensembles</span><span class="tag">probabilistic prediction</span><span class="tag">transfer learning</span><span class="tag">LSTM</span><span class="tag">SHAP · LIME</span><span class="tag">uncertainty quantification</span><span class="tag">conformal prediction</span></div>
-        </div>
-        <div class="skill-col">
-          <h3>Optimisation and decision</h3>
-          <div class="tags"><span class="tag">GA</span><span class="tag">PSO</span><span class="tag">NSGA-II</span><span class="tag">ACO</span><span class="tag">SA</span><span class="tag">fuzzy TOPSIS</span><span class="tag">ANFIS</span><span class="tag">Takagi–Sugeno–Kang</span></div>
-        </div>
-        <div class="skill-col">
-          <h3>Programming</h3>
-          <div class="tags"><span class="tag">Python</span><span class="tag">TensorFlow · Keras</span><span class="tag">scikit-learn</span><span class="tag">XGBoost</span><span class="tag">LightGBM</span><span class="tag">CatBoost</span><span class="tag">MATLAB</span><span class="tag">R</span></div>
-        </div>
-        <div class="skill-col">
-          <h3>Data</h3>
-          <div class="tags"><span class="tag">CTD profiles</span><span class="tag">GEMStat</span><span class="tag">UAV multispectral</span><span class="tag">UAV thermal</span><span class="tag">Sentinel-2</span><span class="tag">Landsat</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band contact" id="contact" aria-labelledby="contact-title">
-    <div class="wrap">
-      <div class="contact-box">
-        <p class="eyebrow"><span class="zone z-sand">reservoir bed</span>PhD from 2027</p>
-        <h2 id="contact-title">Looking for a PhD student who knows water from the pipe to the model?</h2>
-        <p>I am open to fully funded PhD positions starting in 2027 in water quality, hydroinformatics, environmental AI and remote sensing. The quickest way to reach me is email.</p>
-        <div class="email-row">
-          <span class="email" id="email">keyvan.habibi.10@gmail.com</span>
-          <button class="copy-btn" id="copy-btn" type="button">Copy email</button>
-          <span class="sr-only" id="copy-status" role="status"></span>
-        </div>
-        <div class="profile-links">
-          <a href="https://scholar.google.com/citations?user=H_IV0a8AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="https://orcid.org/0000-0002-5925-9194" target="_blank" rel="noopener">ORCID</a>
-          <a href="https://www.linkedin.com/in/keyvan-habibi-5b5789125/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://www.researchgate.net/profile/Keyvan-Habibi" target="_blank" rel="noopener">ResearchGate</a>
-          <a href="https://github.com/k1habibi" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Keyvan Habibi · Shiraz, Iran</span>
-    <span>Field data: Wadi Dayqah Dam reservoir, Oman</span>
+<section class="hero" id="hero" aria-label="Introduction">
+  <canvas id="column" tabindex="0" role="img" aria-label="Ink drawing of a layered reservoir. Our drone hovers over the water with its propellers turning and sees only the top layer; a CTD profiler on a cable from a boat goes down to the chlorophyll maximum, a median 3.4 to 3.9 optical depths deep. Moving the pointer over the water plays a theremin: depth sets the pitch. With the keyboard, the up and down arrows move the profiler."></canvas>
+  <a class="dive" href="#research"><i aria-hidden="true">&#8595;</i> Dive in</a>
+  <div class="intro">
+    <p class="kick">Water engineer · reservoir research</p>
+    <h1>Keyvan Habibi</h1>
+    <p class="tag">Below the surface of reservoirs</p>
+    <p class="lede">Water engineer. I study what happens below the surface of reservoirs, deeper than drones and satellites can see.</p>
+    <p class="now">Research assistant with Dr Mohammad Reza Nikoo, Sultan Qaboos University. Seeking a funded PhD from 2027.</p>
+    <p class="btns"><a class="btn fill" href="#projects">My projects</a><a class="btn" href="Keyvan_Habibi_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a></p>
+    <p class="links"><a class="js-mail" href="#contact" data-u="keyvan.habibi.10" data-d="gmail.com">Email</a><a href="https://scholar.google.com/citations?user=Z-ZChvcAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://orcid.org/0000-0002-5925-9194" target="_blank" rel="noopener noreferrer">ORCID</a><a href="https://www.linkedin.com/in/keyvan-habibi" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.researchgate.net/profile/Keyvan-Habibi" target="_blank" rel="noopener noreferrer">ResearchGate</a><a href="https://github.com/k1habibi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    <p class="play" id="hint"><b>&#9835;</b> Move over the water to play. Deeper is lower. Scroll down to dive.</p>
   </div>
-</footer>
+</section>
+
+<section class="band dark research" id="research"><div class="wrap two">
+  <div>
+    <p class="kick reveal">01 · Research</p>
+    <h2>Research</h2>
+    <div class="reveal"><p>Wadi Dayqah, Oman&#x27;s largest supply reservoir, is layered for much of the year: warm water over cold, oxygen lost at depth, algae in a thin band far below the surface. Since January 2025 I have studied it with a CTD profiler lowered from a boat, drone flights, satellite images and physics-aware models.</p>
+<p>Three threads run through my papers: deep learning that follows cause and effect and states its uncertainty, water quality indices with traceable weights, and checks of how deep drone and satellite images really see.</p>
+<p class="small">Before research I ran the water distribution system of a city of 11,000 people (2023 to 2025).</p></div>
+    <div class="nums reveal"><div><b>501</b><span>profiler casts</span></div><div><b>5</b><span>drone surveys</span></div><div><b>3.4 to 3.9</b><span>optical depths down to the chlorophyll peak</span></div><div><b>~90%</b><span>of sunlit-layer chlorophyll below what sensors see</span></div></div>
+  </div>
+  <div class="kit">
+    <figure class="reveal"><canvas id="kitdrone" role="img" aria-label="Ink drawing of our survey drone with its four propellers turning."></canvas><figcaption><b>The drone</b>DJI Matrice 200 V2 with a MicaSense Altum multispectral and thermal camera. It sees only the top layer.</figcaption></figure>
+    <figure class="reveal"><div class="ctdbox"><div class="ctdwrap"><i></i><img src="ink-ctd-light.png" alt="Ink drawing of our CTD profiler." width="158" height="520"></div><figcaption><b>The profiler</b>Lowered from a boat, it logs temperature, pH, conductivity, chlorophyll, turbidity, oxygen and ORP on the way down.</figcaption></div></figure>
+  </div>
+</div><svg class="edge" data-fill="#EFE3CF" data-seed="3" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"></svg></section>
+
+<section class="band paper" id="projects"><div class="wrap">
+  <p class="kick reveal">02 · Projects</p>
+  <h2>Projects</h2>
+  <p class="muted reveal" style="max-width:62ch;margin:0 0 56px">Numbers come from the papers; the drawings are sketches.</p>
+  <article class="proj reveal"><div class="media"><canvas data-scene="joh" role="img" aria-label="Animated sketch: A soft-causal ensemble for probabilistic water quality"></canvas></div><div>
+    <p class="where">Journal of Hydrology, 2026</p>
+    <h3>A soft-causal ensemble for probabilistic water quality</h3>
+    <p>Scarce field data can push deep networks to answers that make no physical sense. A five-member ensemble, given the causal order of seven CTD variables, learned from 16,096 measurements and says how sure it is.</p>
+    <p><a class="go" href="https://doi.org/10.1016/j.jhydrol.2026.136466" target="_blank" rel="noopener noreferrer">doi.org/10.1016/j.jhydrol.2026.136466</a></p>
+  </div></article>
+  <article class="proj reveal"><div class="media"><canvas data-scene="envdev" role="img" aria-label="Animated sketch: A water quality index you can trace, and a 3D twin of the reservoir"></canvas></div><div>
+    <p class="where">Environmental Development, 2026</p>
+    <h3>A water quality index you can trace, and a 3D twin of the reservoir</h3>
+    <p>From 31,322 CTD points over twelve months: an index whose weights are traced with SHAP and LIME, and a 3D model of the reservoir over time. One set of weights did not hold across seasons, depths and places.</p>
+    <p><a class="go" href="https://doi.org/10.1016/j.envdev.2026.101464" target="_blank" rel="noopener noreferrer">doi.org/10.1016/j.envdev.2026.101464</a></p>
+  </div></article>
+  <article class="proj reveal"><div class="media"><canvas data-scene="rse" role="img" aria-label="Animated sketch: How deep can drone and satellite sensors see?"></canvas></div><div>
+    <p class="where">Remote Sensing of Environment, in preparation</p>
+    <h3>How deep can drone and satellite sensors see?</h3>
+    <p>Five drone surveys and 501 profiler casts. The chlorophyll peak sat a median 3.4 to 3.9 optical depths down; about 90% of sunlit-layer chlorophyll lay below what the sensors sample.</p>
+    
+  </div></article>
+  <article class="proj reveal"><div class="media"><canvas data-scene="jcp" role="img" aria-label="Animated sketch: Measuring fewer indicators without fooling the index"></canvas></div><div>
+    <p class="where">Journal of Environmental Management, under review</p>
+    <h3>Measuring fewer indicators without fooling the index</h3>
+    <p>Leaving indicators out biases the CCME index. Over 711 thermal layers, the best three matched the full index class in 67% of cases; anchoring the other four raised that to 97%.</p>
+    
+  </div></article>
+  <article class="proj reveal"><div class="media"><canvas data-scene="ecm" role="img" aria-label="Animated sketch: Pumped storage across several dams"></canvas></div><div>
+    <p class="where">Energy Conversion and Management, 2026, co-author</p>
+    <h3>Pumped storage across several dams</h3>
+    <p>Pumped storage linking several dams, optimized for energy arbitrage and reliable supply in arid regions. I helped review and edit the study.</p>
+    <p><a class="go" href="https://doi.org/10.1016/j.enconman.2026.121283" target="_blank" rel="noopener noreferrer">doi.org/10.1016/j.enconman.2026.121283</a></p>
+  </div></article>
+  <article class="proj reveal"><div class="shots"><img src="dash_1.png" alt="Example screen of the intake dashboard with made-up data: input sliders, four strategy cards and a yearly chart." width="1280" height="760" loading="lazy"><img src="dash_2.png" alt="Example screen of the intake dashboard with made-up data: a layer moving through the water column over a year, and two intake depths." width="1280" height="760" loading="lazy"></div><div>
+    <p class="where">Software · example screens, made-up data</p>
+    <h3>A dashboard for choosing the depth of a seawater intake</h3>
+    <p>A web dashboard that runs its Python model in the browser. Users set the plant and the water, compare intake strategies side by side, and watch the charts change at once.</p>
+    
+  </div></article>
+</div><svg class="edge" data-fill="#241B1E" data-seed="7" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"></svg></section>
+
+<section class="band dark pubs" id="papers"><div class="wrap">
+  <p class="kick reveal">03 · Papers</p>
+  <h2>Papers</h2>
+  <p class="muted reveal">New papers and citations appear first on <a href="https://scholar.google.com/citations?user=Z-ZChvcAAAAJ" target="_blank" rel="noopener noreferrer" style="color:var(--amber);font:inherit;margin:0">Google Scholar</a>.</p>
+  <h3 class="reveal">Published <small>3</small></h3>
+<ol class="reveal">
+<li><span class="y">2026</span><span><span class="me">Habibi K</span>, Nikoo MR, Kerachian R, Nazari R, Šimůnek J, Gandomi AH. A physics-informed, soft-causal ensemble deep neural network for robust probabilistic water quality assessment in arid regions. <i>Journal of Hydrology</i> 680, 136466. <a href="https://doi.org/10.1016/j.jhydrol.2026.136466" target="_blank" rel="noopener noreferrer">DOI</a></span></li>
+<li><span class="y">2026</span><span><span class="me">Habibi K</span>, Nikoo MR, Afzali SH, Nazari R, Mishra A, Kerachian R, Šimůnek J, Gandomi AH. Developing a water quality index for reservoirs using explainable AI and a time-varying 3D digital twin: a case study, Wadi Dayqah Dam, Oman. <i>Environmental Development</i> 59, 101464. <a href="https://doi.org/10.1016/j.envdev.2026.101464" target="_blank" rel="noopener noreferrer">DOI</a></span></li>
+<li><span class="y">2026</span><span>Karimi A, Nikoo MR, Hoseini Karani MM, Al-Saadi SN, <span class="me">Habibi K</span>. Hydro-economic optimization of a novel multi-dam pumped-storage system for energy arbitrage and water-supply reliability in arid regions. <i>Energy Conversion and Management</i> 356, 121283. <a href="https://doi.org/10.1016/j.enconman.2026.121283" target="_blank" rel="noopener noreferrer">DOI</a></span></li>
+</ol>
+<h3 class="reveal">Under review <small>1</small></h3>
+<ol class="reveal">
+<li><span class="y">submitted</span><span><span class="me">Habibi K</span>, Nikoo MR, Afzali SH, Nazari R, Chen M, Shahvaran AR. Developing an evidence-anchored framework to reduce water quality indicators while preserving index reliability. <i>Journal of Environmental Management</i>.</span></li>
+</ol>
+<details class="reveal"><summary>In preparation <small>9</small></summary>
+<ol>
+<li><span class="y">to submit</span><span><span class="me">Habibi K</span>, Nikoo MR, Shahvaran AR, Kerachian R, Nazari R, Šimůnek J. Developing causal graph adjustment and a reversed-response audit to correct overstated phosphorus effects and screen chlorophyll-a models in turbid waters. <i>Journal of Environmental Management</i>.</span></li>
+<li><span class="y">to submit</span><span><span class="me">Habibi K</span>, Nikoo MR, Shahvaran AR, Kerachian R, Nazari R, Šimůnek J. How deep can drone and satellite sensors see into a stratified reservoir? An optical-depth check and surface-to-column tests at Wadi Dayqah. <i>Remote Sensing of Environment</i>.</span></li>
+<li><span class="y">to submit</span><span>Nikoo MR, <span class="me">Habibi K</span>, Kerachian R. Choosing seawater intake depth for desalination and power plants when satellites cannot see below the surface: the IntakeLayer dashboard. <i>Applied Energy</i>.</span></li>
+<li><span class="y">drafting</span><span>Nikoo MR, <span class="me">Habibi K</span>, Kerachian R. Counting the algal-bloom outages of Oman&#x27;s desalination plants and the gaps in their public record with a sealed bilingual census and a language-model agent.</span></li>
+<li><span class="y">drafting</span><span>Nikoo MR, <span class="me">Habibi K</span>, Kerachian R. Counting the days a free ocean model places a desalination intake band below the mixed layer on the Sea of Oman, 1993 to 2100.</span></li>
+<li><span class="y">to submit</span><span><span class="me">Habibi K</span>, Nikoo MR, Chen M, Shahvaran AR, Kerachian R. Developing a lake-by-lake test to weigh sulfate, climate and satellite records against calcium loss in recovering soft-water lakes. <i>Journal of Hydrology</i>.</span></li>
+<li><span class="y">to submit</span><span><span class="me">Habibi K</span>, Shahvaran AR, Nikoo MR, Kerachian R. Transferred satellite clarity maps need local samples to set their level: tests in a pooled clear group of eight countries and in Uruguay. <i>Environmental Modelling &amp; Software</i>.</span></li>
+<li><span class="y">to submit</span><span><span class="me">Habibi K</span>, Shahvaran AR, Nikoo MR, Kerachian R. Chlorophyll-a rises with phosphorus about half as steeply in a large estuary as in lakes, and slow water does not close the gap. <i>Journal of Environmental Management</i>.</span></li>
+<li><span class="y">to submit</span><span>Shahvaran AR, <span class="me">Habibi K</span>, Nikoo MR, Kerachian R. What can two seasons of a lake&#x27;s own bottom profiles teach a lake model? Bottom oxygen and temperature in 21 lakes, 1988 to 2024. <i>Journal of Environmental Management</i>.</span></li>
+</ol></details>
+</div><svg class="edge" data-fill="#EFE3CF" data-seed="11" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"></svg></section>
+
+<section class="band paper exp" id="experience"><div class="wrap">
+  <p class="kick reveal">04 · Experience</p>
+  <h2>Experience</h2>
+  <div class="reveal"><div class="row"><span class="y">Jan 2025 to now</span><div><b>Research Assistant (remote)</b>, Sultan Qaboos University, Oman (Dr Mohammad Reza Nikoo&#x27;s group)<p>Physics-guided and causal deep learning, explainable AI, digital twins and remote sensing for reservoir water quality.</p></div></div>
+<div class="row"><span class="y">2026 to now</span><div><b>Founder and CEO</b>, Tavan Vira Niroo Sazeh, Iran<p>Water supply, canal and utility construction. All activity stops for the whole PhD.</p></div></div>
+<div class="row"><span class="y">2023 to 2025</span><div><b>Operation Supervisor</b>, Fars Province Water and Wastewater Company (ABFA), Iran<p>Ran the water distribution system of a city of 11,000, supervised daily facility inspections, and worked on machine-vision meter reading.</p></div></div>
+<div class="row"><span class="y">2020 to 2021</span><div><b>Teaching Assistant</b>, Shiraz University<p>Fluid Mechanics, Hydraulics and Advanced Hydraulics, with Prof. S.H. Afzali.</p></div></div>
+<div class="row"><span class="y">2017 to 2018</span><div><b>Construction Intern</b>, Rad Shahr Aftab Inc. and Mohandesin Tarh Saze Inc., Iran</div></div></div>
+  <h3 class="reveal">Education</h3>
+  <div class="reveal"><div class="row"><span class="y">2019 to 2022</span><div><b>MSc Civil Engineering, Water and Hydraulic Structures</b>, Shiraz University<p>CGPA 15.49/20 (cohort mean 13.73), thesis graded Excellent: environmental impact screening with a GA/PSO-tuned Takagi–Sugeno–Kang neuro-fuzzy network, supervised by Prof. S.H. Afzali.</p></div></div>
+<div class="row"><span class="y">2014 to 2019</span><div><b>BSc Civil Engineering</b>, Persian Gulf University, Bushehr</div></div></div>
+  <h3 class="reveal">Honors and membership</h3>
+  <ul class="reveal"><li>Top 6% in the national MSc entrance exam (2019); top 5% in the BSc exam (2014)</li><li>Government scholarship for the MSc, Shiraz University</li><li>Appreciation from the CEO of Fars Province Water and Wastewater Company (2023, 2024) and from the Ministry of Energy</li><li>Member, Iranian Construction Engineering Organization</li></ul>
+  <h3 class="reveal">Methods and tools</h3>
+  <dl class="reveal"><dt>Machine learning</dt><dd>Physics-informed and causal deep learning, ensembles, LSTM, transfer learning, SHAP, LIME, uncertainty quantification, conformal prediction</dd><dt>Optimization and decision making</dt><dd>GA, PSO, NSGA-II, ACO, SA, fuzzy TOPSIS, ANFIS</dd><dt>Programming</dt><dd>Python (TensorFlow, Keras, scikit-learn, XGBoost), MATLAB, R</dd><dt>Data</dt><dd>CTD profiles, drone multispectral and thermal imagery, Sentinel-2, Landsat, GEMStat</dd></dl>
+</div><svg class="edge" data-fill="#241B1E" data-seed="15" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"></svg></section>
+
+<section class="band dark contact" id="contact"><div class="wrap">
+  <p class="kick reveal">05 · Contact</p>
+  <h2>Contact</h2>
+  <p class="reveal">I am applying for funded PhD positions from 2027 in water quality, hydroinformatics, environmental AI and remote sensing. Email is quickest.</p>
+  <p class="reveal" style="max-width:none"><a class="mail js-mail" id="email" href="#contact" data-u="keyvan.habibi.10" data-d="gmail.com">keyvan.habibi.10 [at] gmail.com</a><button class="pill" id="copy" type="button">Copy</button></p>
+  <p class="links reveal"><a href="https://scholar.google.com/citations?user=Z-ZChvcAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://orcid.org/0000-0002-5925-9194" target="_blank" rel="noopener noreferrer">ORCID</a> · <a href="https://www.linkedin.com/in/keyvan-habibi" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Keyvan-Habibi" target="_blank" rel="noopener noreferrer">ResearchGate</a> · <a href="https://github.com/k1habibi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+</div></section>
+</main>
+<a class="top" id="totop" href="#top" aria-label="Back to top">&#8593;</a>
+<footer><div class="wrap">Updated December 2026. Drone and profiler drawn from our field photos. Theremin recordings by Zane Little (CC0).</div></footer>
 
 <script>
-/* ---- scene: joh ---- */
 /* Soft-causal ensemble (Journal of Hydrology 2026).
    Left: the DAG from Table 4 of the paper (7 CTD variables -> WQI), with the
    L2-penalised direct confounder path drawn dashed. Right: the 5-member deep
@@ -1161,7 +738,7 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
     draw: draw
   };
 })();
-/* ---- scene: envdev ---- */
+
 (function () {
   window.KHAnims = window.KHAnims || {};
 
@@ -1466,339 +1043,215 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
     }
   };
 })();
-/* ---- scene: wr ---- */
+
 (function () {
   window.KHAnims = window.KHAnims || {};
 
-  var PER = 16;
+  // ---- precompute (seeded, no randomness inside draw) ----
+  var seed = 20240917;
+  function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+
+  var N = 101, DZ = 0.05;            // optical depth 0..5
+  var ZPK = 3.65, SIG = 0.55, ZEU = 4.6; // illustrative peak inside the real 3.4-3.9 band; euphotic base = 1% light
+  var cn = new Array(N), ex = new Array(N);
+
+  function rawC(z, b) {
+    var base = z < ZPK ? b : b * Math.exp(-(z - ZPK) * 1.5);
+    return base + Math.exp(-(z - ZPK) * (z - ZPK) / (2 * SIG * SIG));
+  }
+  function frac(b) { // share of euphotic (0..ZEU) area that lies above z90 (0..1)
+    var a1 = 0, a2 = 0, s = 0.01;
+    for (var z = s / 2; z < ZEU; z += s) { var v = rawC(z, b) * s; a2 += v; if (z < 1) a1 += v; }
+    return a1 / a2;
+  }
+  // choose the base so the drawn shape matches the real finding (about 10% above z90)
+  var lo = 0.01, hi = 2;
+  for (var k = 0; k < 40; k++) { var mid = (lo + hi) / 2; if (frac(mid) < 0.1) lo = mid; else hi = mid; }
+  var B = (lo + hi) / 2, cmax = 0;
+  for (var i = 0; i < N; i++) { cn[i] = rawC(i * DZ, B); if (cn[i] > cmax) cmax = cn[i]; ex[i] = Math.exp(-i * DZ); }
+  for (i = 0; i < N; i++) cn[i] /= cmax;
+
+  var NPX = 60, pxb = new Array(NPX);
+  for (i = 0; i < NPX; i++) pxb[i] = rnd();
+  var ND = 12, dz = [], dfx = [], dph = [];
+  for (i = 0; i < ND; i++) { dz.push(3.2 + rnd() * 0.9); dfx.push(0.1 + rnd() * 0.8); dph.push(rnd() * 6.283); }
+
+  function cAt(z) { var f = z / DZ, j = Math.min(N - 2, Math.floor(f)), r = f - j; return cn[j] + (cn[j + 1] - cn[j]) * r; }
+  function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
+  function ease(v) { v = clamp(v); return 0.5 - 0.5 * Math.cos(Math.PI * v); }
+
   var F10 = '500 10px "IBM Plex Mono", Consolas, monospace';
   var F11 = '500 11px "IBM Plex Mono", Consolas, monospace';
-  var BIG = '800 22px "Bricolage Grotesque", "Segoe UI", sans-serif';
   var TAU = Math.PI * 2;
 
-  function rng(seed) {
-    return function () {
-      seed = (seed + 0x6D2B79F5) | 0;
-      var t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-  }
-  function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
-  function ease(x) { x = clamp(x); return 0.5 - 0.5 * Math.cos(Math.PI * x); }
-
-  // station cloud (unit coordinates, tilted NW-SE like a long landmass); illustrative positions
-  var R = rng(20260927);
-  var DOTS = [];
-  var rot = 0.42, cr = Math.cos(rot), sr = Math.sin(rot);
-  for (var i = 0; i < 80; i++) {
-    var a = R() * TAU;
-    var rr = Math.sqrt(R()) * (1 + 0.16 * Math.sin(3 * a + 1.1) + 0.08 * Math.sin(5 * a));
-    var ux = Math.cos(a) * rr, uy = Math.sin(a) * rr * 0.72;
-    DOTS.push({ x: ux * cr - uy * sr, y: ux * sr + uy * cr, s: 1.3 + R() * 0.9, k: 1 + Math.floor(R() * 3), ph: R() * TAU });
-  }
-  var DTOP = 0, DBOT = 0;
-  for (i = 0; i < DOTS.length; i++) { DTOP = Math.min(DTOP, DOTS[i].y); DBOT = Math.max(DBOT, DOTS[i].y); }
-
-  // response plot shapes (illustrative)
-  var HW = 0.11;
-  function env(u) { return 0.18 + 0.56 / (1 + Math.exp(-(u - 0.5) * 7)); }
-  function net(u) { return env(u) + 0.045 * Math.sin(u * 8.5 + 0.4); }
-  var STEP = [0.02, -0.03, 0.17, 0.01, -0.03, -0.19, 0.03, 0.17, -0.02];
-  var NS = STEP.length;
-  var STEPV = [];
-  for (var k = 0; k < NS; k++) STEPV.push(env((k + 0.5) / NS) + STEP[k]);
-
-  function bez(p0x, p0y, cx, cy, p2x, p2y, s, out) {
-    var m = 1 - s;
-    out[0] = m * m * p0x + 2 * m * s * cx + s * s * p2x;
-    out[1] = m * m * p0y + 2 * m * s * cy + s * s * p2y;
-  }
-  var PT = [0, 0];
-
-  function dag(ctx, x, y, P) {
-    ctx.fillStyle = P.deep;
-    ctx.globalAlpha *= 1;
-    ctx.beginPath();
-    if (ctx.roundRect) ctx.roundRect(x - 16, y - 11, 32, 22, 5); else ctx.rect(x - 16, y - 11, 32, 22);
-    ctx.fill();
-    ctx.strokeStyle = P.sand;
-    ctx.lineWidth = 1;
-    ctx.stroke();
-    var n = [[-8, -5], [8, -5], [-3, 5], [8, 5]];
-    ctx.beginPath();
-    ctx.moveTo(x + n[0][0], y + n[0][1]); ctx.lineTo(x + n[2][0], y + n[2][1]);
-    ctx.moveTo(x + n[0][0], y + n[0][1]); ctx.lineTo(x + n[3][0], y + n[3][1]);
-    ctx.moveTo(x + n[1][0], y + n[1][1]); ctx.lineTo(x + n[3][0], y + n[3][1]);
-    ctx.moveTo(x + n[2][0], y + n[2][1]); ctx.lineTo(x + n[3][0], y + n[3][1]);
-    ctx.stroke();
-    ctx.fillStyle = P.sand;
-    for (var j = 0; j < 4; j++) {
-      ctx.beginPath(); ctx.arc(x + n[j][0], y + n[j][1], 2.2, 0, TAU); ctx.fill();
-    }
-  }
-
-  function phase1(ctx, W, H, t1, tt, P, A) {
-    var small = W < 380;
-    var ccx = Math.max(66, 0.2 * W), ccy = 0.5 * H;
-    var rx = Math.min(0.14 * W, 72), ry = Math.min(0.27 * H, (H - 58 - ccy) / DBOT);
-    // stations
-    ctx.fillStyle = P.teal;
-    for (var i = 0; i < DOTS.length; i++) {
-      var d = DOTS[i];
-      ctx.globalAlpha = A * (0.62 + 0.3 * Math.sin(TAU * d.k * tt / PER + d.ph));
-      ctx.beginPath(); ctx.arc(ccx + d.x * rx, ccy + d.y * ry, d.s, 0, TAU); ctx.fill();
-    }
-
-    // reservoir cross-section
-    var hw = Math.min(0.12 * W, 60);
-    var rcx = W - 12 - hw - 12;
-    var sY = 0.48 * H, bY = 0.78 * H;
-    ctx.globalAlpha = A;
-    ctx.save();
-    ctx.beginPath();
-    ctx.moveTo(rcx - hw, sY);
-    ctx.bezierCurveTo(rcx - hw * 0.45, bY, rcx + hw * 0.45, bY, rcx + hw, sY);
-    ctx.closePath();
-    var g = ctx.createLinearGradient(0, sY, 0, bY);
-    g.addColorStop(0, 'rgba(92,200,188,0.42)');
-    g.addColorStop(1, 'rgba(92,200,188,0.08)');
-    ctx.fillStyle = g;
-    ctx.fill();
-    ctx.clip();
-    // stratification lines and chlorophyll layer
-    var dep = (0.25 * sY + 0.75 * bY) - sY;
-    ctx.fillStyle = P.chl;
-    ctx.globalAlpha = A * 0.22;
-    ctx.fillRect(rcx - hw, sY + dep * 0.52, hw * 2, dep * 0.12);
-    ctx.strokeStyle = P.soft;
-    ctx.lineWidth = 1;
-    ctx.setLineDash([3, 3]);
-    ctx.globalAlpha = A * 0.45;
-    ctx.beginPath();
-    ctx.moveTo(rcx - hw, sY + dep * 0.3); ctx.lineTo(rcx + hw, sY + dep * 0.3);
-    ctx.stroke();
-    ctx.setLineDash([]);
-    ctx.restore();
-    // banks
-    ctx.globalAlpha = A * 0.9;
-    ctx.strokeStyle = P.soft;
-    ctx.lineWidth = 1;
-    ctx.lineCap = 'round';
-    ctx.beginPath();
-    ctx.moveTo(rcx - hw - 10, sY - 10);
-    ctx.lineTo(rcx - hw, sY);
-    ctx.bezierCurveTo(rcx - hw * 0.45, bY, rcx + hw * 0.45, bY, rcx + hw, sY);
-    ctx.lineTo(rcx + hw + 10, sY - 12);
-    ctx.stroke();
-    ctx.strokeStyle = P.teal;
-    ctx.globalAlpha = A * 0.8;
-    ctx.beginPath(); ctx.moveTo(rcx - hw, sY); ctx.lineTo(rcx + hw, sY); ctx.stroke();
-
-    // depth bins (CTD-like cast) after arrival
-    var nb = 7, last = -1;
-    for (var b = 0; b < nb; b++) {
-      var ab = ease((t1 - 4.8 - b * 0.18) / 0.3);
-      if (ab <= 0) continue;
-      last = b;
-      var by = sY + 5 + b * (dep - 11) / (nb - 1);
-      ctx.globalAlpha = A * ab;
-      ctx.fillStyle = (b === 4) ? P.chl : P.teal;
-      ctx.beginPath(); ctx.arc(rcx, by, 2, 0, TAU); ctx.fill();
-    }
-    if (last >= 0) {
-      ctx.globalAlpha = A * 0.5;
-      ctx.strokeStyle = P.sand;
-      ctx.beginPath(); ctx.moveTo(rcx + 6, sY + 2); ctx.lineTo(rcx + 6, sY + 5 + last * (dep - 11) / (nb - 1)); ctx.stroke();
-    }
-
-    // transfer arc
-    var p0x = ccx, p0y = ccy + DTOP * ry - 30;
-    var p2x = rcx, p2y = sY - 31;
-    var cx = (p0x + p2x) / 2, cy = Math.min(p0y, p2y) - 0.22 * H;
-    var s = ease((t1 - 1.0) / 3.6);
-    ctx.globalAlpha = A * 0.55;
-    ctx.strokeStyle = P.grid;
-    ctx.setLineDash([2, 4]);
-    ctx.beginPath(); ctx.moveTo(p0x, p0y); ctx.quadraticCurveTo(cx, cy, p2x, p2y); ctx.stroke();
-    ctx.setLineDash([]);
-    if (s > 0.001) {
-      ctx.globalAlpha = A * 0.85;
-      ctx.strokeStyle = P.sand;
-      ctx.beginPath(); ctx.moveTo(p0x, p0y);
-      var N = 32;
-      for (var q = 1; q <= N; q++) { bez(p0x, p0y, cx, cy, p2x, p2y, s * q / N, PT); ctx.lineTo(PT[0], PT[1]); }
-      ctx.stroke();
-    }
-    bez(p0x, p0y, cx, cy, p2x, p2y, s, PT);
-    ctx.globalAlpha = A;
-    ctx.shadowColor = P.sand; ctx.shadowBlur = 6;
-    dag(ctx, PT[0], PT[1], P);
-    ctx.shadowBlur = 0;
-    ctx.font = F10; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-    ctx.fillStyle = P.sand;
-    ctx.fillText('pipeline', PT[0], PT[1] + 22);
-
-    // caption between the two sites
-    var mx = (ccx + rx + rcx - hw - 10) / 2;
-    ctx.fillStyle = P.soft;
-    ctx.globalAlpha = A * 0.9;
-    ctx.fillText(small ? 'the pipeline' : 'pipeline transferred,', mx, 0.66 * H);
-    ctx.fillText(small ? 'travels' : 'not the fitted graph', mx, 0.66 * H + 13);
-
-    // site labels
-    ctx.globalAlpha = A;
-    ctx.font = F11; ctx.fillStyle = P.text;
-    ctx.textAlign = 'left';
-    ctx.fillText('Mexico, 1,012 stations', 12, H - 38);
-    ctx.textAlign = 'right';
-    ctx.fillText('Wadi Dayqah, Oman', W - 12, H - 38);
-    ctx.font = F10; ctx.fillStyle = P.soft;
-    ctx.textAlign = 'left';
-    ctx.fillText(small ? '4,163 samples' : '4,163 samples, 2012–2021', 12, H - 25);
-    ctx.textAlign = 'right';
-    ctx.fillText(small ? '8,810 depth bins' : '8,810 depth bins, 17 campaigns', W - 12, H - 25);
-  }
-
-  function phase2(ctx, W, H, t2, P, A, ptr) {
-    var small = W < 380;
-    var x0 = 34, x1 = Math.round(W * (small ? 0.6 : 0.64)), y0 = 34, y1 = H - 34;
-    function px(u) { return x0 + u * (x1 - x0); }
-    function py(v) { return y1 - v * (y1 - y0); }
-    var u, j;
-
-    // panel header (family style: 10px soft, baseline 20)
-    ctx.globalAlpha = A; ctx.font = F10; ctx.fillStyle = P.soft; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
-    ctx.fillText('Wadi Dayqah nowcast', 12, 20);
-
-    // axes
-    ctx.globalAlpha = A * 0.8;
-    ctx.strokeStyle = P.soft; ctx.lineWidth = 1; ctx.lineCap = 'round';
-    ctx.beginPath(); ctx.moveTo(x0, y0 - 6); ctx.lineTo(x0, y1); ctx.lineTo(x1 + 6, y1); ctx.stroke();
-    ctx.font = F10; ctx.fillStyle = P.soft; ctx.textBaseline = 'alphabetic';
-    ctx.textAlign = 'center';
-    ctx.fillText('temperature (°C)', (x0 + x1) / 2, y1 + 16);
-    ctx.save();
-    ctx.translate(x0 - 10, (y0 + y1) / 2); ctx.rotate(-Math.PI / 2);
-    ctx.fillText('Chl-a response', 0, 0);
-    ctx.restore();
-
-    // envelope band
-    var M = 24;
-    ctx.beginPath();
-    for (j = 0; j <= M; j++) { u = j / M; ctx[j ? 'lineTo' : 'moveTo'](px(u), py(env(u) + HW)); }
-    for (j = M; j >= 0; j--) { u = j / M; ctx.lineTo(px(u), py(env(u) - HW)); }
-    ctx.closePath();
-    ctx.fillStyle = P.teal; ctx.globalAlpha = A * 0.15; ctx.fill();
-    ctx.strokeStyle = P.teal; ctx.globalAlpha = A * 0.35; ctx.stroke();
-    ctx.globalAlpha = A * 0.85; ctx.fillStyle = P.teal; ctx.textAlign = 'left';
-    ctx.fillText(small ? 'envelope' : 'assumed envelope', x0 + 8, py(0.64));
-
-    // pointer guide
-    if (ptr && ptr.active) {
-      var gx = ptr.x * W;
-      if (gx > x0 && gx < x1) {
-        ctx.globalAlpha = A * 0.25; ctx.strokeStyle = P.soft;
-        ctx.beginPath(); ctx.moveTo(gx, y0); ctx.lineTo(gx, y1); ctx.stroke();
-      }
-    }
-
-    // network curve
-    var pn = ease((t2 - 1.4) / 2.2);
-    if (pn > 0.001) {
-      var NN = 40;
-      ctx.globalAlpha = A; ctx.strokeStyle = P.teal; ctx.lineWidth = 1.5;
-      ctx.shadowColor = P.teal; ctx.shadowBlur = 6;
-      ctx.beginPath();
-      for (j = 0; j <= NN; j++) {
-        u = pn * j / NN;
-        ctx[j ? 'lineTo' : 'moveTo'](px(u), py(net(u)));
-      }
-      ctx.stroke();
-      ctx.shadowBlur = 0;
-      ctx.fillStyle = P.teal;
-      ctx.beginPath(); ctx.arc(px(pn), py(net(pn)), 2.6, 0, TAU); ctx.fill();
-      ctx.lineWidth = 1;
-    }
-
-    // tree-ensemble step curve
-    var pt = ease((t2 - 3.8) / 2.6);
-    if (pt > 0.001) {
-      ctx.globalAlpha = A * 0.95; ctx.strokeStyle = P.sand; ctx.lineWidth = 1.5;
-      ctx.beginPath();
-      for (k = 0; k < NS; k++) {
-        var ua = k / NS, ub = (k + 1) / NS;
-        if (ua >= pt) break;
-        var yv = py(STEPV[k]);
-        if (k === 0) ctx.moveTo(px(ua), yv); else ctx.lineTo(px(ua), yv);
-        ctx.lineTo(px(Math.min(ub, pt)), yv);
-      }
-      ctx.stroke();
-      ctx.lineWidth = 1;
-      for (k = 0; k < NS; k++) {
-        var um = (k + 0.5) / NS;
-        if (Math.abs(STEP[k]) <= HW) continue;
-        var ac = clamp((pt - um) / 0.06);
-        if (ac <= 0) continue;
-        var cxp = px(um), cyp = py(STEPV[k]);
-        ctx.globalAlpha = A * ac * 0.35; ctx.strokeStyle = P.coral;
-        ctx.beginPath(); ctx.arc(cxp, cyp, 6, 0, TAU); ctx.stroke();
-        ctx.globalAlpha = A * ac; ctx.fillStyle = P.coral;
-        ctx.beginPath(); ctx.arc(cxp, cyp, 2.8, 0, TAU); ctx.fill();
-      }
-    }
-
-    // readouts
-    var rx = x1 + 18, base = H / 2 - 62;
-    var an = ease((t2 - 3.4) / 0.6), at = ease((t2 - 6.4) / 0.6);
-    ctx.textAlign = 'left';
-    ctx.globalAlpha = A * (0.35 + 0.65 * an);
-    ctx.font = F11; ctx.fillStyle = P.teal;
-    ctx.fillText('network', rx, base);
-    ctx.globalAlpha = A * an;
-    ctx.font = BIG; ctx.fillText('5.5%', rx, base + 24);
-    ctx.globalAlpha = A * (0.35 + 0.65 * at);
-    ctx.font = F11; ctx.fillStyle = P.sand;
-    ctx.fillText('tree ensembles', rx, base + 50);
-    ctx.globalAlpha = A * at;
-    ctx.font = BIG; ctx.fillText('20–38%', rx, base + 74);
-    ctx.globalAlpha = A * Math.max(an, at);
-    ctx.font = F10; ctx.fillStyle = P.soft;
-    ctx.fillText(small ? 'bins outside' : 'of forward nowcast', rx, base + 95);
-    ctx.fillText(small ? 'the envelope' : 'bins outside envelope', rx, base + 108);
-  }
-
-  window.KHAnims.wr = {
-    period: PER,
-    still: 13.5,
-    alt: 'The same pipeline travels from 1,012 Mexican water-quality stations to the Wadi Dayqah reservoir in Oman; ' +
-         'there the network stays inside an assumed temperature envelope (5.5% of nowcast bins outside) while tree ensembles break it (20 to 38%).',
+  window.KHAnims.rse = {
+    period: 16,
+    still: 12.6,
+    alt: 'A satellite crosses the sky and lights a row of Sentinel-2 pixels on the water; below, on an optical-depth axis, light fades by z90 at one optical depth while chlorophyll peaks 3.4 to 3.9 optical depths down, so about 90% of euphotic chlorophyll lies below what the sensors see.',
     draw: function (ctx, W, H, t, P, ptr) {
-      var tt = ((t % PER) + PER) % PER;
-      ctx.globalAlpha = 1; ctx.shadowBlur = 0; ctx.setLineDash([]);
-      var g = ctx.createLinearGradient(0, 0, 0, H);
-      g.addColorStop(0, P.top); g.addColorStop(1, P.deep);
-      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      var per = 16, u = (t % per) / per, small = W < 380;
+      var g = u < 0.9 ? 1 : 0.5 + 0.5 * Math.cos(Math.PI * (u - 0.9) / 0.1); // loop fade
 
-      var a1, a2, x;
-      if (tt < 6) { a1 = 1; a2 = 0; }
-      else if (tt < 7) { x = ease(tt - 6); a1 = 1 - x; a2 = x; }
-      else if (tt < 15.2) { a1 = 0; a2 = 1; }
-      else { x = ease((tt - 15.2) / 0.8); a1 = x; a2 = 1 - x; }
-      var t1 = tt < 7 ? tt : 0;
-      var t2 = tt >= 6 ? tt - 6 : 0;
-      if (a1 > 0.001) phase1(ctx, W, H, t1, tt, P, a1);
-      if (a2 > 0.001) phase2(ctx, W, H, t2, P, a2, ptr);
+      // geometry
+      var skyB = 40, yS = 48, yB = H - 14, ax = 38;
+      var xMax = Math.round(W * 0.6), rx = xMax + 8;
+      var wC = (xMax - ax) * 0.62, wL = (xMax - ax) * 0.75;
+      function yz(z) { return yS + z * (yB - yS) / 5; }
+      function xc(z) { return ax + wC * cAt(z); }
+
+      // background water + sky band
+      var gr = ctx.createLinearGradient(0, 0, 0, H);
+      gr.addColorStop(0, P.top); gr.addColorStop(1, P.deep);
+      ctx.globalAlpha = 1; ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+      var gs = ctx.createLinearGradient(0, 0, 0, skyB);
+      gs.addColorStop(0, P.sky); gs.addColorStop(1, P.top);
+      ctx.globalAlpha = 0.8; ctx.fillStyle = gs; ctx.fillRect(0, 0, W, skyB);
+      ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+
+      // sensed layer wash (surface to z90)
+      ctx.globalAlpha = 0.07; ctx.fillStyle = P.teal; ctx.fillRect(ax, yS, W - 12 - ax, yz(1) - yS);
+
+      // satellite pass and Sentinel-2 pixels
+      var satOn = u < 0.88, sx = -20 + (W + 40) * (u / 0.88), sy = 17;
+      var pitch = small ? 9 : 10, ps = pitch - 2, npx = Math.min(NPX, Math.floor((W - 12 - ax + 2) / pitch));
+      if (satOn) {
+        ctx.globalAlpha = 0.10; ctx.fillStyle = P.sand;
+        ctx.beginPath(); ctx.moveTo(sx, sy + 3); ctx.lineTo(sx + 13, skyB); ctx.lineTo(sx - 13, skyB); ctx.closePath(); ctx.fill();
+      }
+      for (i = 0; i < npx; i++) {
+        var px = ax + i * pitch, pc = px + ps / 2;
+        var lit = satOn ? clamp((sx - pc) / 22) : 1;
+        lit *= g;
+        ctx.globalAlpha = 0.13 * (1 - lit);
+        ctx.fillStyle = P.soft; ctx.fillRect(px, skyB, ps, ps);
+        if (lit > 0.01) {
+          var b = pxb[i];
+          ctx.globalAlpha = lit * (0.3 + 0.55 * b);
+          ctx.fillStyle = b > 0.82 ? P.chl : P.teal;
+          ctx.fillRect(px, skyB, ps, ps);
+        }
+        if (satOn && Math.abs(sx - pc) < 10) {
+          ctx.globalAlpha = 0.9 * (1 - Math.abs(sx - pc) / 10); ctx.strokeStyle = P.sand; ctx.lineWidth = 1;
+          ctx.strokeRect(px + 0.5, skyB + 0.5, ps - 1, ps - 1);
+        }
+      }
+      if (satOn) { // satellite body + panels
+        ctx.globalAlpha = 1; ctx.fillStyle = P.soft;
+        ctx.fillRect(sx - 13, sy - 1.5, 8, 3); ctx.fillRect(sx + 5, sy - 1.5, 8, 3);
+        ctx.fillStyle = P.sand; ctx.fillRect(sx - 3, sy - 2.5, 6, 5);
+      }
+
+      // small drone hovering (follows the pointer gently)
+      var dxp = ptr && ptr.active ? Math.max(rx + 16, Math.min(W - 26, ptr.x * W)) : rx + (W - 12 - rx) * 0.62 + 5 * Math.sin(TAU * u * 2);
+      var dyp = 27 + 1.5 * Math.sin(TAU * u * 3);
+      ctx.globalAlpha = 0.09; ctx.fillStyle = P.sand;
+      ctx.beginPath(); ctx.moveTo(dxp - 2, dyp + 2); ctx.lineTo(dxp + 2, dyp + 2); ctx.lineTo(dxp + 8, skyB); ctx.lineTo(dxp - 8, skyB); ctx.closePath(); ctx.fill();
+      ctx.globalAlpha = 1; ctx.strokeStyle = P.soft; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(dxp - 8, dyp - 2); ctx.lineTo(dxp + 8, dyp - 2);
+      ctx.moveTo(dxp - 11, dyp - 4); ctx.lineTo(dxp - 5, dyp - 4); ctx.moveTo(dxp + 5, dyp - 4); ctx.lineTo(dxp + 11, dyp - 4); ctx.stroke();
+      ctx.fillStyle = P.text; ctx.fillRect(dxp - 3, dyp - 3, 6, 3);
+
+      // water surface
+      ctx.globalAlpha = 0.9; ctx.strokeStyle = P.teal; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(ax, yS + 0.5); ctx.lineTo(W - 12, yS + 0.5); ctx.stroke();
+
+      // optical depth axis
+      ctx.globalAlpha = 0.8; ctx.strokeStyle = P.soft;
+      ctx.beginPath(); ctx.moveTo(ax + 0.5, yS); ctx.lineTo(ax + 0.5, yB);
+      for (var zt = 0; zt <= 5; zt++) { var yt = Math.round(yz(zt)) + 0.5; ctx.moveTo(ax - 3, yt); ctx.lineTo(ax + 0.5, yt); }
+      ctx.stroke();
+      ctx.font = F10; ctx.fillStyle = P.soft; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+      for (zt = 0; zt <= 5; zt++) ctx.fillText(String(zt), ax - 6, yz(zt) + (zt === 0 ? 3 : 0));
+      ctx.save(); ctx.translate(15, (yS + yB) / 2); ctx.rotate(-Math.PI / 2);
+      ctx.textAlign = 'center'; ctx.fillText('optical depth', 0, 0); ctx.restore();
+      // real chlorophyll-maximum band on the axis (median 3.4 to 3.9)
+      ctx.globalAlpha = 1; ctx.strokeStyle = P.chl; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(ax + 0.5, yz(3.4)); ctx.lineTo(ax + 0.5, yz(3.9)); ctx.stroke();
+
+      // chlorophyll fill grows downward over the loop
+      var zf = ZEU * ease((u - 0.18) / 0.42);
+      function fillBand(za, zb, col, al) {
+        if (zb <= za + 0.001) return;
+        ctx.globalAlpha = al; ctx.fillStyle = col; ctx.beginPath();
+        ctx.moveTo(ax + 1, yz(za)); ctx.lineTo(xc(za), yz(za));
+        for (var j = Math.ceil(za / DZ + 1e-6); j * DZ < zb; j++) ctx.lineTo(ax + wC * cn[j], yz(j * DZ));
+        ctx.lineTo(xc(zb), yz(zb)); ctx.lineTo(ax + 1, yz(zb)); ctx.closePath(); ctx.fill();
+      }
+      fillBand(0, Math.min(zf, 1), P.teal, 0.45 * g);
+      fillBand(1, zf, P.chl, 0.32 * g);
+
+      // euphotic base (faint)
+      ctx.globalAlpha = 0.35; ctx.strokeStyle = P.soft; ctx.lineWidth = 1; ctx.setLineDash([1, 3]);
+      ctx.beginPath(); ctx.moveTo(ax, Math.round(yz(ZEU)) + 0.5); ctx.lineTo(xMax, Math.round(yz(ZEU)) + 0.5); ctx.stroke();
+      // z90 dashed line
+      ctx.setLineDash([4, 3]); ctx.globalAlpha = 0.95; ctx.strokeStyle = P.sand;
+      ctx.beginPath(); ctx.moveTo(ax, Math.round(yz(1)) + 0.5); ctx.lineTo(W - 12, Math.round(yz(1)) + 0.5); ctx.stroke();
+      ctx.setLineDash([]);
+
+      // chlorophyll dots near the maximum
+      ctx.fillStyle = P.chl;
+      for (i = 0; i < ND; i++) {
+        var zz = dz[i] + 0.06 * Math.sin(TAU * u + dph[i]);
+        var xx = ax + 3 + (xc(zz) - ax - 6) * dfx[i];
+        ctx.globalAlpha = 0.5; ctx.beginPath(); ctx.arc(xx, yz(zz), 1.2, 0, TAU); ctx.fill();
+      }
+
+      // light (PAR) curve
+      ctx.globalAlpha = 1; ctx.strokeStyle = P.sand; ctx.lineWidth = 1.5; ctx.beginPath();
+      for (i = 0; i < N; i++) { var xl = ax + wL * ex[i], yl = yz(i * DZ); if (i === 0) ctx.moveTo(xl, yl); else ctx.lineTo(xl, yl); }
+      ctx.stroke();
+      // chlorophyll curve
+      ctx.strokeStyle = P.chl; ctx.beginPath();
+      for (i = 0; i < N; i++) { var xq = ax + wC * cn[i], yq = yz(i * DZ); if (i === 0) ctx.moveTo(xq, yq); else ctx.lineTo(xq, yq); }
+      ctx.stroke();
+
+      // in-plot labels
+      ctx.font = F10; ctx.textBaseline = 'middle';
+      ctx.globalAlpha = 1; ctx.fillStyle = P.sand; ctx.textAlign = 'left';
+      ctx.fillText(small ? 'light' : 'light (PAR)', ax + wL + 6, yS + 9);
+      ctx.textAlign = 'right';
+      ctx.fillText('z90 · sensed layer', xMax, yz(1) + 10);
+      ctx.fillStyle = P.chl; ctx.textAlign = 'left';
+      var xpk = ax + wC + 6;
+      if (small) { ctx.fillText('chl max', xpk, yz(ZPK) - 6); ctx.fillText('3.4–3.9', xpk, yz(ZPK) + 6); }
+      else ctx.fillText('chl max 3.4–3.9 OD', xpk, yz(ZPK));
+      ctx.fillStyle = P.soft; ctx.textAlign = 'right';
+      if (!small) ctx.fillText('euphotic base', xMax, yz(ZEU) - 7);
+
+      // right column: brackets and shares
+      var a10 = ease((zf - 0.85) / 0.35) * g, a90 = ease((zf - 4.0) / 0.6) * g;
+      ctx.lineWidth = 1;
+      if (a10 > 0.01) {
+        ctx.globalAlpha = a10; ctx.strokeStyle = P.teal;
+        ctx.beginPath(); ctx.moveTo(rx - 3, yS + 2); ctx.lineTo(rx, yS + 2); ctx.lineTo(rx, yz(1) - 2); ctx.lineTo(rx - 3, yz(1) - 2); ctx.stroke();
+        ctx.fillStyle = P.teal; ctx.textAlign = 'left'; ctx.font = F11;
+        ctx.fillText('about 10%', rx + 7, yz(0.33));
+        ctx.font = F10; ctx.fillText('seen', rx + 7, yz(0.72));
+      }
+      if (a90 > 0.01) {
+        ctx.globalAlpha = a90; ctx.strokeStyle = P.chl;
+        ctx.beginPath(); ctx.moveTo(rx - 3, yz(1) + 2); ctx.lineTo(rx, yz(1) + 2); ctx.lineTo(rx, yz(ZEU)); ctx.lineTo(rx - 3, yz(ZEU)); ctx.stroke();
+        ctx.fillStyle = P.chl; ctx.textAlign = 'left'; ctx.font = F11;
+        ctx.fillText('about 90%', rx + 7, yz(2.05));
+        ctx.font = F10; ctx.fillText('below z90', rx + 7, yz(2.5));
+        ctx.fillStyle = P.soft; ctx.fillText('of euphotic chl-a', rx + 7, yz(2.5) + 12);
+      }
+
+      // counter (verified totals)
+      ctx.globalAlpha = 0.95; ctx.fillStyle = P.soft; ctx.font = F10; ctx.textAlign = 'right';
+      var cy = H - 28;
+      ctx.fillText(small ? '501 casts' : '501 profiler casts', W - 12, cy);
+      ctx.fillText('5 drone surveys', W - 12, cy - 12);
+      ctx.fillText('43 S2 scenes', W - 12, cy - 24);
 
       // family "illustrative" tag (bottom right)
-      ctx.globalAlpha = 0.8;
-      ctx.font = F10; ctx.fillStyle = P.soft; ctx.textAlign = 'right'; ctx.textBaseline = 'alphabetic';
+      ctx.textBaseline = 'alphabetic'; ctx.globalAlpha = 0.8;
       ctx.fillText('illustrative', W - 12, H - 12);
-      ctx.globalAlpha = 1;
+      ctx.globalAlpha = 1; ctx.textAlign = 'left';
     }
   };
 })();
-/* ---- scene: jcp ---- */
+
 (function () {
   window.KHAnims = window.KHAnims || {};
 
@@ -1821,16 +1274,16 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
     [5, 4, 4, 3, 2, 2],
     [5, 5, 4, 4, 4, 4]
   ];
-  // B: T, ORP, DO alone. Dropping compliant indicators inflates the failure shares, so classes fall.
-  // 18 of 42 cells change (24 of 42 = 57% kept). Excellent and Poor cells cannot fall, so they stay.
+  // B: the best set of three alone (v39: 67% of units matched). Dropping compliant indicators inflates the failure shares, so classes fall.
+  // 14 of 42 cells change (28 of 42 = 67% kept). Excellent and Poor cells cannot fall, so they stay.
   var DROP = [
-    [0, 0, 0, 1, 0, 1],
+    [0, 0, 0, 1, 0, 0],
     [0, 0, 1, 0, 1, 1],
-    [0, 1, 0, 1, 0, 0],
+    [0, 1, 0, 0, 0, 0],
     [1, 0, 1, 1, 0, 0],
     [0, 1, 1, 1, 0, 0],
-    [0, 0, 1, 0, 1, 1],
-    [0, 0, 0, 1, 0, 1]
+    [0, 0, 1, 0, 1, 0],
+    [0, 0, 0, 1, 0, 0]
   ];
   var RED = [], ANC = [], nDrop = 0;
   for (var c0 = 0; c0 < NC; c0++) {
@@ -2066,7 +1519,7 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
     var oldA = rk < 0.45 ? 1 - rk / 0.45 : 0, newA = rk > 0.55 ? (rk - 0.55) / 0.45 : 0;
     var S = [
       { lab: 'full index', big: '7/7', sub: L.small ? 'measured' : 'indicators measured', col: P.text, bar: 1, barCol: P.soft },
-      { lab: 'classes matched', big: '57%', sub: 'T, ORP, DO only', col: P.sand, bar: 0.57, barCol: P.sand },
+      { lab: 'classes matched', big: '67%', sub: 'best 3 of 7', col: P.sand, bar: 0.67, barCol: P.sand },
       { lab: 'classes matched', big: '97%', sub: '+4 anchored', col: P.teal, bar: 0.97, barCol: P.teal }
     ];
     var sA = S[ph.from], sB = S[ph.to];
@@ -2081,10 +1534,10 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
       txt(ctx, s.sub, rx, bigY + 30, P.text, a * 0.9);
       if (s === S[2]) {
         txt(ctx, 'light profiled', rx, bigY + 45, P.soft, a * 0.85);
-        // keep the 57% of the three-indicator index in view, so the still frame shows both results
-        txt(ctx, 'T, ORP, DO: 57%', rx, bigY + 64, P.sand, a * 0.9);
+        // keep the 67% of the three-indicator index in view, so the still frame shows both results
+        txt(ctx, 'best 3 of 7: 67%', rx, bigY + 64, P.sand, a * 0.9);
         ctx.globalAlpha = a * 0.9; ctx.strokeStyle = P.sand; ctx.lineWidth = 1;
-        ctx.beginPath(); ctx.moveTo(rx + barW * 0.57, barY - 3); ctx.lineTo(rx + barW * 0.57, barY + 6); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(rx + barW * 0.67, barY - 3); ctx.lineTo(rx + barW * 0.67, barY + 6); ctx.stroke();
       }
     }
     if (sA === sB) block(sA, 1); else { block(sA, oldA); block(sB, newA); }
@@ -2100,219 +1553,11 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
   window.KHAnims.jcp = {
     period: PERIOD,
     still: 11.5,
-    alt: 'Seven indicator chips beside a grid of reservoir layer classes: keeping only temperature, ORP and DO flips many classes and matches 57%, while anchoring the other four as compliant brings agreement back to 97%.',
+    alt: 'Seven indicator chips beside a grid of reservoir layer classes: keeping the best three of seven indicators matches 67% of classes, while anchoring the other four as compliant brings agreement to 97%.',
     draw: draw
   };
 })();
-/* ---- scene: rse ---- */
-(function () {
-  window.KHAnims = window.KHAnims || {};
 
-  // ---- precompute (seeded, no randomness inside draw) ----
-  var seed = 20240917;
-  function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
-
-  var N = 101, DZ = 0.05;            // optical depth 0..5
-  var ZPK = 3.65, SIG = 0.55, ZEU = 4.6; // illustrative peak inside the real 3.4-3.9 band; euphotic base = 1% light
-  var cn = new Array(N), ex = new Array(N);
-
-  function rawC(z, b) {
-    var base = z < ZPK ? b : b * Math.exp(-(z - ZPK) * 1.5);
-    return base + Math.exp(-(z - ZPK) * (z - ZPK) / (2 * SIG * SIG));
-  }
-  function frac(b) { // share of euphotic (0..ZEU) area that lies above z90 (0..1)
-    var a1 = 0, a2 = 0, s = 0.01;
-    for (var z = s / 2; z < ZEU; z += s) { var v = rawC(z, b) * s; a2 += v; if (z < 1) a1 += v; }
-    return a1 / a2;
-  }
-  // choose the base so the drawn shape matches the real finding (about 10% above z90)
-  var lo = 0.01, hi = 2;
-  for (var k = 0; k < 40; k++) { var mid = (lo + hi) / 2; if (frac(mid) < 0.1) lo = mid; else hi = mid; }
-  var B = (lo + hi) / 2, cmax = 0;
-  for (var i = 0; i < N; i++) { cn[i] = rawC(i * DZ, B); if (cn[i] > cmax) cmax = cn[i]; ex[i] = Math.exp(-i * DZ); }
-  for (i = 0; i < N; i++) cn[i] /= cmax;
-
-  var NPX = 60, pxb = new Array(NPX);
-  for (i = 0; i < NPX; i++) pxb[i] = rnd();
-  var ND = 12, dz = [], dfx = [], dph = [];
-  for (i = 0; i < ND; i++) { dz.push(3.2 + rnd() * 0.9); dfx.push(0.1 + rnd() * 0.8); dph.push(rnd() * 6.283); }
-
-  function cAt(z) { var f = z / DZ, j = Math.min(N - 2, Math.floor(f)), r = f - j; return cn[j] + (cn[j + 1] - cn[j]) * r; }
-  function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
-  function ease(v) { v = clamp(v); return 0.5 - 0.5 * Math.cos(Math.PI * v); }
-
-  var F10 = '500 10px "IBM Plex Mono", Consolas, monospace';
-  var F11 = '500 11px "IBM Plex Mono", Consolas, monospace';
-  var TAU = Math.PI * 2;
-
-  window.KHAnims.rse = {
-    period: 16,
-    still: 12.6,
-    alt: 'A satellite crosses the sky and lights a row of Sentinel-2 pixels on the water; below, on an optical-depth axis, light fades by z90 at one optical depth while chlorophyll peaks 3.4 to 3.9 optical depths down, so about 90% of euphotic chlorophyll lies below what the sensors see.',
-    draw: function (ctx, W, H, t, P, ptr) {
-      var per = 16, u = (t % per) / per, small = W < 380;
-      var g = u < 0.9 ? 1 : 0.5 + 0.5 * Math.cos(Math.PI * (u - 0.9) / 0.1); // loop fade
-
-      // geometry
-      var skyB = 40, yS = 48, yB = H - 14, ax = 38;
-      var xMax = Math.round(W * 0.6), rx = xMax + 8;
-      var wC = (xMax - ax) * 0.62, wL = (xMax - ax) * 0.75;
-      function yz(z) { return yS + z * (yB - yS) / 5; }
-      function xc(z) { return ax + wC * cAt(z); }
-
-      // background water + sky band
-      var gr = ctx.createLinearGradient(0, 0, 0, H);
-      gr.addColorStop(0, P.top); gr.addColorStop(1, P.deep);
-      ctx.globalAlpha = 1; ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
-      var gs = ctx.createLinearGradient(0, 0, 0, skyB);
-      gs.addColorStop(0, P.sky); gs.addColorStop(1, P.top);
-      ctx.globalAlpha = 0.8; ctx.fillStyle = gs; ctx.fillRect(0, 0, W, skyB);
-      ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-
-      // sensed layer wash (surface to z90)
-      ctx.globalAlpha = 0.07; ctx.fillStyle = P.teal; ctx.fillRect(ax, yS, W - 12 - ax, yz(1) - yS);
-
-      // satellite pass and Sentinel-2 pixels
-      var satOn = u < 0.88, sx = -20 + (W + 40) * (u / 0.88), sy = 17;
-      var pitch = small ? 9 : 10, ps = pitch - 2, npx = Math.min(NPX, Math.floor((W - 12 - ax + 2) / pitch));
-      if (satOn) {
-        ctx.globalAlpha = 0.10; ctx.fillStyle = P.sand;
-        ctx.beginPath(); ctx.moveTo(sx, sy + 3); ctx.lineTo(sx + 13, skyB); ctx.lineTo(sx - 13, skyB); ctx.closePath(); ctx.fill();
-      }
-      for (i = 0; i < npx; i++) {
-        var px = ax + i * pitch, pc = px + ps / 2;
-        var lit = satOn ? clamp((sx - pc) / 22) : 1;
-        lit *= g;
-        ctx.globalAlpha = 0.13 * (1 - lit);
-        ctx.fillStyle = P.soft; ctx.fillRect(px, skyB, ps, ps);
-        if (lit > 0.01) {
-          var b = pxb[i];
-          ctx.globalAlpha = lit * (0.3 + 0.55 * b);
-          ctx.fillStyle = b > 0.82 ? P.chl : P.teal;
-          ctx.fillRect(px, skyB, ps, ps);
-        }
-        if (satOn && Math.abs(sx - pc) < 10) {
-          ctx.globalAlpha = 0.9 * (1 - Math.abs(sx - pc) / 10); ctx.strokeStyle = P.sand; ctx.lineWidth = 1;
-          ctx.strokeRect(px + 0.5, skyB + 0.5, ps - 1, ps - 1);
-        }
-      }
-      if (satOn) { // satellite body + panels
-        ctx.globalAlpha = 1; ctx.fillStyle = P.soft;
-        ctx.fillRect(sx - 13, sy - 1.5, 8, 3); ctx.fillRect(sx + 5, sy - 1.5, 8, 3);
-        ctx.fillStyle = P.sand; ctx.fillRect(sx - 3, sy - 2.5, 6, 5);
-      }
-
-      // small drone hovering (follows the pointer gently)
-      var dxp = ptr && ptr.active ? Math.max(rx + 16, Math.min(W - 26, ptr.x * W)) : rx + (W - 12 - rx) * 0.62 + 5 * Math.sin(TAU * u * 2);
-      var dyp = 27 + 1.5 * Math.sin(TAU * u * 3);
-      ctx.globalAlpha = 0.09; ctx.fillStyle = P.sand;
-      ctx.beginPath(); ctx.moveTo(dxp - 2, dyp + 2); ctx.lineTo(dxp + 2, dyp + 2); ctx.lineTo(dxp + 8, skyB); ctx.lineTo(dxp - 8, skyB); ctx.closePath(); ctx.fill();
-      ctx.globalAlpha = 1; ctx.strokeStyle = P.soft; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(dxp - 8, dyp - 2); ctx.lineTo(dxp + 8, dyp - 2);
-      ctx.moveTo(dxp - 11, dyp - 4); ctx.lineTo(dxp - 5, dyp - 4); ctx.moveTo(dxp + 5, dyp - 4); ctx.lineTo(dxp + 11, dyp - 4); ctx.stroke();
-      ctx.fillStyle = P.text; ctx.fillRect(dxp - 3, dyp - 3, 6, 3);
-
-      // water surface
-      ctx.globalAlpha = 0.9; ctx.strokeStyle = P.teal; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(ax, yS + 0.5); ctx.lineTo(W - 12, yS + 0.5); ctx.stroke();
-
-      // optical depth axis
-      ctx.globalAlpha = 0.8; ctx.strokeStyle = P.soft;
-      ctx.beginPath(); ctx.moveTo(ax + 0.5, yS); ctx.lineTo(ax + 0.5, yB);
-      for (var zt = 0; zt <= 5; zt++) { var yt = Math.round(yz(zt)) + 0.5; ctx.moveTo(ax - 3, yt); ctx.lineTo(ax + 0.5, yt); }
-      ctx.stroke();
-      ctx.font = F10; ctx.fillStyle = P.soft; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
-      for (zt = 0; zt <= 5; zt++) ctx.fillText(String(zt), ax - 6, yz(zt) + (zt === 0 ? 3 : 0));
-      ctx.save(); ctx.translate(15, (yS + yB) / 2); ctx.rotate(-Math.PI / 2);
-      ctx.textAlign = 'center'; ctx.fillText('optical depth', 0, 0); ctx.restore();
-      // real chlorophyll-maximum band on the axis (median 3.4 to 3.9)
-      ctx.globalAlpha = 1; ctx.strokeStyle = P.chl; ctx.lineWidth = 3;
-      ctx.beginPath(); ctx.moveTo(ax + 0.5, yz(3.4)); ctx.lineTo(ax + 0.5, yz(3.9)); ctx.stroke();
-
-      // chlorophyll fill grows downward over the loop
-      var zf = ZEU * ease((u - 0.18) / 0.42);
-      function fillBand(za, zb, col, al) {
-        if (zb <= za + 0.001) return;
-        ctx.globalAlpha = al; ctx.fillStyle = col; ctx.beginPath();
-        ctx.moveTo(ax + 1, yz(za)); ctx.lineTo(xc(za), yz(za));
-        for (var j = Math.ceil(za / DZ + 1e-6); j * DZ < zb; j++) ctx.lineTo(ax + wC * cn[j], yz(j * DZ));
-        ctx.lineTo(xc(zb), yz(zb)); ctx.lineTo(ax + 1, yz(zb)); ctx.closePath(); ctx.fill();
-      }
-      fillBand(0, Math.min(zf, 1), P.teal, 0.45 * g);
-      fillBand(1, zf, P.chl, 0.32 * g);
-
-      // euphotic base (faint)
-      ctx.globalAlpha = 0.35; ctx.strokeStyle = P.soft; ctx.lineWidth = 1; ctx.setLineDash([1, 3]);
-      ctx.beginPath(); ctx.moveTo(ax, Math.round(yz(ZEU)) + 0.5); ctx.lineTo(xMax, Math.round(yz(ZEU)) + 0.5); ctx.stroke();
-      // z90 dashed line
-      ctx.setLineDash([4, 3]); ctx.globalAlpha = 0.95; ctx.strokeStyle = P.sand;
-      ctx.beginPath(); ctx.moveTo(ax, Math.round(yz(1)) + 0.5); ctx.lineTo(W - 12, Math.round(yz(1)) + 0.5); ctx.stroke();
-      ctx.setLineDash([]);
-
-      // chlorophyll dots near the maximum
-      ctx.fillStyle = P.chl;
-      for (i = 0; i < ND; i++) {
-        var zz = dz[i] + 0.06 * Math.sin(TAU * u + dph[i]);
-        var xx = ax + 3 + (xc(zz) - ax - 6) * dfx[i];
-        ctx.globalAlpha = 0.5; ctx.beginPath(); ctx.arc(xx, yz(zz), 1.2, 0, TAU); ctx.fill();
-      }
-
-      // light (PAR) curve
-      ctx.globalAlpha = 1; ctx.strokeStyle = P.sand; ctx.lineWidth = 1.5; ctx.beginPath();
-      for (i = 0; i < N; i++) { var xl = ax + wL * ex[i], yl = yz(i * DZ); if (i === 0) ctx.moveTo(xl, yl); else ctx.lineTo(xl, yl); }
-      ctx.stroke();
-      // chlorophyll curve
-      ctx.strokeStyle = P.chl; ctx.beginPath();
-      for (i = 0; i < N; i++) { var xq = ax + wC * cn[i], yq = yz(i * DZ); if (i === 0) ctx.moveTo(xq, yq); else ctx.lineTo(xq, yq); }
-      ctx.stroke();
-
-      // in-plot labels
-      ctx.font = F10; ctx.textBaseline = 'middle';
-      ctx.globalAlpha = 1; ctx.fillStyle = P.sand; ctx.textAlign = 'left';
-      ctx.fillText(small ? 'light' : 'light (PAR)', ax + wL + 6, yS + 9);
-      ctx.textAlign = 'right';
-      ctx.fillText('z90 · sensed layer', xMax, yz(1) + 10);
-      ctx.fillStyle = P.chl; ctx.textAlign = 'left';
-      var xpk = ax + wC + 6;
-      if (small) { ctx.fillText('chl max', xpk, yz(ZPK) - 6); ctx.fillText('3.4–3.9', xpk, yz(ZPK) + 6); }
-      else ctx.fillText('chl max 3.4–3.9 OD', xpk, yz(ZPK));
-      ctx.fillStyle = P.soft; ctx.textAlign = 'right';
-      if (!small) ctx.fillText('euphotic base', xMax, yz(ZEU) - 7);
-
-      // right column: brackets and shares
-      var a10 = ease((zf - 0.85) / 0.35) * g, a90 = ease((zf - 4.0) / 0.6) * g;
-      ctx.lineWidth = 1;
-      if (a10 > 0.01) {
-        ctx.globalAlpha = a10; ctx.strokeStyle = P.teal;
-        ctx.beginPath(); ctx.moveTo(rx - 3, yS + 2); ctx.lineTo(rx, yS + 2); ctx.lineTo(rx, yz(1) - 2); ctx.lineTo(rx - 3, yz(1) - 2); ctx.stroke();
-        ctx.fillStyle = P.teal; ctx.textAlign = 'left'; ctx.font = F11;
-        ctx.fillText('about 10%', rx + 7, yz(0.33));
-        ctx.font = F10; ctx.fillText('seen', rx + 7, yz(0.72));
-      }
-      if (a90 > 0.01) {
-        ctx.globalAlpha = a90; ctx.strokeStyle = P.chl;
-        ctx.beginPath(); ctx.moveTo(rx - 3, yz(1) + 2); ctx.lineTo(rx, yz(1) + 2); ctx.lineTo(rx, yz(ZEU)); ctx.lineTo(rx - 3, yz(ZEU)); ctx.stroke();
-        ctx.fillStyle = P.chl; ctx.textAlign = 'left'; ctx.font = F11;
-        ctx.fillText('about 90%', rx + 7, yz(2.05));
-        ctx.font = F10; ctx.fillText('below z90', rx + 7, yz(2.5));
-        ctx.fillStyle = P.soft; ctx.fillText('of euphotic chl-a', rx + 7, yz(2.5) + 12);
-      }
-
-      // counter (verified totals)
-      ctx.globalAlpha = 0.95; ctx.fillStyle = P.soft; ctx.font = F10; ctx.textAlign = 'right';
-      var cy = H - 28;
-      ctx.fillText(small ? '501 casts' : '501 profiler casts', W - 12, cy);
-      ctx.fillText('5 drone surveys', W - 12, cy - 12);
-      ctx.fillText('43 S2 scenes', W - 12, cy - 24);
-
-      // family "illustrative" tag (bottom right)
-      ctx.textBaseline = 'alphabetic'; ctx.globalAlpha = 0.8;
-      ctx.fillText('illustrative', W - 12, H - 12);
-      ctx.globalAlpha = 1; ctx.textAlign = 'left';
-    }
-  };
-})();
-/* ---- scene: ecm ---- */
 (function () {
   window.KHAnims = window.KHAnims || {};
 
@@ -2632,266 +1877,552 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
     }
   };
 })();
+
+</script>
+<script>
+/* Theremin sound for the page, after the IntakeLayer dashboard sound (4.3.0).
+   Layers: a low drone and a slow underwater rumble; theremin phrases (a sine with a trace of 2nd and 3rd harmonics, gliding, 5-7 Hz vibrato);
+   13 recorded theremin takes (Zane Little, OpenGameArt, CC0) now and then, pitched up to 3 semitones; a wobbling theremin with long bends;
+   takes played far down or backwards; and a voice the visitor plays with the pointer over the water (depth sets the pitch).
+   Everything runs through a long dark reverb, a compressor and a limiter. */
+(function () {
+  var A = window.KH_SOUND = {};
+  var LEVEL = .17, MAKEUP = 1.6;
+  A.supported = !!(window.AudioContext || window.webkitAudioContext);
+  function R(a, b) { return a + Math.random() * (b - a); }
+  function loadScript(src) { return new Promise(function (ok, no) { var e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = function () { no(new Error(src)); }; document.head.appendChild(e); }); }
+  function b64buf(u) { var b = atob(u.slice(u.indexOf(',') + 1)), n = b.length, a = new Uint8Array(n), i; for (i = 0; i < n; i++) a[i] = b.charCodeAt(i); return a.buffer; }
+  function samples(ctx) {
+    return (window.KH_THEREMIN ? Promise.resolve() : loadScript('theremin-takes.js')).then(function () {
+      return Promise.all((window.KH_THEREMIN || []).map(function (it) {
+        return new Promise(function (ok) { try { var r = ctx.decodeAudioData(b64buf(it.a), ok, function () { ok(null); }); if (r && r.then) r.then(ok, function () { ok(null); }); } catch (e) { ok(null); } });
+      }));
+    }).then(function (l) { return l.filter(Boolean); }, function () { return []; });
+  }
+  function brown(ctx, secs) {
+    var n = Math.floor(ctx.sampleRate * secs), b = ctx.createBuffer(2, n, ctx.sampleRate), c, i;
+    for (c = 0; c < 2; c++) { var d = b.getChannelData(c), last = 0; for (i = 0; i < n; i++) { last = (last + .02 * (Math.random() * 2 - 1)) / 1.02; d[i] = last * 3.4; } var f = Math.min(4000, n >> 1), k; for (k = 0; k < f; k++) { var g = k / f; d[k] *= g; d[n - 1 - k] *= g; } }
+    return b;
+  }
+  function impulse(ctx, secs) {
+    var n = Math.floor(ctx.sampleRate * secs), b = ctx.createBuffer(2, n, ctx.sampleRate), c, i;
+    for (c = 0; c < 2; c++) { var d = b.getChannelData(c), lp = 0; for (i = 0; i < n; i++) { var x = i / n; lp += (Math.random() * 2 - 1 - lp) * Math.max(.04, .5 * (1 - x) * (1 - x)); d[i] = lp * Math.pow(1 - x, 2.6) * (i < 400 ? i / 400 : 1); } }
+    return b;
+  }
+  function lfo(ctx, rate, depth, target) { var o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = rate; g.gain.value = depth; o.connect(g); g.connect(target); o.start(); return o; }
+  function reverse(b) {
+    var r = ctx.createBuffer(b.numberOfChannels, b.length, b.sampleRate), c;
+    for (c = 0; c < b.numberOfChannels; c++) { var s = b.getChannelData(c), d = r.getChannelData(c), n = s.length, i; for (i = 0; i < n; i++) d[i] = s[n - 1 - i]; }
+    return r;
+  }
+
+  function build(ctx, out) {
+    var master = ctx.createGain(); master.gain.value = 0;
+    var comp = ctx.createDynamicsCompressor(); comp.threshold.value = -24; comp.knee.value = 12; comp.ratio.value = 4; comp.attack.value = .04; comp.release.value = .5;
+    var lim = ctx.createDynamicsCompressor(); lim.threshold.value = -6; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = .001; lim.release.value = .18;
+    var mk = ctx.createGain(); mk.gain.value = MAKEUP; var trim = ctx.createGain(); trim.gain.value = .84;
+    master.connect(comp); comp.connect(mk); mk.connect(lim); lim.connect(trim); trim.connect(out);
+    var dry = ctx.createGain(); dry.connect(master);
+    var conv = ctx.createConvolver(); conv.buffer = impulse(ctx, 5.2); var wet = ctx.createGain(); wet.gain.value = .6; conv.connect(wet); wet.connect(master);
+    var send = ctx.createGain(); send.connect(conv);
+    function layer(gain, reverb) { var g = ctx.createGain(); g.gain.value = gain; g.connect(dry); if (reverb) { var s = ctx.createGain(); s.gain.value = reverb; g.connect(s); s.connect(send); } return g; }
+
+    /* low drone */
+    var L1 = layer(.8, .15);
+    [[41.2, .1, .031], [41.85, .09, .047], [55, .075, .037], [61.7, .045, .043], [82.4, .018, .067], [164.8, .012, .051]].forEach(function (q) {
+      var o = ctx.createOscillator(), g = ctx.createGain(), lp = ctx.createBiquadFilter(); o.frequency.value = q[0]; lp.type = 'lowpass'; lp.frequency.value = 420; g.gain.value = q[1] * .6;
+      o.connect(lp); lp.connect(g); g.connect(L1); o.start(); lfo(ctx, q[2], q[1] * .5, g.gain); lfo(ctx, q[2] * .31, q[0] * .004, o.frequency);
+    });
+    /* underwater rumble */
+    var L2 = layer(.5, .1), rl = ctx.createBiquadFilter(); rl.type = 'lowpass'; rl.frequency.value = 150; rl.Q.value = .8;
+    var rs = ctx.createBufferSource(); rs.buffer = brown(ctx, 8); rs.loop = true; rs.start(0, Math.random() * 4); rs.connect(rl); rl.connect(L2); lfo(ctx, .043, 50, rl.frequency); lfo(ctx, .021, .17, L2.gain);
+
+    var twave = ctx.createPeriodicWave(new Float32Array([0, 0, 0, 0]), new Float32Array([0, 1, .14, .06]));
+    var SCALE = [293.7, 329.6, 349.2, 392, 440, 466.2, 523.3, 587.3, 659.3, 698.5, 784, 880, 932.3, 1046.5, 1174.7];
+    var L9 = layer(1, 1.1), tlp = ctx.createBiquadFilter(); tlp.type = 'lowpass'; tlp.frequency.value = 2600; tlp.Q.value = .5; tlp.connect(L9);
+    var L10 = layer(.62, 1.25), shp = ctx.createBiquadFilter(), slp = ctx.createBiquadFilter(); shp.type = 'highpass'; shp.frequency.value = 170; slp.type = 'lowpass'; slp.frequency.value = 3400; slp.Q.value = .4; shp.connect(slp); slp.connect(L10);
+    var L11 = layer(.8, 1.2), wlp = ctx.createBiquadFilter(); wlp.type = 'lowpass'; wlp.frequency.value = 2200; wlp.Q.value = .4; wlp.connect(L11);
+    var L13 = layer(.5, 1.3), blp = ctx.createBiquadFilter(); blp.type = 'lowpass'; blp.frequency.value = 2600; blp.connect(L13);
+
+    /* the voice the visitor plays: always running, silent until the pointer is in the water */
+    var LV = layer(1, .9), vlp = ctx.createBiquadFilter(); vlp.type = 'lowpass'; vlp.frequency.value = 2800; vlp.connect(LV);
+    var vo = ctx.createOscillator(), vgain = ctx.createGain(), vvib = ctx.createOscillator(), vvg = ctx.createGain();
+    vo.setPeriodicWave(twave); vo.frequency.value = 440; vgain.gain.value = 0; vvib.frequency.value = 5.8; vvg.gain.value = 22;
+    vvib.connect(vvg); vvg.connect(vo.detune); vo.connect(vgain); vgain.connect(vlp); vo.start(); vvib.start();
+
+    /* underwater: muffled water and bubbles, raised by the page while the visitor scrolls down */
+    var LU = layer(1, .3), ulp = ctx.createBiquadFilter(), ug = ctx.createGain(); ulp.type = 'lowpass'; ulp.frequency.value = 700; ulp.Q.value = 1.4; ug.gain.value = 0;
+    var us = ctx.createBufferSource(); us.buffer = brown(ctx, 6); us.loop = true; us.start(0, Math.random() * 3); us.connect(ulp); ulp.connect(ug); ug.connect(LU); lfo(ctx, .13, 90, ulp.frequency);
+    var LB = layer(.9, .6), bhp = ctx.createBiquadFilter(); bhp.type = 'highpass'; bhp.frequency.value = 180; bhp.connect(LB);
+    var API = { master: master, ug: ug, ulp: ulp, until: 0, thNext: 0, smp: [], rev: [], smNext: 0, smLast: -1, wbNext: 0, vo: vo, vgain: vgain, duck: ctx.createGain() };
+    API.theremin = function (t) {
+      var n = 4 + (Math.random() * 4 | 0), o = ctx.createOscillator(), g = ctx.createGain(), vib = ctx.createOscillator(), vg = ctx.createGain(), vs = ctx.createOscillator(), vsg = ctx.createGain();
+      o.setPeriodicWave(twave); vib.frequency.value = R(5, 7); vg.gain.value = R(20, 24); vs.frequency.value = R(.07, .2); vsg.gain.value = R(5, 8);
+      vs.connect(vsg); vsg.connect(vg.gain); vib.connect(vg); vg.connect(o.detune);
+      var idx = 3 + (Math.random() * 8 | 0), at = t, k, d, peak = R(.085, .13);
+      o.frequency.setValueAtTime(SCALE[idx], t); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak * .5, t + 1);
+      for (k = 0; k < n; k++) {
+        d = R(1.3, 3.1);
+        if (k) { var step = (Math.random() < (idx > 9 ? .8 : idx < 5 ? .2 : .5) ? -1 : 1) * (1 + (Math.random() * 4 | 0)); idx = Math.max(0, Math.min(SCALE.length - 1, idx + step)); o.frequency.setTargetAtTime(SCALE[idx], at, R(.1, .26)); }
+        g.gain.linearRampToValueAtTime(peak * R(.8, 1), at + d * .5); g.gain.linearRampToValueAtTime(peak * R(.3, .5), at + d); at += d;
+      }
+      g.gain.linearRampToValueAtTime(0, at + 1.6); o.connect(g); g.connect(tlp);
+      [o, vib, vs].forEach(function (x) { x.start(t); x.stop(at + 1.8); });
+      return at + 1.6 - t;
+    };
+    API.wobble = function (t) {
+      var o = ctx.createOscillator(), g = ctx.createGain(), vib = ctx.createOscillator(), vg = ctx.createGain(), vs = ctx.createOscillator(), vsg = ctx.createGain();
+      o.setPeriodicWave(twave); vib.frequency.value = R(3.6, 6.2); vg.gain.value = R(40, 70); vs.frequency.value = R(.15, .4); vsg.gain.value = R(20, 40);
+      vs.connect(vsg); vsg.connect(vg.gain); vib.connect(vg); vg.connect(o.detune);
+      var f = R(220, 520), at = t, n = 2 + (Math.random() * 2 | 0), k, d, pk = R(.05, .075), IV = [4 / 3, 3 / 2, 2, 3 / 4, 2 / 3, 1 / 2, 5 / 4];
+      o.frequency.setValueAtTime(f, t); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(pk, t + 1.4);
+      for (k = 0; k < n; k++) { d = R(2, 4.2); var nf = Math.max(150, Math.min(1100, f * IV[Math.random() * IV.length | 0])); o.frequency.setValueAtTime(f, at + d * .35); o.frequency.exponentialRampToValueAtTime(nf, at + d); f = nf; g.gain.linearRampToValueAtTime(pk * R(.6, 1), at + d); at += d; }
+      g.gain.linearRampToValueAtTime(0, at + 1.5); o.connect(g); g.connect(wlp); [o, vib, vs].forEach(function (x) { x.start(t); x.stop(at + 1.7); });
+      return at + 1.5 - t;
+    };
+    API.sample = function (t) {
+      var L = API.smp, k = Math.random() * L.length | 0; if (L.length > 1 && k === API.smLast) k = (k + 1) % L.length; API.smLast = k;
+      var s = ctx.createBufferSource(), g = ctx.createGain(), rate = Math.pow(2, R(-3, 3) / 12), d = L[k].duration / rate, last = shp;
+      s.buffer = L[k]; s.playbackRate.value = rate; var pk = R(.55, .9); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(pk, t + .12); g.gain.setValueAtTime(pk, t + d * .75); g.gain.linearRampToValueAtTime(0, t + d);
+      if (ctx.createStereoPanner) { var pn = ctx.createStereoPanner(); pn.pan.value = R(-.75, .75); pn.connect(shp); last = pn; }
+      s.connect(g); g.connect(last); s.start(t); s.stop(t + d + .05);
+      return d;
+    };
+    API.odd = function (t, kind) {                  /* a take far down (0) or backwards (1) */
+      var L = API.smp; if (!L.length) return 0;
+      var k = Math.random() * L.length | 0, b = L[k], g = ctx.createGain(), src = ctx.createBufferSource(), pn = ctx.createStereoPanner ? ctx.createStereoPanner() : null;
+      if (pn) { pn.pan.value = R(-.8, .8); pn.connect(blp); g.connect(pn); } else g.connect(blp);
+      src.buffer = kind === 1 ? API.rev[k] : b; src.playbackRate.value = kind === 1 ? Math.pow(2, R(-5, 0) / 12) : R(.3, .55);
+      var d = b.duration / src.playbackRate.value, pk = kind === 1 ? .55 : .7;
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(pk, t + (kind === 1 ? d * .8 : .1)); g.gain.linearRampToValueAtTime(0, t + d);
+      src.connect(g); src.start(t); src.stop(t + d + .05); return d;
+    };
+    API.bubble = function (t, big) {
+      var o = ctx.createOscillator(), g = ctx.createGain(), f = R(300, 620) * (big ? .55 : 1), d = R(.05, .14) * (big ? 1.8 : 1);
+      o.type = 'sine'; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * R(2, 3.2), t + d);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(R(.04, .09), t + .006); g.gain.exponentialRampToValueAtTime(.0005, t + d);
+      o.connect(g); g.connect(bhp); o.start(t); o.stop(t + d + .03);
+    };
+    API.schedule = function (from, to) {
+      var t;
+      if (API.thNext < from) API.thNext = from + R(1.2, 3);
+      while (API.thNext < to) API.thNext += API.theremin(API.thNext) + R(5, 13);
+      if (API.smp.length) { if (API.smNext < from) API.smNext = from + R(2, 6); while (API.smNext < to) API.smNext += API.sample(API.smNext) + R(5, 14); }
+      if (API.wbNext < from) API.wbNext = from + R(6, 14);
+      while (API.wbNext < to) API.wbNext += API.wobble(API.wbNext) + R(9, 20);
+      for (t = from + R(4, 10); t < to; t += R(12, 24)) API.odd(t, Math.random() < .5 ? 0 : 1);
+    };
+    return API;
+  }
+
+  var ctx = null, G = null, timer = 0, isOn = false, hzNow = 0, wasPlaying = false;
+  function changed() { if (A.onchange) try { A.onchange(); } catch (e) {} }
+  function keep() {
+    clearTimeout(timer); if (!ctx || !G) return;
+    if (isOn && ctx.state === 'running') { var from = Math.max(G.until, ctx.currentTime + .05); if (from < ctx.currentTime + 24) { G.schedule(from, from + 30); G.until = from + 30; } }
+    timer = setTimeout(keep, 8000);
+  }
+  A.on = function () {
+    if (!A.supported) return false;
+    isOn = true;
+    try {
+      if (!ctx) { var AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); G = build(ctx, ctx.destination); var G0 = G; samples(ctx).then(function (l) { G0.smp = l; G0.rev = l.map(reverse); }); ctx.onstatechange = changed; }
+      var go = function () { var t = ctx.currentTime; G.master.gain.cancelScheduledValues(t); G.master.gain.setValueAtTime(G.master.gain.value, t); G.master.gain.linearRampToValueAtTime(LEVEL, t + 3); keep(); changed(); };
+      if (ctx.state !== 'running') ctx.resume().then(go, function () {}); else go();
+    } catch (e) { return false; }
+    return true;
+  };
+  function unlock() {                                 /* browsers start audio only inside a click, key or tap */
+    if (!isOn || !ctx || ctx.state === 'running') return;
+    try { var sb = ctx.createBuffer(1, 1, 22050), ss = ctx.createBufferSource(); ss.buffer = sb; ss.connect(ctx.destination); ss.start(0); } catch (e) {}
+    A.on();
+  }
+  ['touchend', 'click', 'pointerup', 'keyup', 'mouseup'].forEach(function (n) { window.addEventListener(n, unlock, true); });
+  A.off = function () {
+    isOn = false; if (!ctx || !G) return;
+    var t = ctx.currentTime; G.master.gain.cancelScheduledValues(t); G.master.gain.setValueAtTime(G.master.gain.value, t); G.master.gain.linearRampToValueAtTime(0, t + .8);
+    setTimeout(function () { if (!isOn && ctx && ctx.state === 'running') ctx.suspend(); }, 900);
+  };
+  /* depth: 0 at the top of the page to 1 at the bottom; speed: how fast the visitor scrolls down (0 to 1.5) */
+  A.dive = function (depth, speed) {
+    if (!ctx || !G || !isOn || ctx.state !== 'running') return;
+    var t = ctx.currentTime, sp = Math.min(1, speed), lvl = depth > 0 ? .12 + depth * .3 + sp * .55 : sp * .3;
+    G.ug.gain.setTargetAtTime(lvl, t, sp > .05 ? .15 : .9);
+    G.ulp.frequency.setTargetAtTime(820 - depth * 520 + sp * 300, t, .4);
+    if (sp > .06 && Math.random() < sp * .7) { var n = 1 + (Math.random() * 3 | 0); for (var k = 0; k < n; k++) G.bubble(t + k * R(.04, .13), Math.random() < .3); }
+  };
+  A.state = function () { return { on: isOn, ctx: ctx ? ctx.state : 'none', takes: G ? G.smp.length : 0, voice: G ? +G.vgain.gain.value.toFixed(3) : 0 }; };
+  /* the pointer voice: z is depth in optical depths (0 to 5), x the horizontal place (0 to 1) */
+  A.play = function (active, z, x) {
+    hzNow = 1046.5 * Math.pow(2, -z / 5 * 2.4);       /* about C6 at the surface down to G3 at the bottom */
+    if (!ctx || !G || !isOn || ctx.state !== 'running') return;
+    if (!active && !wasPlaying) return;
+    var t = ctx.currentTime;
+    G.vo.frequency.setTargetAtTime(hzNow, t, .05);
+    G.vgain.gain.setTargetAtTime(active ? .1 + .05 * Math.sin(Math.PI * Math.min(1, Math.max(0, x))) : 0, t, active ? .08 : .25);
+    wasPlaying = active;
+  };
+  A.hz = function () { return hzNow; };
+})();
+
 </script>
 <script>
 (function () {
-  var root = document.documentElement;
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  'use strict';
+  var TAU = Math.PI * 2, root = document.documentElement;
+  var C = { ink: '#241B1E', ink2: '#33282B', paper: '#EFE3CF', paper2: '#E2D2B6', soft: '#B9A894', terra: '#D2694A', amber: '#E3A857', olive: '#D2CB5E' };
+  /* the sea: one setting for the opening drawing and the water in the project drawings */
+  var SEA = { top: '#2f7a72', mid: '#215a55', low: '#17403e', deep: '#0e2a29', bottom: '#071715', dash: '#F2EAD8', dashA: .55, draw: '#62C7B5' };
+  function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+  function hash(n) { var x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
 
-  /* ---------- theme toggle ---------- */
-  var themeBtn = document.getElementById('theme-btn');
-  function currentTheme() { return root.dataset.theme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); }
-  function syncBtn() { themeBtn.setAttribute('aria-label', currentTheme() === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'); }
-  themeBtn.addEventListener('click', function () {
-    var next = currentTheme() === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = next;
-    try { localStorage.setItem('kh-theme', next); } catch (e) {}
-    syncBtn(); onTheme();
-  });
-  matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () { syncBtn(); onTheme(); });
-  syncBtn();
+  /* ---------- motion: on by default, even when the computer asks sites to keep still; the button turns it off ---------- */
+  var motion = true; try { motion = localStorage.getItem('kh-motion') !== 'off'; } catch (e) {}
+  if (window.top !== window.self) { try { window.top.location = window.self.location.href; } catch (e) { document.body.innerHTML = ''; } }
+  var motBtns = document.querySelectorAll('.mot');
+  function setMotion(on) {
+    motion = on; root.classList.toggle('still', !on);
+    motBtns.forEach(function (b) { b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.textContent = on ? 'Motion on' : 'Motion off'; });
+    try { localStorage.setItem('kh-motion', on ? 'on' : 'off'); } catch (e) {}
+    if (on) { document.querySelectorAll('.reveal,h2').forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); }); kick(); }
+    else scenes.forEach(function (s) { s.draw(s.still); });
+  }
+  motBtns.forEach(function (b) { b.addEventListener('click', function () { setMotion(!motion); }); });
 
-  /* ---------- scroll depth: abyss shading, gauge dot, active section ---------- */
-  var abyss = document.querySelector('.abyss');
-  var gaugeDot = document.querySelector('.gauge-dot');
-  var nav = document.querySelector('.nav');
-  var ids = ['top', 'research', 'projects', 'publications', 'experience', 'contact'];
-  var sections = ids.map(function (id) { return document.getElementById(id); });
-  var gaugeLinks = Array.prototype.slice.call(document.querySelectorAll('.gauge a'));
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
-  var lastActive = -1, ticking = false;
-  function update() {
-    ticking = false;
-    var max = document.documentElement.scrollHeight - innerHeight;
-    var p = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
-    abyss.style.setProperty('--progress', (p * 0.9).toFixed(3));
-    var active = 0;
-    for (var i = 0; i < sections.length; i++) {
-      if (sections[i] && sections[i].getBoundingClientRect().top < innerHeight * 0.35) active = i;
-    }
-    if (scrollY >= max - 2) active = sections.length - 1;
-    if (active !== lastActive) {
-      lastActive = active;
-      gaugeLinks.forEach(function (a, i) { a.setAttribute('aria-current', i === active ? 'true' : 'false'); });
-      var activeNav = null;
-      navLinks.forEach(function (a) {
-        var on = a.getAttribute('href') === '#' + ids[active];
-        a.setAttribute('aria-current', on ? 'true' : 'false');
-        if (on) activeNav = a;
-      });
-      if (activeNav && nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: activeNav.offsetLeft - nav.offsetLeft - 8, behavior: reduce ? 'auto' : 'smooth' });
-      var li = gaugeLinks[active] && gaugeLinks[active].parentElement;
-      if (li && gaugeDot) gaugeDot.style.setProperty('--dot-y', (li.offsetTop + 4) + 'px');
-    }
-  }
-  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-  addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', onScroll);
-  update();
+  /* ---------- phone menu ---------- */
+  var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  function openMenu(o) { menu.classList.toggle('open', o); burger.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+  burger.addEventListener('click', function () { openMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { openMenu(false); }); });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape') openMenu(false); });
 
-  /* ---------- copy email ---------- */
-  var copyBtn = document.getElementById('copy-btn');
-  var emailEl = document.getElementById('email');
-  var statusEl = document.getElementById('copy-status');
-  var tmr;
-  function say(m) {
-    copyBtn.textContent = m; statusEl.textContent = m;
-    clearTimeout(tmr); tmr = setTimeout(function () { copyBtn.textContent = 'Copy email'; }, 2600);
-  }
-  function selectIt() {
-    var r = document.createRange(); r.selectNodeContents(emailEl);
-    var s = getSelection(); s.removeAllRanges(); s.addRange(r);
-    try { if (document.execCommand('copy')) return say('Copied'); } catch (e) {}
-    say('Selected, press ' + (/Mac|iP/.test(navigator.platform) ? '⌘' : 'Ctrl') + '+C');
-  }
-  copyBtn.addEventListener('click', function () {
-    var text = emailEl.textContent.trim();
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () { say('Copied'); }, selectIt);
-    } else { selectIt(); }
+  /* ---------- email: put together here, so the address is not in the page as plain text ---------- */
+  document.querySelectorAll('.js-mail').forEach(function (a) {
+    var m = a.getAttribute('data-u') + '@' + a.getAttribute('data-d');
+    a.href = 'mailto:' + m; if (a.id === 'email') a.textContent = m;
   });
 
-  /* ---------- scene runner: one loop for the hero and every project canvas ---------- */
-  var scenes = [];
-  var start = performance.now(), running = false;
-  function makeScene(canvas, frame) {
-    var s = { el: canvas, ctx: canvas.getContext('2d'), W: 1, H: 1, visible: true, broken: false,
-              ptr: { x: 0.5, y: 0.5, active: false }, frame: frame, still: 0 };
-    s.resize = function () {
-      var r = canvas.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
-      s.W = Math.max(1, r.width); s.H = Math.max(1, r.height);
-      canvas.width = Math.round(s.W * dpr); canvas.height = Math.round(s.H * dpr);
-      s.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-    s.draw = function (t) {
-      if (s.broken) return;
-      try { s.frame(s, t); } catch (e) { s.broken = true; if (window.console) console.warn('scene stopped', e); }
-    };
-    var host = canvas.parentElement;
-    host.addEventListener('pointermove', function (e) {
-      var r = canvas.getBoundingClientRect();
-      s.ptr.x = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
-      s.ptr.y = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
-      s.ptr.active = true;
+  /* ---------- brush edges between bands ---------- */
+  document.querySelectorAll('svg.edge').forEach(function (svg) {
+    var seed = +svg.getAttribute('data-seed'), d = 'M0 34 L0 ' + (18 + 8 * hash(seed)).toFixed(1);
+    for (var x = 0; x <= 1200; x += 12) {
+      var y = 16 + 10 * Math.sin(x * .011 + seed) + 7 * (hash(seed * 31 + x) - .5) + (hash(seed + x * 7) > .93 ? -9 : 0);
+      d += ' L' + x + ' ' + clamp(y, 2, 33).toFixed(1);
+    }
+    svg.innerHTML = '<path d="' + d + ' L1200 34 Z" fill="' + svg.getAttribute('data-fill') + '"/>';
+  });
+
+  /* ---------- headings: letters rise in word by word ---------- */
+  document.querySelectorAll('h2').forEach(function (h) {
+    var words = h.textContent.trim().split(/\s+/), html = '', k = 0;
+    words.forEach(function (w, i) {
+      html += '<span class="w">';
+      for (var j = 0; j < w.length; j++) html += '<span style="transition-delay:' + (k++ * 28) + 'ms">' + w[j] + '</span>';
+      html += '</span>' + (i < words.length - 1 ? ' ' : '');
     });
-    host.addEventListener('pointerleave', function () { s.ptr.active = false; });
-    s.resize();
-    scenes.push(s);
-    return s;
-  }
-  function loop(now) {
-    var t = (now - start) / 1000, any = false;
-    if (!document.hidden) scenes.forEach(function (s) { if (s.visible) { s.draw(t); any = true; } });
-    if (any && !document.hidden) requestAnimationFrame(loop); else running = false;
-  }
-  function kick() { if (!running && !reduce) { running = true; requestAnimationFrame(loop); } }
-  function drawStill(s) { s.draw(s.still); }
-  function onTheme() { readColors(); scenes.forEach(function (s) { if (reduce) drawStill(s); }); }
+    h.setAttribute('aria-label', h.textContent.trim()); h.innerHTML = html;
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal,h2').forEach(function (el) { io.observe(el); });
+  } else document.querySelectorAll('.reveal,h2').forEach(function (el) { el.classList.add('in'); });
 
-  /* ---------- hero: animated reservoir water column (uses the page theme) ---------- */
-  var C = {};
-  function readColors() {
-    var st = getComputedStyle(root);
-    ['--sky-top', '--sky-low', '--hills', '--water-top', '--water-deep', '--ink', '--cv-text', '--cv-sand', '--cv-chl', '--cv-halo']
-      .forEach(function (n) { C[n] = st.getPropertyValue(n).trim(); });
+  /* ---------- scenes ---------- */
+  var scenes = [], start = performance.now(), raf = 0;
+  function makeScene(cv, draw) {
+    var s = { el: cv, ctx: cv.getContext('2d'), W: 0, H: 0, dpr: 1, ptr: { x: -1, y: -1, in: false, t: 0 }, visible: true, still: 0 };
+    s.resize = function () {
+      var r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1);
+      s.W = Math.max(1, r.width); s.H = Math.max(1, r.height); s.dpr = d;
+      cv.width = Math.round(s.W * d); cv.height = Math.round(s.H * d);
+      if (s.onresize) s.onresize();
+    };
+    s.draw = function (t) { if (!s.W) s.resize(); s.ctx.setTransform(s.dpr, 0, 0, s.dpr, 0, 0); draw(s, t); };
+    function pt(e) { var r = cv.getBoundingClientRect(); s.ptr.x = e.clientX - r.left; s.ptr.y = e.clientY - r.top; s.ptr.in = true; s.ptr.t = performance.now(); }
+    cv.addEventListener('pointermove', pt); cv.addEventListener('pointerdown', pt);
+    cv.addEventListener('pointerleave', function () { s.ptr.in = false; });
+    s.resize(); scenes.push(s); return s;
   }
-  readColors();
-  var parts = [];
-  for (var i = 0; i < 90; i++) {
-    var g = (Math.random() + Math.random() + Math.random() - 1.5) * 0.9;
-    parts.push({ x: Math.random(), z: i < 70 ? 3.65 + g : Math.random() * 5, r: 0.8 + Math.random() * 1.6, s: 0.2 + Math.random() * 0.6, ph: Math.random() * 6.28 });
+  function loop() {
+    raf = 0; if (document.hidden) return;
+    var t = (performance.now() - start) / 1000, any = false;
+    scenes.forEach(function (s) { if (s.visible) { s.draw(t); any = true; } });
+    drift(t); gaugeTick();
+    if (motion && any) raf = requestAnimationFrame(loop);
   }
-  var castX = 0.36, droneX = 0.36;
-  function chlProfile(z) { return 0.08 + 0.05 * Math.exp(-z * 1.2) + 0.87 * Math.exp(-Math.pow((z - 3.65) / 0.42, 2)); }
-  function castDepth(t) { var c = (t % 16) / 16; var e = c < 0.62 ? c / 0.62 : 1 - (c - 0.62) / 0.38; e = 0.5 - 0.5 * Math.cos(Math.PI * e); return 0.15 + e * 4.6; }
-  function heroFrame(s, t) {
-    var ctx = s.ctx, W = s.W, H = s.H;
-    var targetX = s.ptr.active ? Math.min(0.6, Math.max(0.2, s.ptr.x)) : 0.36;
-    if (!reduce) { castX += (targetX - castX) * 0.04; droneX += (targetX - droneX) * 0.06; }
-    var zp = reduce ? 4.4 : castDepth(t);
-    var skyFrac = 0.17, axisL = 46, top = H * skyFrac;
-    function zy(z) { return top + (z / 5) * (H - top - 14); }
-    function alpha(color, a) { ctx.globalAlpha = a; return color; }
-    function label(txt, x, y, col, a) {
-      ctx.save(); ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.globalAlpha = 0.75; ctx.strokeStyle = C['--cv-halo'];
-      ctx.strokeText(txt, x, y); ctx.globalAlpha = a == null ? 1 : a; ctx.fillStyle = col; ctx.fillText(txt, x, y); ctx.restore();
-    }
-    ctx.clearRect(0, 0, W, H); ctx.globalAlpha = 1;
-    // sky with a low sun over the ridge
-    var sky = ctx.createLinearGradient(0, 0, 0, top);
-    sky.addColorStop(0, C['--sky-top']); sky.addColorStop(1, C['--sky-low']);
-    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, top);
-    var sun = ctx.createRadialGradient(W * 0.8, top, 0, W * 0.8, top, W * 0.32);
-    sun.addColorStop(0, C['--cv-sand']); sun.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.globalAlpha = 0.35; ctx.fillStyle = sun; ctx.fillRect(0, 0, W, top); ctx.globalAlpha = 1;
-    ctx.fillStyle = alpha(C['--hills'], 0.95);
-    ctx.beginPath(); ctx.moveTo(0, top);
-    for (var x = 0; x <= W; x += 6) {
-      var y = top - (H * 0.035) - Math.sin(x * 0.011 + 1.3) * H * 0.022 - Math.sin(x * 0.031) * H * 0.012 - Math.max(0, Math.sin(x * 0.006 - 0.4)) * H * 0.03;
-      ctx.lineTo(x, y);
-    }
-    ctx.lineTo(W, top); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
-    // water body
-    var wat = ctx.createLinearGradient(0, top, 0, H);
-    wat.addColorStop(0, C['--water-top']); wat.addColorStop(1, C['--water-deep']);
-    ctx.fillStyle = wat; ctx.fillRect(0, top, W, H - top);
-    // thermocline shimmer
-    var tcy0 = zy(1.6), tcy1 = zy(2.4);
-    var tc = ctx.createLinearGradient(0, tcy0, 0, tcy1);
-    tc.addColorStop(0, 'rgba(255,255,255,0)'); tc.addColorStop(0.5, 'rgba(255,255,255,0.07)'); tc.addColorStop(1, 'rgba(255,255,255,0)');
-    ctx.fillStyle = tc; ctx.fillRect(0, tcy0, W, tcy1 - tcy0);
-    // chlorophyll maximum band
-    var cy0 = zy(3.4), cy1 = zy(3.9);
-    var cb = ctx.createLinearGradient(0, cy0 - 26, 0, cy1 + 26);
-    cb.addColorStop(0, 'rgba(0,0,0,0)'); cb.addColorStop(0.5, C['--cv-chl']); cb.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = cb; ctx.globalAlpha = 0.28 + 0.06 * Math.sin(t * 0.8);
-    ctx.fillRect(0, cy0 - 26, W, cy1 - cy0 + 52); ctx.globalAlpha = 1;
-    // particles
-    for (var k = 0; k < parts.length; k++) {
-      var p = parts[k];
-      var px = ((p.x + t * 0.004 * p.s) % 1) * W;
-      var py = zy(p.z) + Math.sin(t * p.s + p.ph) * 3;
-      ctx.fillStyle = alpha(C['--cv-chl'], p.z > 3 && p.z < 4.3 ? 0.75 : 0.35);
-      ctx.beginPath(); ctx.arc(px, py, p.r, 0, 6.283); ctx.fill();
+  function kick() { if (!raf && motion) raf = requestAnimationFrame(loop); }
+
+  /* ---------- drone with turning blades ---------- */
+  var IMG = { d: new Image(), dl: new Image(), cl: new Image() };
+  IMG.d.src = 'ink-drone.png'; IMG.dl.src = 'ink-drone-light.png'; IMG.cl.src = 'ink-ctd-light.png';
+  var HUBS = [[193, 90], [520, 104], [66, 293], [469, 306]], DW = 560, DH = 511;
+  function blades(ctx, hx, hy, R, sq, a, col, al) {
+    ctx.globalAlpha = al; ctx.fillStyle = col;
+    for (var k = 0; k < 2; k++) {
+      var b = a + k * Math.PI, c = Math.cos(b), s = Math.sin(b), px = -s, py = c, r0 = R * .13, w0 = R * .085, w1 = R * .05;
+      var P = [[c * r0 + px * w0, s * r0 + py * w0], [c * R * .62 + px * w0 * 1.25, s * R * .62 + py * w0 * 1.25], [c * R + px * w1, s * R + py * w1],
+               [c * R * .98 - px * w1 * .5, s * R * .98 - py * w1 * .5], [c * r0 - px * w0 * .55, s * r0 - py * w0 * .55]];
+      ctx.beginPath();
+      for (var j = 0; j < P.length; j++) { var X = hx + P[j][0], Y = hy + P[j][1] * sq; if (j) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }
+      ctx.closePath(); ctx.fill();
     }
     ctx.globalAlpha = 1;
-    // drone light cone down to the sensed layer (1 optical depth)
-    var dX = droneX * W, dY = top * 0.42 + Math.sin(t * 1.7) * 3, sY = zy(1);
-    var cone = ctx.createLinearGradient(0, dY, 0, sY);
-    cone.addColorStop(0, 'rgba(255,240,200,0.0)'); cone.addColorStop(0.35, 'rgba(255,240,200,0.22)'); cone.addColorStop(1, 'rgba(255,240,200,0.0)');
-    ctx.fillStyle = cone;
-    ctx.beginPath(); ctx.moveTo(dX - 6, dY + 6); ctx.lineTo(dX + 6, dY + 6); ctx.lineTo(dX + 70, sY); ctx.lineTo(dX - 70, sY); ctx.closePath(); ctx.fill();
-    ctx.strokeStyle = C['--ink']; ctx.fillStyle = C['--ink']; ctx.lineWidth = 1.6;
-    ctx.beginPath(); ctx.moveTo(dX - 16, dY); ctx.lineTo(dX + 16, dY); ctx.stroke();
-    ctx.fillRect(dX - 6, dY - 3, 12, 7);
-    var spin = Math.abs(Math.sin(t * 22)) * 6 + 3;
-    ctx.beginPath(); ctx.moveTo(dX - 16 - spin, dY - 4); ctx.lineTo(dX - 16 + spin, dY - 4); ctx.moveTo(dX + 16 - spin, dY - 4); ctx.lineTo(dX + 16 + spin, dY - 4); ctx.stroke();
-    // water surface ripple
-    ctx.strokeStyle = alpha(C['--cv-text'], 0.55); ctx.lineWidth = 1.2;
-    ctx.beginPath();
-    for (var sx = 0; sx <= W; sx += 4) { var sy = top + Math.sin(sx * 0.05 + t * 1.6) * 1.6; if (sx === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy); }
-    ctx.stroke(); ctx.globalAlpha = 1;
-    // profile panel on the right, below the waterline and flush to the edges
-    var x0 = W * 0.72, x1 = W - 16;
-    ctx.fillStyle = alpha(C['--water-deep'], 0.45);
-    ctx.fillRect(x0 - 10, zy(0) + 3, W - (x0 - 10), H - zy(0) - 3); ctx.globalAlpha = 1;
-    // sensed layer line
-    ctx.setLineDash([5, 5]); ctx.strokeStyle = alpha(C['--cv-sand'], 0.95); ctx.lineWidth = 1.2;
-    ctx.beginPath(); ctx.moveTo(axisL, sY); ctx.lineTo(W * 0.66, sY); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
-    // labels with a halo so particles never cut through them
-    ctx.font = '500 11px "IBM Plex Mono", Consolas, monospace'; ctx.textAlign = 'left';
-    label('what sensors see (z90)', axisL + 8, sY - 6, C['--cv-sand']);
-    label('thermocline', axisL + 8, (tcy0 + tcy1) / 2 + 4, C['--cv-text'], 0.9);
-    label('chlorophyll maximum', axisL + 8, cy0 - 8, C['--cv-chl']);
-    label('median 3.4 to 3.9 optical depths', axisL + 8, cy1 + 16, C['--cv-chl']);
-    // boat + CTD cable + profiler
-    var bX = castX * W + 26;
-    ctx.fillStyle = C['--ink'];
-    ctx.beginPath(); ctx.moveTo(bX - 18, top - 5); ctx.lineTo(bX + 18, top - 5); ctx.lineTo(bX + 12, top + 3); ctx.lineTo(bX - 12, top + 3); ctx.closePath(); ctx.fill();
-    ctx.fillRect(bX - 1, top - 16, 2, 11);
-    var pY = zy(zp);
-    ctx.strokeStyle = alpha(C['--cv-text'], 0.75); ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(bX, top - 14); ctx.lineTo(bX + 10, top - 16); ctx.lineTo(bX + 10, pY - 9); ctx.stroke(); ctx.globalAlpha = 1;
-    ctx.fillStyle = C['--cv-sand'];
-    ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bX + 6, pY - 9, 8, 22, 3); else ctx.rect(bX + 6, pY - 9, 8, 22); ctx.fill();
-    ctx.font = '500 10px "IBM Plex Mono", Consolas, monospace';
-    if (W > 380) label('CTD', bX + 18, pY + 4, C['--cv-text']);
-    // depth axis
-    ctx.strokeStyle = alpha(C['--cv-text'], 0.4); ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(axisL - 10, zy(0)); ctx.lineTo(axisL - 10, zy(5)); ctx.stroke(); ctx.globalAlpha = 1;
-    ctx.textAlign = 'right';
-    for (var z = 0; z <= 5; z++) {
-      var ty = zy(z);
-      label(String(z), axisL - 16, ty + 3.5, C['--cv-text'], 0.85);
-      ctx.globalAlpha = 0.4; ctx.beginPath(); ctx.moveTo(axisL - 13, ty); ctx.lineTo(axisL - 7, ty); ctx.stroke(); ctx.globalAlpha = 1;
-    }
-    ctx.save(); ctx.translate(12, (zy(0) + zy(5)) / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center';
-    label('optical depth', 0, 0, C['--cv-text'], 0.85); ctx.restore();
-    // profile trace
-    ctx.strokeStyle = alpha(C['--cv-text'], 0.35);
-    ctx.beginPath(); ctx.moveTo(x0, zy(0) + 3); ctx.lineTo(x0, zy(5)); ctx.stroke(); ctx.globalAlpha = 1;
-    ctx.textAlign = 'left';
-    label('Chl-a', x0 + 6, zy(5) - 18, C['--cv-text'], 0.9);
-    label('illustrative', x0 + 6, zy(5) - 5, C['--cv-text'], 0.65);
-    ctx.strokeStyle = C['--cv-chl']; ctx.lineWidth = 2;
-    ctx.beginPath();
-    var zEnd = Math.max(0.02, zp);
-    for (var zz = 0; zz <= zEnd; zz += 0.04) {
-      var vx = x0 + chlProfile(zz) * (x1 - x0 - 6), vy = zy(zz);
-      if (zz === 0) ctx.moveTo(vx, vy); else ctx.lineTo(vx, vy);
-    }
-    ctx.stroke();
-    var hx = x0 + chlProfile(zEnd) * (x1 - x0 - 6);
-    ctx.fillStyle = C['--cv-sand']; ctx.beginPath(); ctx.arc(hx, zy(zEnd), 3.5, 0, 6.283); ctx.fill();
   }
-  var hero = makeScene(document.getElementById('column'), heroFrame);
-  hero.still = 0;
+  function drawDrone(ctx, img, x0, y0, w, t, col, spin) {
+    var s = w / DW;
+    if (img.complete && img.naturalWidth) ctx.drawImage(img, x0, y0, w, DH * s);
+    for (var i = 0; i < 4; i++) {
+      var hx = x0 + HUBS[i][0] * s, hy = y0 + HUBS[i][1] * s, R = 104 * s * (i >= 2 ? 1.1 : .92), sq = .34, dir = (i === 0 || i === 3) ? 1 : -1;
+      var a = spin ? t * 19 * dir + i * 1.7 : i * .9 + .4;
+      ctx.save();
+      ctx.globalAlpha = spin ? .13 : .05; ctx.fillStyle = col;
+      ctx.beginPath(); ctx.ellipse(hx, hy, R, R * sq, 0, 0, TAU); ctx.fill();
+      ctx.globalAlpha = .45; ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.setLineDash([2, 5]); ctx.stroke(); ctx.setLineDash([]);
+      ctx.restore();
+      if (spin) { blades(ctx, hx, hy, R, sq, a - dir * .62, col, .12); blades(ctx, hx, hy, R, sq, a - dir * .31, col, .3); }
+      blades(ctx, hx, hy, R, sq, a, col, .95);
+      ctx.fillStyle = col; ctx.beginPath(); ctx.ellipse(hx, hy, R * .13, R * .13 * .75, 0, 0, TAU); ctx.fill();
+    }
+  }
 
-  /* ---------- project scenes ---------- */
-  var P = { top: '#0f3a46', deep: '#061c25', text: '#eef6f4', soft: '#9fbcbb', grid: '#1f4a56', teal: '#5cc8bc',
-            chl: '#c6e27e', sand: '#f2c27b', coral: '#ff8f7a', sky: '#2a4a52' };
+  /* ---------- hero: the reservoir in ink ---------- */
+  var hero = document.getElementById('hero'), cvH = document.getElementById('column');
+  var S = window.KH_SOUND;
+  var castX = -1, zNow = 2, playing = 0, layers = null, hintGone = false;
+  var heroScene = makeScene(cvH, function (sc, t) {
+    var ctx = sc.ctx, W = sc.W, H = sc.H, narrow = W < 820;
+    var WL = H * (narrow ? .42 : .6), dep = H - WL - 18;
+    function zy(z) { return WL + 14 + z / 5.4 * dep; }
+    var scroll = narrow ? 0 : clamp(window.scrollY, 0, H);
+    if (!layers || layers.W !== W || layers.H !== H) layers = buildLayers(W, H, WL, sc.dpr, narrow);
+
+    /* sky, sun and clouds */
+    ctx.drawImage(layers.sky, 0, 0, W, H);
+    var sx = W * (narrow ? .82 : .9), sy = H * (narrow ? .1 : .2) + scroll * .3, sr = Math.min(W, H) * (narrow ? .07 : .075);
+    ctx.fillStyle = C.terra; ctx.beginPath(); ctx.arc(sx, sy, sr, 0, TAU); ctx.fill();
+    ctx.strokeStyle = C.ink; ctx.lineWidth = 1.2;
+    for (var r = 0; r < 3; r++) { var f = ((t * .12 + r / 3) % 1); ctx.globalAlpha = .45 * (1 - f); ctx.beginPath(); ctx.arc(sx, sy, sr * (1.15 + f * 1.4), 0, TAU); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+    for (var c = 0; c < 4; c++) {
+      var cw = (narrow ? 90 : 150) * (1 + hash(c) * .6), cx = ((hash(c + 9) * (W + 400) + t * (7 + c * 3)) % (W + 400)) - 200, cy = H * (.1 + .07 * c) + scroll * .2;
+      cloud(ctx, cx, cy, cw);
+    }
+    satellite(ctx, W, H, WL, t, scroll, narrow);
+    /* ridges with parallax */
+    for (var L = 0; L < 3; L++) ctx.drawImage(layers.ridge[L], 0, scroll * (.22 - L * .06), W, H);
+
+    /* water */
+    ctx.drawImage(layers.water, 0, 0, W, H);
+    ctx.strokeStyle = SEA.dash; ctx.lineWidth = 1.3;
+    var rows = Math.floor(dep / 7);
+    for (var k = 0; k < rows; k++) {
+      var y = WL + 6 + k * 7, depthF = k / rows, sp = (1 - depthF) * 16 + 3, off = (t * sp * (k % 2 ? 1 : -1)) % 60;
+      ctx.globalAlpha = SEA.dashA * (1 - depthF) + .1; ctx.beginPath();
+      for (var x = -60 + off; x < W; x += 60) { var len = 12 + 30 * hash(k * 13 + Math.floor((x - off) / 60)); ctx.moveTo(x, y); ctx.lineTo(x + len, y); }
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    /* surface line and sun glint */
+    ctx.strokeStyle = C.ink; ctx.lineWidth = 2.2; ctx.beginPath();
+    for (var x2 = 0; x2 <= W; x2 += 8) { var yy = WL + Math.sin(x2 * .03 + t * 1.6) * 1.6 + Math.sin(x2 * .011 - t) * 1.2; if (x2) ctx.lineTo(x2, yy); else ctx.moveTo(x2, yy); }
+    ctx.stroke();
+    ctx.fillStyle = C.terra;
+    for (var g = 0; g < 9; g++) { var gw = (sr * 1.6) * (1 - g / 10) * (.6 + .4 * Math.sin(t * 2 + g)); ctx.globalAlpha = .75 - g * .07; ctx.fillRect(sx - gw / 2, WL + 6 + g * 7, gw, 2.2); }
+    ctx.globalAlpha = 1;
+
+    /* thermocline and chlorophyll maximum */
+    var ty = zy(1.6);
+    ctx.strokeStyle = C.amber; ctx.globalAlpha = .9; ctx.lineWidth = 1.6; ctx.setLineDash([9, 7]); ctx.lineDashOffset = -t * 10;
+    ctx.beginPath(); ctx.moveTo(0, ty); ctx.lineTo(W, ty); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+    var near = Math.exp(-Math.pow(zNow - 3.65, 2) * 1.5) * playing;
+    var cg = ctx.createLinearGradient(0, zy(3.1), 0, zy(4.2));
+    cg.addColorStop(0, 'rgba(210,203,94,0)'); cg.addColorStop(.5, 'rgba(210,203,94,' + (.16 + .05 * Math.sin(t * .8) + near * .12).toFixed(3) + ')'); cg.addColorStop(1, 'rgba(210,203,94,0)');
+    ctx.fillStyle = cg; ctx.fillRect(0, zy(3.1), W, zy(4.2) - zy(3.1));
+    for (var p = 0; p < layers.chl.length; p++) {
+      var q = layers.chl[p], px2 = (q.x * W + t * q.v) % W, py2 = zy(3.4 + q.z * .5) + Math.sin(t * .9 + p) * 2;
+      ctx.globalAlpha = (.35 + .4 * (.5 + .5 * Math.sin(t * 1.7 + p * 3))) * (1 + near * .8);
+      ctx.fillStyle = C.olive; ctx.beginPath(); ctx.arc(px2, py2, q.r * (1 + near * .5), 0, TAU); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    /* marine snow */
+    ctx.fillStyle = C.paper;
+    for (var m = 0; m < 70; m++) { var mx = (hash(m) * W + Math.sin(t * .3 + m) * 8) % W, my = WL + 10 + ((hash(m + 50) * dep + t * (3 + 4 * hash(m + 7))) % dep); ctx.globalAlpha = .25 + .2 * hash(m + 3); ctx.fillRect(mx, my, 1.6, 1.6); }
+    ctx.globalAlpha = 1;
+
+    /* drone, cone, downwash */
+    var dw = narrow ? clamp(W * .44, 150, 230) : clamp(W * .21, 210, 330), dh = DH * dw / DW;
+    var dX = W * (narrow ? .46 : .665) + Math.sin(t * .45) * W * .022, dY = (narrow ? WL * .46 : WL * .45) + Math.sin(t * 1.3) * 7 - dh * .5;
+    var apx = dX, apy = dY + dh * .78, cb = zy(.9), spread = dw * .55;
+    ctx.save(); ctx.lineWidth = 1;
+    for (var l = -10; l <= 10; l++) {
+      var bx = apx + l / 10 * spread, ex = apx + l / 10 * spread * 1.35;
+      ctx.strokeStyle = C.ink; ctx.globalAlpha = .16; ctx.beginPath(); ctx.moveTo(apx, apy); ctx.lineTo(bx, WL); ctx.stroke();
+      ctx.strokeStyle = C.paper; ctx.globalAlpha = .34; ctx.beginPath(); ctx.moveTo(bx, WL); ctx.lineTo(ex, cb); ctx.stroke();
+    }
+    ctx.restore();
+    ctx.strokeStyle = C.paper; ctx.lineWidth = 1.2;
+    for (var w = 0; w < 3; w++) { var fw = (t * .55 + w / 3) % 1; ctx.globalAlpha = .7 * (1 - fw); ctx.beginPath(); ctx.ellipse(apx, WL + 4, dw * (.12 + fw * .5), 4 + fw * 6, 0, 0, TAU); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+    drawDrone(ctx, IMG.d, dX - dw / 2, dY, dw, t, C.ink, motion);
+    ctx.fillStyle = C.terra; ctx.globalAlpha = .5 + .5 * Math.sin(t * 6); ctx.beginPath(); ctx.arc(dX + dw * .02, dY + dh * .44, 3.2, 0, TAU); ctx.fill(); ctx.globalAlpha = 1;
+    label(ctx, 'what the drone sees', clamp(apx + spread * 1.2 + 8, 8, W - 170), cb - 4, C.paper);
+
+    /* boat, cable and the profiler */
+    var bX = W * (narrow ? .8 : .84), bob = Math.sin(t * 1.4) * 2.5;
+    var inWater = sc.ptr.in && sc.ptr.y > WL + 4 && (narrow || sc.ptr.x > W * .43);
+    var zTarget = inWater ? clamp((sc.ptr.y - WL - 14) / dep * 5.4, 0, 5) : 2.3 + 1.9 * Math.sin(t * .32);
+    var xTarget = inWater ? clamp(sc.ptr.x, W * (narrow ? .52 : .55), W - 60) : bX - 34 + Math.sin(t * .21) * 14;
+    if (castX < 0) castX = xTarget;
+    castX += (xTarget - castX) * (inWater ? .2 : .04); zNow += (zTarget - zNow) * (inWater ? .2 : .05);
+    playing += ((inWater ? 1 : 0) - playing) * .1;
+    if (S && S.play) S.play(inWater, zNow, sc.ptr.x / W);
+    if (inWater && !hintGone) { hintGone = true; document.getElementById('hint').style.opacity = 0; }
+    boat(ctx, bX, WL + bob);
+    var ch = clamp(dep * .3, 64, 128), cwid = ch * 158 / 520, pY = zy(zNow) - ch * .5;
+    var tipX = bX - 38, tipY = WL - 42 + bob;
+    ctx.strokeStyle = C.ink; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(tipX, tipY); ctx.lineTo(tipX + (castX - tipX) * ((WL - tipY) / (pY - tipY + .01)), WL); ctx.stroke();
+    ctx.strokeStyle = C.paper; ctx.beginPath(); ctx.moveTo(tipX + (castX - tipX) * ((WL - tipY) / (pY - tipY + .01)), WL); ctx.lineTo(castX, pY + 2); ctx.stroke();
+    if (playing > .05) {
+      ctx.strokeStyle = C.amber; ctx.lineWidth = 1.5;
+      for (var rr = 0; rr < 3; rr++) { var fr = (t * .9 + rr / 3) % 1; ctx.globalAlpha = playing * .8 * (1 - fr); ctx.beginPath(); ctx.arc(castX, pY + ch * .45, ch * (.35 + fr * .9), 0, TAU); ctx.stroke(); }
+      ctx.globalAlpha = 1;
+    }
+    if (IMG.cl.complete && IMG.cl.naturalWidth) ctx.drawImage(IMG.cl, castX - cwid / 2, pY, cwid, ch);
+    var hzTxt = playing > .3 && S && S.hz ? Math.round(S.hz()) + ' Hz' : 'CTD profiler';
+    var dTxt = 'depth ' + zNow.toFixed(1) + ' optical depths';
+    ctx.font = '500 12px "IBM Plex Mono", Consolas, monospace';
+    var lw = Math.max(ctx.measureText(hzTxt).width, ctx.measureText(dTxt).width), lx = castX + cwid / 2 + 10;
+    var ly = pY + ch * .3;
+    if (narrow) { lx = clamp(castX - lw / 2, 8, W - 30 - lw); ly = pY - 24; }
+    else if (lx + lw > W - 30) lx = castX - cwid / 2 - 10 - lw;
+    label(ctx, hzTxt, lx, ly, playing > .3 ? C.amber : C.paper);
+    label(ctx, dTxt, lx, ly + 15, C.soft);
+
+    /* labels and depth ruler */
+    label(ctx, 'thermocline', W - (narrow ? 104 : 130), ty - 7, C.paper);
+    label(ctx, 'chlorophyll maximum', narrow ? 12 : W * .45, zy(3.4) - 8, C.olive);
+    label(ctx, '3.4 to 3.9 optical depths', narrow ? 12 : W * .45, zy(3.4) + 8 + dep * .1, C.soft);
+    var rx = W - 18;
+    ctx.strokeStyle = C.paper; ctx.globalAlpha = .6; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(rx, zy(0)); ctx.lineTo(rx, zy(5)); ctx.stroke();
+    for (var zt = 0; zt <= 5; zt++) { ctx.beginPath(); ctx.moveTo(rx - 6, zy(zt)); ctx.lineTo(rx, zy(zt)); ctx.stroke(); label(ctx, String(zt), rx - 18, zy(zt) + 4, C.paper); }
+    ctx.globalAlpha = 1;
+  });
+  heroScene.still = 6.5;
+
+  /* the satellite: crosses the open sky right of the box about every 34 s; over the water its swath touches the surface */
+  function satellite(ctx, W, H, WL, t, scroll, narrow) {
+    var per = 34, f = (t % per) / per, x0 = narrow ? -90 : W * .43 + 70, x = x0 + f * (W + 90 - x0);
+    var y = H * (narrow ? .1 : .15) + Math.sin(f * Math.PI) * -H * .04 + scroll * .12, s = narrow ? .75 : 1;
+    if (x > W * .3 && x < W * .97) {
+      var a = Math.min(1, (x - Math.max(W * .3, x0)) / 80, (W * .97 - x) / 80);
+      ctx.save(); ctx.globalAlpha = .22 * a; ctx.fillStyle = C.amber;
+      ctx.beginPath(); ctx.moveTo(x - 4, y + 12 * s); ctx.lineTo(x + 4, y + 12 * s); ctx.lineTo(x + 46, WL); ctx.lineTo(x - 46, WL); ctx.closePath(); ctx.fill();
+      ctx.globalAlpha = .7 * a; ctx.strokeStyle = C.ink; ctx.lineWidth = 1; ctx.setLineDash([3, 5]); ctx.lineDashOffset = -t * 14;
+      ctx.beginPath(); ctx.moveTo(x - 4, y + 12 * s); ctx.lineTo(x - 46, WL); ctx.moveTo(x + 4, y + 12 * s); ctx.lineTo(x + 46, WL); ctx.stroke(); ctx.setLineDash([]);
+      ctx.globalAlpha = a; ctx.strokeStyle = C.amber; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(x - 46, WL + 1); ctx.lineTo(x + 46, WL + 1); ctx.stroke();
+      ctx.restore();
+    }
+    ctx.save(); ctx.translate(x, y); ctx.rotate(-.12 + Math.sin(t * .5) * .03); ctx.scale(s, s);
+    ctx.lineWidth = 1.4; ctx.strokeStyle = C.ink;
+    [-1, 1].forEach(function (sd) {
+      var xa = sd < 0 ? -62 : 18;
+      ctx.fillStyle = C.paper; ctx.fillRect(xa, -9, 44, 18); ctx.strokeRect(xa, -9, 44, 18);
+      ctx.beginPath(); for (var k = 1; k < 4; k++) { ctx.moveTo(xa + k * 11, -9); ctx.lineTo(xa + k * 11, 9); } ctx.moveTo(xa, 0); ctx.lineTo(xa + 44, 0); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(sd * 12, 0); ctx.lineTo(sd * 18, 0); ctx.stroke();
+    });
+    ctx.fillStyle = C.ink; ctx.fillRect(-12, -10, 24, 20);
+    ctx.fillStyle = C.terra; ctx.fillRect(-12, 4, 24, 3);
+    ctx.strokeStyle = C.ink; ctx.beginPath(); ctx.moveTo(0, -10); ctx.lineTo(0, -18); ctx.stroke();
+    ctx.fillStyle = C.paper; ctx.beginPath(); ctx.ellipse(0, -19, 6, 2.4, 0, 0, TAU); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = C.amber; ctx.globalAlpha = .5 + .5 * Math.sin(t * 4); ctx.beginPath(); ctx.arc(0, 12, 2.2, 0, TAU); ctx.fill();
+    ctx.restore();
+  }
+  function label(ctx, s, x, y, col) {
+    ctx.font = '500 12px "IBM Plex Mono", Consolas, monospace'; ctx.lineJoin = 'round';
+    ctx.strokeStyle = col === C.ink ? C.paper : SEA.deep; ctx.lineWidth = 3.5; ctx.strokeText(s, x, y);
+    ctx.fillStyle = col; ctx.fillText(s, x, y); ctx.lineWidth = 1;
+  }
+  function cloud(ctx, x, y, w) {
+    ctx.save(); ctx.beginPath();
+    ctx.ellipse(x, y, w * .5, w * .16, 0, 0, TAU); ctx.ellipse(x - w * .18, y - w * .1, w * .2, w * .14, 0, 0, TAU); ctx.ellipse(x + w * .12, y - w * .13, w * .24, w * .17, 0, 0, TAU);
+    ctx.fillStyle = C.paper; ctx.fill(); ctx.clip();
+    ctx.strokeStyle = C.ink; ctx.globalAlpha = .28; ctx.lineWidth = 1; ctx.beginPath();
+    for (var yy = y - w * .3; yy < y + w * .2; yy += 4) { ctx.moveTo(x - w * .6, yy); ctx.lineTo(x + w * .6, yy); }
+    ctx.stroke(); ctx.restore();
+    ctx.strokeStyle = C.ink; ctx.lineWidth = 1.4; ctx.globalAlpha = .8;
+    ctx.beginPath(); ctx.ellipse(x, y, w * .5, w * .16, 0, Math.PI * .05, Math.PI * .95); ctx.stroke(); ctx.globalAlpha = 1;
+  }
+  function boat(ctx, x, y) {
+    ctx.lineJoin = 'round'; ctx.lineWidth = 2.2; ctx.strokeStyle = C.ink;
+    ctx.fillStyle = C.paper; ctx.beginPath(); ctx.moveTo(x - 56, y - 14); ctx.lineTo(x + 60, y - 14); ctx.lineTo(x + 44, y + 7); ctx.lineTo(x - 46, y + 7); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = C.terra; ctx.fillRect(x - 50, y - 6, 100, 4);
+    ctx.fillStyle = C.paper; ctx.fillRect(x - 4, y - 34, 32, 20); ctx.strokeRect(x - 4, y - 34, 32, 20);
+    ctx.fillStyle = C.ink; ctx.fillRect(x + 1, y - 29, 8, 7); ctx.fillRect(x + 14, y - 29, 8, 7);
+    ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x - 30, y - 14); ctx.lineTo(x - 32, y - 44); ctx.lineTo(x - 38, y - 42); ctx.stroke();
+    ctx.lineWidth = 1;
+  }
+  function buildLayers(W, H, WL, d, narrow) {
+    function mk() { var c = document.createElement('canvas'); c.width = Math.round(W * d); c.height = Math.round(H * d); var x = c.getContext('2d'); x.setTransform(d, 0, 0, d, 0, 0); return [c, x]; }
+    var o = { W: W, H: H, ridge: [], chl: [] };
+    var a = mk(), sky = a[1];
+    sky.fillStyle = C.paper; sky.fillRect(0, 0, W, H);
+    sky.strokeStyle = C.ink; sky.lineWidth = 1;
+    for (var y = WL - 4, k = 0; y > 40; k++) {
+      var gap = 3 + k * k * .09; sky.globalAlpha = clamp(.32 - k * .012, .05, .32); sky.beginPath();
+      for (var x = 0; x < W; x += 40) { if (hash(k * 91 + x) < .25 + k * .02) continue; var len = 14 + 26 * hash(x + k * 7); sky.moveTo(x, y); sky.lineTo(x + len, y); }
+      sky.stroke(); y -= gap;
+    }
+    sky.globalAlpha = 1; o.sky = a[0];
+    var shapes = [[.2, .07, 3, .4], [.135, .06, 7, .7], [.07, .045, 13, 1]];
+    for (var L = 0; L < 3; L++) {
+      var b = mk(), r = b[1], base = WL - H * shapes[L][0], amp = H * shapes[L][1], seed = shapes[L][2], pts = [];
+      for (var x2 = -10; x2 <= W + 10; x2 += 6) {
+        var u = x2 / W;
+        var h = Math.abs(Math.sin(u * (5 + L) + seed)) * .55 + Math.abs(Math.sin(u * (13 + L * 3) + seed * 2)) * .3 + hash(Math.floor(x2 / 6) + seed * 100) * .08;
+        var fade = narrow ? 1 : clamp((u - .02) * 1.6, .35, 1);
+        pts.push([x2, base + amp * (1 - h * fade) + (L === 2 ? 0 : 0)]);
+      }
+      r.beginPath(); r.moveTo(-10, WL + 2); pts.forEach(function (p) { r.lineTo(p[0], p[1]); }); r.lineTo(W + 10, WL + 2); r.closePath();
+      if (L === 2) { r.fillStyle = C.ink; r.fill(); }
+      else { r.fillStyle = L === 0 ? C.paper2 : '#d6c3a3'; r.fill(); }
+      r.save(); r.clip(); r.lineWidth = 1;
+      if (L === 2) { r.strokeStyle = C.paper; r.globalAlpha = .35; r.beginPath(); pts.forEach(function (p, i) { if (i % 3) return; var ln = 6 + 18 * hash(i + 5); r.moveTo(p[0], p[1] + 4); r.lineTo(p[0] - ln * .5, p[1] + 4 + ln); }); r.stroke(); }
+      else { r.strokeStyle = C.ink; r.globalAlpha = L === 0 ? .18 : .3; r.beginPath(); for (var hx = -H; hx < W; hx += (L === 0 ? 9 : 6)) { r.moveTo(hx, WL); r.lineTo(hx + H * .4, WL - H * .4); } r.stroke(); }
+      r.restore();
+      r.strokeStyle = C.ink; r.lineWidth = L === 2 ? 2 : 1.4; r.globalAlpha = 1; r.beginPath(); pts.forEach(function (p, i) { if (i) r.lineTo(p[0], p[1]); else r.moveTo(p[0], p[1]); }); r.stroke();
+      o.ridge.push(b[0]);
+    }
+    var c = mk(), wct = c[1], gr = wct.createLinearGradient(0, WL, 0, H), dep0 = H - WL - 18, tf = (14 + 1.6 / 5.4 * dep0) / (H - WL);
+    gr.addColorStop(0, SEA.top); gr.addColorStop(tf, SEA.mid); gr.addColorStop(tf + .02, SEA.low); gr.addColorStop(.7, SEA.deep); gr.addColorStop(1, SEA.bottom);
+    wct.fillStyle = gr; wct.fillRect(0, WL, W, H - WL); o.water = c[0];
+    for (var i = 0; i < (narrow ? 90 : 170); i++) o.chl.push({ x: hash(i * 3.1), z: hash(i * 7.7), r: .8 + hash(i * 1.3) * 1.8, v: 2 + hash(i) * 6 });
+    return o;
+  }
+
+  /* pointer on the hero; touch plays too */
+  cvH.addEventListener('pointermove', function () { if (!motion) heroScene.draw((performance.now() - start) / 1000); });
+  var kz = 2;
+  cvH.addEventListener('keydown', function (e) {
+    if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+    e.preventDefault(); kz = clamp(kz + (e.key === 'ArrowDown' ? .25 : -.25), 0, 5);
+    var W = heroScene.W, H = heroScene.H, WL = H * (W < 820 ? .42 : .6), dep = H - WL - 18;
+    heroScene.ptr.x = W * .74; heroScene.ptr.y = WL + 14 + kz / 5.4 * dep; heroScene.ptr.in = true; kick();
+  });
+  cvH.addEventListener('blur', function () { heroScene.ptr.in = false; });
+
+  /* ---------- the kit drone ---------- */
+  var kc = document.getElementById('kitdrone');
+  if (kc) makeScene(kc, function (sc, t) {
+    var ctx = sc.ctx, W = sc.W, H = sc.H; ctx.clearRect(0, 0, W, H);
+    var w = Math.min(W * .78, H * 1.02), x0 = (W - w) / 2 + Math.sin(t * .6) * 8, y0 = (H - DH * w / DW) / 2 + Math.sin(t * 1.4) * 6;
+    ctx.strokeStyle = C.soft; ctx.globalAlpha = .4; ctx.setLineDash([3, 6]); ctx.beginPath(); ctx.ellipse(W / 2, H - 14, w * .32, 7, 0, 0, TAU); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+    drawDrone(ctx, IMG.dl, x0, y0, w, t, C.paper, motion);
+  }).still = 2;
+
+  /* ---------- project drawings, in the ink palette ---------- */
+  var P = { top: '#2a2023', deep: '#120c0e', text: '#F7EFE2', soft: '#D2C2AA', grid: '#625053', teal: SEA.draw, chl: '#D2CB5E', sand: '#F2B45A', coral: '#E0704F', sky: '#3a2e30' };
   var lib = window.KHAnims || {};
-  Array.prototype.forEach.call(document.querySelectorAll('canvas[data-scene]'), function (cv) {
+  document.querySelectorAll('canvas[data-scene]').forEach(function (cv) {
     var A = lib[cv.getAttribute('data-scene')];
     if (!A) { cv.parentElement.hidden = true; return; }
     if (A.alt) cv.setAttribute('aria-label', A.alt);
@@ -2899,18 +2430,90 @@ footer .wrap { padding-block: 22px; display: flex; flex-wrap: wrap; justify-cont
     s.still = A.still != null ? A.still : 0;
   });
 
-  /* ---------- visibility, resize, reduced motion ---------- */
-  scenes.forEach(function (s) {
-    if (reduce) drawStill(s); else s.draw(0);
-    if ('ResizeObserver' in window) new ResizeObserver(function () { s.resize(); if (reduce) drawStill(s); else s.draw((performance.now() - start) / 1000); }).observe(s.el);
-    if ('IntersectionObserver' in window) {
-      s.visible = false;
-      new IntersectionObserver(function (es) { s.visible = es[0].isIntersecting; if (s.visible) kick(); }, { rootMargin: '80px' }).observe(s.el);
-    }
+  /* ---------- drifting specks ---------- */
+  var dc = document.getElementById('drift'), dx = dc.getContext('2d'), specks = [];
+  for (var i = 0; i < 34; i++) specks.push({ x: hash(i + .5), y: hash(i * 2.3), r: 1.5 + hash(i * 9) * 3.5, v: 10 + hash(i * 4) * 16, c: [C.amber, C.soft, C.terra][i % 3], o: 0 });
+  var vel = 0, lastY = scrollY, lastT = performance.now();
+  function sizeDrift() { var d = Math.min(2, devicePixelRatio || 1); dc.width = innerWidth * d; dc.height = innerHeight * d; dx.setTransform(d, 0, 0, d, 0, 0); }
+  sizeDrift(); addEventListener('resize', sizeDrift);
+  function drift(t) {
+    var W = innerWidth, H = innerHeight; dx.clearRect(0, 0, W, H);
+    if (!motion || scrollY < H * .5) return;
+    dx.lineWidth = 1.2;
+    specks.forEach(function (p, k) {
+      p.o += p.v * (1 + vel * 6) / 60;
+      var y = (p.y * H - p.o) % H; if (y < 0) y += H;
+      var bx = p.x * W + Math.sin(t * 1.3 + k) * 6;
+      dx.globalAlpha = .55; dx.strokeStyle = p.c; dx.beginPath(); dx.arc(bx, y, p.r, 0, TAU); dx.stroke();
+      dx.globalAlpha = .4; dx.fillStyle = p.c; dx.beginPath(); dx.arc(bx - p.r * .35, y - p.r * .35, p.r * .25, 0, TAU); dx.fill();
+    });
+    dx.globalAlpha = 1;
+  }
+
+  /* ---------- gauge, progress bar and current section ---------- */
+  var secs = ['hero', 'research', 'projects', 'papers', 'experience', 'contact'].map(function (id) { return document.getElementById(id); });
+  var names = ['surface', 'research', 'projects', 'papers', 'experience', 'contact'];
+  var totop = document.getElementById('totop'), gl = document.getElementById('glist'), gauge = document.getElementById('gauge'), gcab = document.getElementById('gcab'), gctd = document.getElementById('gctd'), prog = document.getElementById('prog');
+  names.forEach(function (n, k) { var li = document.createElement('li'); li.textContent = n; li.style.top = (k / (names.length - 1) * 92) + '%'; gl.appendChild(li); });
+  var navA = document.querySelectorAll('.bar nav a');
+  function gaugeTick() {
+    var max = document.documentElement.scrollHeight - innerHeight, p = max > 0 ? clamp(scrollY / max, 0, 1) : 0;
+    prog.style.setProperty('--p', p);
+    gauge.classList.toggle('on', scrollY > secs[0].offsetHeight * .6);
+    totop.classList.toggle('on', scrollY > innerHeight * 1.2);
+    var gh = gauge.clientHeight * .92; gcab.style.height = (p * gh) + 'px'; gctd.style.top = (p * gh) + 'px';
+    var cur = 0; secs.forEach(function (s, k) { if (s && s.getBoundingClientRect().top < innerHeight * .4) cur = k; });
+    Array.prototype.forEach.call(gl.children, function (li, k) { li.classList.toggle('cur', k === cur); });
+    navA.forEach(function (a) { a.setAttribute('aria-current', a.getAttribute('href') === '#' + secs[cur].id ? 'true' : 'false'); });
+  }
+  /* underwater sound: grows as the page goes deeper, swells and bubbles while scrolling down */
+  function depthNow() { var h0 = secs[0].offsetHeight * .5, max = document.documentElement.scrollHeight - innerHeight - h0; return max > 0 ? clamp((scrollY - h0) / max, 0, 1) * (scrollY > h0 ? 1 : 0) : 0; }
+  setInterval(function () { vel *= .8; if (S && S.dive) S.dive(depthNow(), vel); }, 120);
+  addEventListener('scroll', function () {
+    var now = performance.now(), dy = scrollY - lastY, dt = Math.max(16, now - lastT);
+    if (dy > 0) vel = Math.min(1.5, Math.max(vel, dy / dt * .9)); lastY = scrollY; lastT = now;
+    gaugeTick(); if (!motion) scenes.forEach(function (s) { if (s.visible) s.draw(s.still); }); kick(); }, { passive: true });
+
+  /* ---------- copy the email ---------- */
+  var cp = document.getElementById('copy');
+  cp.addEventListener('click', function () {
+    var t = document.getElementById('email').textContent;
+    function ok() { cp.textContent = 'Copied'; setTimeout(function () { cp.textContent = 'Copy'; }, 1600); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, function () {}); else ok();
   });
+
+  /* ---------- sound: on by default; browsers start it at the first click, key or tap ---------- */
+  var sndBtn = document.getElementById('snd');
+  var want = true; try { want = localStorage.getItem('kh-snd') !== 'off'; } catch (e) {}
+  function sndLabel() {
+    if (!S || !S.supported) { sndBtn.hidden = true; return; }
+    var st = S.state();
+    sndBtn.setAttribute('aria-pressed', want ? 'true' : 'false');
+    sndBtn.textContent = !want ? 'Sound off' : (st.ctx === 'running' ? 'Sound on' : 'Sound on: click anywhere');
+  }
+  if (S && S.supported) {
+    if (want) S.on();
+    S.onchange = sndLabel;
+    sndBtn.addEventListener('click', function () {
+      var st = S.state();
+      if (want && st.ctx !== 'running') S.on();
+      else { want = !want; if (want) S.on(); else S.off(); try { localStorage.setItem('kh-snd', want ? 'on' : 'off'); } catch (e) {} }
+      setTimeout(sndLabel, 60);
+    });
+    ['pointerdown', 'keydown', 'touchend'].forEach(function (ev) { addEventListener(ev, function () { setTimeout(sndLabel, 120); }, { passive: true }); });
+  }
+  sndLabel();
+
+  /* ---------- start ---------- */
+  scenes.forEach(function (s) {
+    if ('ResizeObserver' in window) new ResizeObserver(function () { s.resize(); s.draw(motion ? (performance.now() - start) / 1000 : s.still); }).observe(s.el);
+    if ('IntersectionObserver' in window) { s.visible = false; new IntersectionObserver(function (es) { s.visible = es[0].isIntersecting; if (s.visible) { if (!motion) s.draw(s.still); kick(); } }, { rootMargin: '80px' }).observe(s.el); }
+  });
+  [IMG.d, IMG.dl, IMG.cl].forEach(function (im) { im.addEventListener('load', function () { scenes.forEach(function (s) { s.draw(motion ? (performance.now() - start) / 1000 : s.still); }); }); });
   document.addEventListener('visibilitychange', kick);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (reduce) scenes.forEach(drawStill); });
-  kick();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { scenes.forEach(function (s) { s.draw(motion ? (performance.now() - start) / 1000 : s.still); }); });
+  setMotion(motion);
+  gaugeTick(); kick();
 })();
 </script>
 </body>
